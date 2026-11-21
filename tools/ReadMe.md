@@ -33,3 +33,7 @@ This repository does not vendor that data. Running these tools therefore
 requires network access. Set `FPI_REFERENCE_DATA_DIR` to a local directory
 containing `current_payer_identification_systems.json` to run offline or
 against a pinned revision.
+
+
+Get the plan data here: 
+https://www.cms.gov/data-research/statistics-trends-and-reports/medicare-advantagepart-d-contract-and-enrollment-data/monthly-enrollment-plan
