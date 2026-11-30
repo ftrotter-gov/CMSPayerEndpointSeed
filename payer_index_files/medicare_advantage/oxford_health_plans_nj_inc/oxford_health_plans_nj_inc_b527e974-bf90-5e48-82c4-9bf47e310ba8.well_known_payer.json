@@ -1,0 +1,121 @@
+{
+  "copied_from_url": null,
+  "resourceType": "http://hl7.org/fhir/us/fast-ndh/StructureDefinition/NDHPayerWellknownDefinition",
+  "line_of_business": "medicare_advantage",
+  "identifier": [
+    {
+      "system": "https://directory.cms.gov/payer_identification_system/fpi",
+      "value": "b527e974-bf90-5e48-82c4-9bf47e310ba8",
+      "is_fpi": true,
+      "payerLegalName": "OXFORD HEALTH PLANS (NJ), INC.",
+      "payerContactWebsite": "PLACEHOLDER-PENDING-CONFIRMATION",
+      "payer_level_string_search_matches": [
+        "OXFORD HEALTH PLANS (NJ), INC.",
+        "UnitedHealthcare"
+      ],
+      "fpi_source_system": "https://directory.cms.gov/payer_identification_system/ein",
+      "fpi_source_value": "22-2745725"
+    },
+    {
+      "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id",
+      "value": "H3113",
+      "is_fpi": false,
+      "parent_fpi": "b527e974-bf90-5e48-82c4-9bf47e310ba8",
+      "notes": "Medicare Advantage/Part D contract held by this payer. Crosswalk identifier only.",
+      "expiration": "current"
+    }
+  ],
+  "index_endpoints": {
+    "davinci_pdex_provider_directory_endpoint#1.1": "https://flex.optum.com/fhirpublic/R4/",
+    "carin_bluebutton_endpoint#2.0": "https://flex.optum.com/fhir/R4/",
+    "davinci_pdex_payer_endpoint#2.1": "https://flex.optum.com/fhir/R4/",
+    "davinci_pdex_provider_endpoint#1.1": "https://apigw.optum.com/oihub/fhirprovideraccess/v1/R4/{payerId}/{lob}/",
+    "davinci_crd_hook_endpoint#1.1": "https://apigw.optum.com/oihub/fhirpriorauth/v1/cdsHooksServer/{payerId}/{lob}/api/cds-services",
+    "davinci_dtr_qpackage_endpoint#1.2": "https://apigw.optum.com/oihub/fhirpriorauth/v1/fhirpa/R4/{payerId}/{lob}/",
+    "davinci_pas_submission_endpoint#1.2": "https://apigw.optum.com/oihub/fhirpriorauth/v1/fhirpa/R4/{payerId}/{lob}/",
+    "ndh_meta_fhir_signup_url": [
+      "https://flex.optum.com/portal/homepage",
+      "https://marketplace.optum.com/products/optum-real-for-medical/optum-real-apis-for-medical-providers"
+    ],
+    "ndh_meta_documentation_url": [
+      "https://www.uhc.com/legal/interoperability-apis",
+      "https://developer.optum.com/optumreal-medical/reference/overview-interoperability"
+    ]
+  },
+  "index_endpoints_sandbox": {
+    "davinci_pdex_provider_directory_endpoint#1.1": "https://flex.optum.com/fhir/sandbox/R4/",
+    "carin_bluebutton_endpoint#2.0": "https://flex.optum.com/fhir/sandbox/R4/",
+    "davinci_pdex_payer_endpoint#2.1": "PLACEHOLDER-PENDING-CONFIRMATION",
+    "davinci_pdex_provider_endpoint#1.1": "https://sandbox-apigw.optum.com/oihub/fhirprovideraccess/v1/R4/{payerId}/{lob}/",
+    "davinci_crd_hook_endpoint#1.1": "https://sandbox-apigw.optum.com/oihub/fhirpriorauth/v1/cdsHooksServer/{payerId}/{lob}/api/cds-services",
+    "davinci_dtr_qpackage_endpoint#1.2": "https://sandbox-apigw.optum.com/oihub/fhirpriorauth/v1/fhirpa/R4/{payerId}/{lob}/",
+    "davinci_pas_submission_endpoint#1.2": "https://sandbox-apigw.optum.com/oihub/fhirpriorauth/v1/fhirpa/R4/{payerId}/{lob}/"
+  },
+  "plan_groups": [
+    {
+      "plan_identifiers": [
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H3113-10-0",
+          "parent_fpi": "b527e974-bf90-5e48-82c4-9bf47e310ba8",
+          "f_plan_id": "9eea142e-09d1-4e9d-ac8e-cd8ef60b713e",
+          "plan_name": "UHC Dual Complete RI-Q2 (HMO-POS D-SNP)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "UHC Dual Complete RI-Q2 (HMO-POS D-SNP)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H3113-14-0",
+          "parent_fpi": "b527e974-bf90-5e48-82c4-9bf47e310ba8",
+          "f_plan_id": "1f2bd658-e661-4daa-ba3b-3f1f3c4c3ba6",
+          "plan_name": "UHC Dual Advantage PA-V1 (HMO-POS D-SNP)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "UHC Dual Advantage PA-V1 (HMO-POS D-SNP)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H3113-16-0",
+          "parent_fpi": "b527e974-bf90-5e48-82c4-9bf47e310ba8",
+          "f_plan_id": "cb19f059-89a2-4dad-afdc-7515fd0da97b",
+          "plan_name": "UHC Dual Complete PA-S3 (HMO-POS D-SNP)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "UHC Dual Complete PA-S3 (HMO-POS D-SNP)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H3113-5-0",
+          "parent_fpi": "b527e974-bf90-5e48-82c4-9bf47e310ba8",
+          "f_plan_id": "71c75c71-f59a-4fcd-bb8f-d49c23ccc22b",
+          "plan_name": "UHC Dual Complete NJ-Y001 (HMO D-SNP)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "UHC Dual Complete NJ-Y001 (HMO D-SNP)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H3113-9-0",
+          "parent_fpi": "b527e974-bf90-5e48-82c4-9bf47e310ba8",
+          "f_plan_id": "4441d5ff-bdb0-4ce3-8295-2df2d7eb5ab8",
+          "plan_name": "UHC Dual Complete PA-S002 (HMO-POS D-SNP)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "UHC Dual Complete PA-S002 (HMO-POS D-SNP)"
+          ]
+        }
+      ],
+      "plan_group_string_search_match": [
+        "OXFORD HEALTH PLANS (NJ), INC.",
+        "UnitedHealthcare"
+      ],
+      "plan_endpoints": {}
+    }
+  ],
+  "is_seeded": false
+}

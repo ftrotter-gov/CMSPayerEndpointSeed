@@ -1,0 +1,162 @@
+{
+  "copied_from_url": null,
+  "resourceType": "http://hl7.org/fhir/us/fast-ndh/StructureDefinition/NDHPayerWellknownDefinition",
+  "line_of_business": "medicare_advantage",
+  "identifier": [
+    {
+      "system": "https://directory.cms.gov/payer_identification_system/fpi",
+      "value": "c550eccb-da19-57f7-b87a-17c36e8ce11c",
+      "is_fpi": true,
+      "payerLegalName": "UNITEDHEALTHCARE OF THE MID-ATLANTIC, INC.",
+      "payerContactWebsite": "PLACEHOLDER-PENDING-CONFIRMATION",
+      "payer_level_string_search_matches": [
+        "UNITEDHEALTHCARE OF THE MID-ATLANTIC, INC.",
+        "UnitedHealthcare"
+      ],
+      "fpi_source_system": "https://directory.cms.gov/payer_identification_system/ein",
+      "fpi_source_value": "52-1130183"
+    },
+    {
+      "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id",
+      "value": "H2445",
+      "is_fpi": false,
+      "parent_fpi": "c550eccb-da19-57f7-b87a-17c36e8ce11c",
+      "notes": "Medicare Advantage/Part D contract held by this payer. Crosswalk identifier only.",
+      "expiration": "current"
+    },
+    {
+      "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id",
+      "value": "H7464",
+      "is_fpi": false,
+      "parent_fpi": "c550eccb-da19-57f7-b87a-17c36e8ce11c",
+      "notes": "Medicare Advantage/Part D contract held by this payer. Crosswalk identifier only.",
+      "expiration": "current"
+    }
+  ],
+  "index_endpoints": {
+    "davinci_pdex_provider_directory_endpoint#1.1": "https://flex.optum.com/fhirpublic/R4/",
+    "carin_bluebutton_endpoint#2.0": "https://flex.optum.com/fhir/R4/",
+    "davinci_pdex_payer_endpoint#2.1": "https://flex.optum.com/fhir/R4/",
+    "davinci_pdex_provider_endpoint#1.1": "https://apigw.optum.com/oihub/fhirprovideraccess/v1/R4/{payerId}/{lob}/",
+    "davinci_crd_hook_endpoint#1.1": "https://apigw.optum.com/oihub/fhirpriorauth/v1/cdsHooksServer/{payerId}/{lob}/api/cds-services",
+    "davinci_dtr_qpackage_endpoint#1.2": "https://apigw.optum.com/oihub/fhirpriorauth/v1/fhirpa/R4/{payerId}/{lob}/",
+    "davinci_pas_submission_endpoint#1.2": "https://apigw.optum.com/oihub/fhirpriorauth/v1/fhirpa/R4/{payerId}/{lob}/",
+    "ndh_meta_fhir_signup_url": [
+      "https://flex.optum.com/portal/homepage",
+      "https://marketplace.optum.com/products/optum-real-for-medical/optum-real-apis-for-medical-providers"
+    ],
+    "ndh_meta_documentation_url": [
+      "https://www.uhc.com/legal/interoperability-apis",
+      "https://developer.optum.com/optumreal-medical/reference/overview-interoperability"
+    ]
+  },
+  "index_endpoints_sandbox": {
+    "davinci_pdex_provider_directory_endpoint#1.1": "https://flex.optum.com/fhir/sandbox/R4/",
+    "carin_bluebutton_endpoint#2.0": "https://flex.optum.com/fhir/sandbox/R4/",
+    "davinci_pdex_payer_endpoint#2.1": "PLACEHOLDER-PENDING-CONFIRMATION",
+    "davinci_pdex_provider_endpoint#1.1": "https://sandbox-apigw.optum.com/oihub/fhirprovideraccess/v1/R4/{payerId}/{lob}/",
+    "davinci_crd_hook_endpoint#1.1": "https://sandbox-apigw.optum.com/oihub/fhirpriorauth/v1/cdsHooksServer/{payerId}/{lob}/api/cds-services",
+    "davinci_dtr_qpackage_endpoint#1.2": "https://sandbox-apigw.optum.com/oihub/fhirpriorauth/v1/fhirpa/R4/{payerId}/{lob}/",
+    "davinci_pas_submission_endpoint#1.2": "https://sandbox-apigw.optum.com/oihub/fhirpriorauth/v1/fhirpa/R4/{payerId}/{lob}/"
+  },
+  "plan_groups": [
+    {
+      "plan_identifiers": [
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H2445-1-0",
+          "parent_fpi": "c550eccb-da19-57f7-b87a-17c36e8ce11c",
+          "f_plan_id": "301891a1-b33b-4f1a-8078-31bbb34317f9",
+          "plan_name": "UHC Dual Complete VA-YL (HMO-POS D-SNP)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "UHC Dual Complete VA-YL (HMO-POS D-SNP)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H2445-2-0",
+          "parent_fpi": "c550eccb-da19-57f7-b87a-17c36e8ce11c",
+          "f_plan_id": "9f62f77f-e550-4ae9-a9df-89acd671efe8",
+          "plan_name": "UHC Dual Complete VA-Q001 (HMO-POS D-SNP)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "UHC Dual Complete VA-Q001 (HMO-POS D-SNP)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H2445-3-0",
+          "parent_fpi": "c550eccb-da19-57f7-b87a-17c36e8ce11c",
+          "f_plan_id": "2830198e-d447-45fa-b8a1-8f3ae509a6b2",
+          "plan_name": "UHC Dual Complete VA-Y002 (HMO-POS D-SNP)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "UHC Dual Complete VA-Y002 (HMO-POS D-SNP)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H2445-4-0",
+          "parent_fpi": "c550eccb-da19-57f7-b87a-17c36e8ce11c",
+          "f_plan_id": "2a1ff258-b8fb-477a-b566-0c85ad4cbf58",
+          "plan_name": "UHC Dual Advantage VA-V1 (HMO-POS D-SNP)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "UHC Dual Advantage VA-V1 (HMO-POS D-SNP)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H7464-10-0",
+          "parent_fpi": "c550eccb-da19-57f7-b87a-17c36e8ce11c",
+          "f_plan_id": "11e13d0b-6b61-4181-9f28-dfb76b6eebfd",
+          "plan_name": "UHC Dual Choice DC-YL1 (HMO D-SNP)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "UHC Dual Choice DC-YL1 (HMO D-SNP)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H7464-12-0",
+          "parent_fpi": "c550eccb-da19-57f7-b87a-17c36e8ce11c",
+          "f_plan_id": "69960c44-f57b-4987-b649-8b5badb1d07a",
+          "plan_name": "UHC Dual Complete MD-Q001 (HMO D-SNP)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "UHC Dual Complete MD-Q001 (HMO D-SNP)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H7464-8-1",
+          "parent_fpi": "c550eccb-da19-57f7-b87a-17c36e8ce11c",
+          "f_plan_id": "11aa2f7f-2c82-4385-9265-2f743425aa57",
+          "plan_name": "UHC Dual Complete MD-S002 (HMO D-SNP)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "UHC Dual Complete MD-S002 (HMO D-SNP)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H7464-8-2",
+          "parent_fpi": "c550eccb-da19-57f7-b87a-17c36e8ce11c",
+          "f_plan_id": "b47f935e-b0fe-4c87-823b-6ff47ea90a64",
+          "plan_name": "UHC Dual Complete MD-S002 (HMO D-SNP)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "UHC Dual Complete MD-S002 (HMO D-SNP)"
+          ]
+        }
+      ],
+      "plan_group_string_search_match": [
+        "UNITEDHEALTHCARE OF THE MID-ATLANTIC, INC.",
+        "UnitedHealthcare"
+      ],
+      "plan_endpoints": {}
+    }
+  ],
+  "is_seeded": false
+}

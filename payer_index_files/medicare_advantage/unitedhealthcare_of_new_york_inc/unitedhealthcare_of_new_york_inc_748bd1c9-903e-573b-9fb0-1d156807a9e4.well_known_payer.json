@@ -1,0 +1,294 @@
+{
+  "copied_from_url": null,
+  "resourceType": "http://hl7.org/fhir/us/fast-ndh/StructureDefinition/NDHPayerWellknownDefinition",
+  "line_of_business": "medicare_advantage",
+  "identifier": [
+    {
+      "system": "https://directory.cms.gov/payer_identification_system/fpi",
+      "value": "748bd1c9-903e-573b-9fb0-1d156807a9e4",
+      "is_fpi": true,
+      "payerLegalName": "UNITEDHEALTHCARE OF NEW YORK, INC.",
+      "payerContactWebsite": "PLACEHOLDER-PENDING-CONFIRMATION",
+      "payer_level_string_search_matches": [
+        "UNITEDHEALTHCARE OF NEW YORK, INC.",
+        "UnitedHealthcare"
+      ],
+      "fpi_source_system": "https://directory.cms.gov/payer_identification_system/ein",
+      "fpi_source_value": "06-1172891"
+    },
+    {
+      "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id",
+      "value": "H3379",
+      "is_fpi": false,
+      "parent_fpi": "748bd1c9-903e-573b-9fb0-1d156807a9e4",
+      "notes": "Medicare Advantage/Part D contract held by this payer. Crosswalk identifier only.",
+      "expiration": "current"
+    },
+    {
+      "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id",
+      "value": "H3387",
+      "is_fpi": false,
+      "parent_fpi": "748bd1c9-903e-573b-9fb0-1d156807a9e4",
+      "notes": "Medicare Advantage/Part D contract held by this payer. Crosswalk identifier only.",
+      "expiration": "current"
+    }
+  ],
+  "index_endpoints": {
+    "davinci_pdex_provider_directory_endpoint#1.1": "https://flex.optum.com/fhirpublic/R4/",
+    "carin_bluebutton_endpoint#2.0": "https://flex.optum.com/fhir/R4/",
+    "davinci_pdex_payer_endpoint#2.1": "https://flex.optum.com/fhir/R4/",
+    "davinci_pdex_provider_endpoint#1.1": "https://apigw.optum.com/oihub/fhirprovideraccess/v1/R4/{payerId}/{lob}/",
+    "davinci_crd_hook_endpoint#1.1": "https://apigw.optum.com/oihub/fhirpriorauth/v1/cdsHooksServer/{payerId}/{lob}/api/cds-services",
+    "davinci_dtr_qpackage_endpoint#1.2": "https://apigw.optum.com/oihub/fhirpriorauth/v1/fhirpa/R4/{payerId}/{lob}/",
+    "davinci_pas_submission_endpoint#1.2": "https://apigw.optum.com/oihub/fhirpriorauth/v1/fhirpa/R4/{payerId}/{lob}/",
+    "ndh_meta_fhir_signup_url": [
+      "https://flex.optum.com/portal/homepage",
+      "https://marketplace.optum.com/products/optum-real-for-medical/optum-real-apis-for-medical-providers"
+    ],
+    "ndh_meta_documentation_url": [
+      "https://www.uhc.com/legal/interoperability-apis",
+      "https://developer.optum.com/optumreal-medical/reference/overview-interoperability"
+    ]
+  },
+  "index_endpoints_sandbox": {
+    "davinci_pdex_provider_directory_endpoint#1.1": "https://flex.optum.com/fhir/sandbox/R4/",
+    "carin_bluebutton_endpoint#2.0": "https://flex.optum.com/fhir/sandbox/R4/",
+    "davinci_pdex_payer_endpoint#2.1": "PLACEHOLDER-PENDING-CONFIRMATION",
+    "davinci_pdex_provider_endpoint#1.1": "https://sandbox-apigw.optum.com/oihub/fhirprovideraccess/v1/R4/{payerId}/{lob}/",
+    "davinci_crd_hook_endpoint#1.1": "https://sandbox-apigw.optum.com/oihub/fhirpriorauth/v1/cdsHooksServer/{payerId}/{lob}/api/cds-services",
+    "davinci_dtr_qpackage_endpoint#1.2": "https://sandbox-apigw.optum.com/oihub/fhirpriorauth/v1/fhirpa/R4/{payerId}/{lob}/",
+    "davinci_pas_submission_endpoint#1.2": "https://sandbox-apigw.optum.com/oihub/fhirpriorauth/v1/fhirpa/R4/{payerId}/{lob}/"
+  },
+  "plan_groups": [
+    {
+      "plan_identifiers": [
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H3379-1-0",
+          "parent_fpi": "748bd1c9-903e-573b-9fb0-1d156807a9e4",
+          "f_plan_id": "0916ec1c-8248-48f0-89c3-a12a7b07463b",
+          "plan_name": "AARP Medicare Advantage from UHC NY-0005 (HMO-POS)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "AARP Medicare Advantage from UHC NY-0005 (HMO-POS)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H3379-39-0",
+          "parent_fpi": "748bd1c9-903e-573b-9fb0-1d156807a9e4",
+          "f_plan_id": "411dfcf8-b7d5-4901-a940-41d988be9328",
+          "plan_name": "AARP Medicare Advantage from UHC NY-0006 (HMO-POS)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "AARP Medicare Advantage from UHC NY-0006 (HMO-POS)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H3379-40-0",
+          "parent_fpi": "748bd1c9-903e-573b-9fb0-1d156807a9e4",
+          "f_plan_id": "c5236827-6b38-4609-a134-c20abc88b693",
+          "plan_name": "AARP Medicare Advantage from UHC NY-0007 (HMO-POS)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "AARP Medicare Advantage from UHC NY-0007 (HMO-POS)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H3379-52-0",
+          "parent_fpi": "748bd1c9-903e-573b-9fb0-1d156807a9e4",
+          "f_plan_id": "97f3b947-15ab-4152-8bd3-a62ea8cc1c88",
+          "plan_name": "AARP Medicare Advantage from UHC NY-29 (HMO-POS)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "AARP Medicare Advantage from UHC NY-29 (HMO-POS)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H3379-53-0",
+          "parent_fpi": "748bd1c9-903e-573b-9fb0-1d156807a9e4",
+          "f_plan_id": "1dc76857-8a9d-4f87-b93e-a743d87845a7",
+          "plan_name": "UHC Complete Care NY-30 (HMO-POS C-SNP)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "UHC Complete Care NY-30 (HMO-POS C-SNP)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H3379-54-0",
+          "parent_fpi": "748bd1c9-903e-573b-9fb0-1d156807a9e4",
+          "f_plan_id": "6a39d5c7-b024-4b37-a2d6-9c9302db5281",
+          "plan_name": "UHC Complete Care NY-31 (HMO-POS C-SNP)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "UHC Complete Care NY-31 (HMO-POS C-SNP)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H3379-56-0",
+          "parent_fpi": "748bd1c9-903e-573b-9fb0-1d156807a9e4",
+          "f_plan_id": "2d0bd61d-d90a-4c31-b155-9af202b83485",
+          "plan_name": "UHC Complete Care NY-33 (HMO-POS C-SNP)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "UHC Complete Care NY-33 (HMO-POS C-SNP)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H3379-59-0",
+          "parent_fpi": "748bd1c9-903e-573b-9fb0-1d156807a9e4",
+          "f_plan_id": "eeff9ff6-fe95-4dbc-9425-ded4eda765b5",
+          "plan_name": "AARP Medicare Advantage from UHC NY-34 (HMO-POS)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "AARP Medicare Advantage from UHC NY-34 (HMO-POS)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H3379-60-0",
+          "parent_fpi": "748bd1c9-903e-573b-9fb0-1d156807a9e4",
+          "f_plan_id": "5722b909-299f-49af-80af-b57e1667d52a",
+          "plan_name": "AARP Medicare Advantage Patriot No Rx NY-MA3 (HMO-POS)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "AARP Medicare Advantage Patriot No Rx NY-MA3 (HMO-POS)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H3379-61-0",
+          "parent_fpi": "748bd1c9-903e-573b-9fb0-1d156807a9e4",
+          "f_plan_id": "141d3be0-c353-4b82-ba40-ad93fecfa6f1",
+          "plan_name": "UHC Complete Care NY-35 (HMO-POS C-SNP)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "UHC Complete Care NY-35 (HMO-POS C-SNP)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H3387-13-0",
+          "parent_fpi": "748bd1c9-903e-573b-9fb0-1d156807a9e4",
+          "f_plan_id": "eb4520a3-8cfb-48c6-95dc-8e03a15dd060",
+          "plan_name": "UHC Dual Complete NY-YL (HMO-POS D-SNP)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "UHC Dual Complete NY-YL (HMO-POS D-SNP)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H3387-14-1",
+          "parent_fpi": "748bd1c9-903e-573b-9fb0-1d156807a9e4",
+          "f_plan_id": "693528bd-4eb4-4734-ab09-90721e7513db",
+          "plan_name": "UHC Dual Complete NY-S002 (HMO-POS D-SNP)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "UHC Dual Complete NY-S002 (HMO-POS D-SNP)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H3387-14-2",
+          "parent_fpi": "748bd1c9-903e-573b-9fb0-1d156807a9e4",
+          "f_plan_id": "eff2b2f1-07ce-49e3-b184-e7dec14406d1",
+          "plan_name": "UHC Dual Complete NY-S002 (HMO-POS D-SNP)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "UHC Dual Complete NY-S002 (HMO-POS D-SNP)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H3387-14-3",
+          "parent_fpi": "748bd1c9-903e-573b-9fb0-1d156807a9e4",
+          "f_plan_id": "825f3932-3636-469a-a39c-e9293ebfa69e",
+          "plan_name": "UHC Dual Complete NY-S002 (HMO-POS D-SNP)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "UHC Dual Complete NY-S002 (HMO-POS D-SNP)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H3387-14-4",
+          "parent_fpi": "748bd1c9-903e-573b-9fb0-1d156807a9e4",
+          "f_plan_id": "af197f67-6f87-4adc-8e84-0b627fa45cfd",
+          "plan_name": "UHC Dual Complete NY-S002 (HMO-POS D-SNP)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "UHC Dual Complete NY-S002 (HMO-POS D-SNP)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H3387-14-5",
+          "parent_fpi": "748bd1c9-903e-573b-9fb0-1d156807a9e4",
+          "f_plan_id": "6fa65f9b-ecfe-411b-ae7c-4af3a7fa3225",
+          "plan_name": "UHC Dual Complete NY-S002 (HMO-POS D-SNP)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "UHC Dual Complete NY-S002 (HMO-POS D-SNP)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H3387-14-6",
+          "parent_fpi": "748bd1c9-903e-573b-9fb0-1d156807a9e4",
+          "f_plan_id": "7e5624b8-04ec-4de6-b193-e84a190d804a",
+          "plan_name": "UHC Dual Complete NY-S002 (HMO-POS D-SNP)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "UHC Dual Complete NY-S002 (HMO-POS D-SNP)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H3387-15-1",
+          "parent_fpi": "748bd1c9-903e-573b-9fb0-1d156807a9e4",
+          "f_plan_id": "78f877af-ba8a-4b49-ba0c-0f11cee7ea0f",
+          "plan_name": "UHC Dual Complete NY-Q001 (HMO-POS D-SNP)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "UHC Dual Complete NY-Q001 (HMO-POS D-SNP)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H3387-15-2",
+          "parent_fpi": "748bd1c9-903e-573b-9fb0-1d156807a9e4",
+          "f_plan_id": "157ede44-21bf-4161-b3ee-836a80727383",
+          "plan_name": "UHC Dual Complete NY-Q001 (HMO-POS D-SNP)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "UHC Dual Complete NY-Q001 (HMO-POS D-SNP)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H3387-17-0",
+          "parent_fpi": "748bd1c9-903e-573b-9fb0-1d156807a9e4",
+          "f_plan_id": "7234b776-3e0c-4887-9fdc-34713f9fb27f",
+          "plan_name": "UHC Dual Complete NY-S4 (HMO-POS D-SNP)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "UHC Dual Complete NY-S4 (HMO-POS D-SNP)"
+          ]
+        }
+      ],
+      "plan_group_string_search_match": [
+        "UNITEDHEALTHCARE OF NEW YORK, INC.",
+        "UnitedHealthcare"
+      ],
+      "plan_endpoints": {}
+    }
+  ],
+  "is_seeded": false
+}

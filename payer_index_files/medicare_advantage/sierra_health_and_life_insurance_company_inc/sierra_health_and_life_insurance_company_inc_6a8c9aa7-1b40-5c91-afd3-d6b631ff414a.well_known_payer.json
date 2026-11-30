@@ -1,0 +1,1053 @@
+{
+  "copied_from_url": null,
+  "resourceType": "http://hl7.org/fhir/us/fast-ndh/StructureDefinition/NDHPayerWellknownDefinition",
+  "line_of_business": "medicare_advantage",
+  "identifier": [
+    {
+      "system": "https://directory.cms.gov/payer_identification_system/fpi",
+      "value": "6a8c9aa7-1b40-5c91-afd3-d6b631ff414a",
+      "is_fpi": true,
+      "payerLegalName": "SIERRA HEALTH AND LIFE INSURANCE COMPANY, INC.",
+      "payerContactWebsite": "PLACEHOLDER-PENDING-CONFIRMATION",
+      "payer_level_string_search_matches": [
+        "SIERRA HEALTH AND LIFE INSURANCE COMPANY, INC.",
+        "UnitedHealthcare"
+      ],
+      "fpi_source_system": "https://directory.cms.gov/payer_identification_system/ein",
+      "fpi_source_value": "94-0734860"
+    },
+    {
+      "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id",
+      "value": "H2001",
+      "is_fpi": false,
+      "parent_fpi": "6a8c9aa7-1b40-5c91-afd3-d6b631ff414a",
+      "notes": "Medicare Advantage/Part D contract held by this payer. Crosswalk identifier only.",
+      "expiration": "current"
+    },
+    {
+      "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id",
+      "value": "H5652",
+      "is_fpi": false,
+      "parent_fpi": "6a8c9aa7-1b40-5c91-afd3-d6b631ff414a",
+      "notes": "Medicare Advantage/Part D contract held by this payer. Crosswalk identifier only.",
+      "expiration": "current"
+    }
+  ],
+  "index_endpoints": {
+    "davinci_pdex_provider_directory_endpoint#1.1": "https://flex.optum.com/fhirpublic/R4/",
+    "carin_bluebutton_endpoint#2.0": "https://flex.optum.com/fhir/R4/",
+    "davinci_pdex_payer_endpoint#2.1": "https://flex.optum.com/fhir/R4/",
+    "davinci_pdex_provider_endpoint#1.1": "https://apigw.optum.com/oihub/fhirprovideraccess/v1/R4/{payerId}/{lob}/",
+    "davinci_crd_hook_endpoint#1.1": "https://apigw.optum.com/oihub/fhirpriorauth/v1/cdsHooksServer/{payerId}/{lob}/api/cds-services",
+    "davinci_dtr_qpackage_endpoint#1.2": "https://apigw.optum.com/oihub/fhirpriorauth/v1/fhirpa/R4/{payerId}/{lob}/",
+    "davinci_pas_submission_endpoint#1.2": "https://apigw.optum.com/oihub/fhirpriorauth/v1/fhirpa/R4/{payerId}/{lob}/",
+    "ndh_meta_fhir_signup_url": [
+      "https://flex.optum.com/portal/homepage",
+      "https://marketplace.optum.com/products/optum-real-for-medical/optum-real-apis-for-medical-providers"
+    ],
+    "ndh_meta_documentation_url": [
+      "https://www.uhc.com/legal/interoperability-apis",
+      "https://developer.optum.com/optumreal-medical/reference/overview-interoperability"
+    ]
+  },
+  "index_endpoints_sandbox": {
+    "davinci_pdex_provider_directory_endpoint#1.1": "https://flex.optum.com/fhir/sandbox/R4/",
+    "carin_bluebutton_endpoint#2.0": "https://flex.optum.com/fhir/sandbox/R4/",
+    "davinci_pdex_payer_endpoint#2.1": "PLACEHOLDER-PENDING-CONFIRMATION",
+    "davinci_pdex_provider_endpoint#1.1": "https://sandbox-apigw.optum.com/oihub/fhirprovideraccess/v1/R4/{payerId}/{lob}/",
+    "davinci_crd_hook_endpoint#1.1": "https://sandbox-apigw.optum.com/oihub/fhirpriorauth/v1/cdsHooksServer/{payerId}/{lob}/api/cds-services",
+    "davinci_dtr_qpackage_endpoint#1.2": "https://sandbox-apigw.optum.com/oihub/fhirpriorauth/v1/fhirpa/R4/{payerId}/{lob}/",
+    "davinci_pas_submission_endpoint#1.2": "https://sandbox-apigw.optum.com/oihub/fhirpriorauth/v1/fhirpa/R4/{payerId}/{lob}/"
+  },
+  "plan_groups": [
+    {
+      "plan_identifiers": [
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H2001-10-0",
+          "parent_fpi": "6a8c9aa7-1b40-5c91-afd3-d6b631ff414a",
+          "f_plan_id": "187a593b-4484-47c0-a3ef-4542008afcd1",
+          "plan_name": "AARP Medicare Advantage from UHC ME-0003 (PPO)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "AARP Medicare Advantage from UHC ME-0003 (PPO)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H2001-102-0",
+          "parent_fpi": "6a8c9aa7-1b40-5c91-afd3-d6b631ff414a",
+          "f_plan_id": "9f79dc09-e06c-4181-905b-a36c17539b06",
+          "plan_name": "AARP Medicare Advantage from UHC NC-0004 (PPO)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "AARP Medicare Advantage from UHC NC-0004 (PPO)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H2001-103-0",
+          "parent_fpi": "6a8c9aa7-1b40-5c91-afd3-d6b631ff414a",
+          "f_plan_id": "82a40ae1-80b8-4030-9209-e87c0cf1f534",
+          "plan_name": "AARP Medicare Advantage Patriot No Rx NC-MA01 (PPO)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "AARP Medicare Advantage Patriot No Rx NC-MA01 (PPO)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H2001-104-0",
+          "parent_fpi": "6a8c9aa7-1b40-5c91-afd3-d6b631ff414a",
+          "f_plan_id": "28c134e5-c4aa-4991-9d2a-3968e03f64ea",
+          "plan_name": "UHC Medicare Advantage TC-0001 (PPO)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "UHC Medicare Advantage TC-0001 (PPO)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H2001-108-0",
+          "parent_fpi": "6a8c9aa7-1b40-5c91-afd3-d6b631ff414a",
+          "f_plan_id": "e7f3e2d4-99f1-43db-b8ad-9e1d14c2a4ea",
+          "plan_name": "AARP Medicare Advantage from UHC SC-0004 (PPO)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "AARP Medicare Advantage from UHC SC-0004 (PPO)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H2001-109-0",
+          "parent_fpi": "6a8c9aa7-1b40-5c91-afd3-d6b631ff414a",
+          "f_plan_id": "1ad59936-40dd-4022-ba3b-aa14eb9aae2c",
+          "plan_name": "AARP Medicare Advantage from UHC VA-0007 (PPO)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "AARP Medicare Advantage from UHC VA-0007 (PPO)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H2001-110-0",
+          "parent_fpi": "6a8c9aa7-1b40-5c91-afd3-d6b631ff414a",
+          "f_plan_id": "c4824e9b-567d-473e-87fb-5a2232aeed04",
+          "plan_name": "AARP Medicare Advantage from UHC PA-0015 (PPO)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "AARP Medicare Advantage from UHC PA-0015 (PPO)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H2001-116-0",
+          "parent_fpi": "6a8c9aa7-1b40-5c91-afd3-d6b631ff414a",
+          "f_plan_id": "e939f5e6-eef6-4a32-8d6d-a3868db8eab3",
+          "plan_name": "AARP Medicare Advantage from UHC MN-0001 (PPO)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "AARP Medicare Advantage from UHC MN-0001 (PPO)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H2001-117-0",
+          "parent_fpi": "6a8c9aa7-1b40-5c91-afd3-d6b631ff414a",
+          "f_plan_id": "7ffcf983-3635-4897-a419-2893d149f610",
+          "plan_name": "AARP Medicare Advantage from UHC MN-0002 (PPO)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "AARP Medicare Advantage from UHC MN-0002 (PPO)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H2001-118-0",
+          "parent_fpi": "6a8c9aa7-1b40-5c91-afd3-d6b631ff414a",
+          "f_plan_id": "2414f3b6-6ac1-470c-b82e-cc5aeee6ffe9",
+          "plan_name": "AARP Medicare Advantage from UHC FG-0001 (PPO)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "AARP Medicare Advantage from UHC FG-0001 (PPO)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H2001-119-0",
+          "parent_fpi": "6a8c9aa7-1b40-5c91-afd3-d6b631ff414a",
+          "f_plan_id": "7163c53d-196d-4604-adc4-ca20113ca84f",
+          "plan_name": "AARP Medicare Advantage from UHC FG-0002 (PPO)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "AARP Medicare Advantage from UHC FG-0002 (PPO)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H2001-124-0",
+          "parent_fpi": "6a8c9aa7-1b40-5c91-afd3-d6b631ff414a",
+          "f_plan_id": "ce7089fd-07d6-4540-8074-e7621198e7fe",
+          "plan_name": "AARP Medicare Advantage Patriot No Rx FG-MA01 (PPO)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "AARP Medicare Advantage Patriot No Rx FG-MA01 (PPO)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H2001-125-0",
+          "parent_fpi": "6a8c9aa7-1b40-5c91-afd3-d6b631ff414a",
+          "f_plan_id": "3b02583f-cedc-4aa9-9382-2033dc2067a7",
+          "plan_name": "AARP Medicare Advantage from UHC NV-0007 (PPO)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "AARP Medicare Advantage from UHC NV-0007 (PPO)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H2001-126-0",
+          "parent_fpi": "6a8c9aa7-1b40-5c91-afd3-d6b631ff414a",
+          "f_plan_id": "38a4ea8d-cab0-4676-8f9c-23317403b45c",
+          "plan_name": "AARP Medicare Advantage Patriot No Rx NV-MA01 (PPO)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "AARP Medicare Advantage Patriot No Rx NV-MA01 (PPO)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H2001-127-0",
+          "parent_fpi": "6a8c9aa7-1b40-5c91-afd3-d6b631ff414a",
+          "f_plan_id": "a2095816-f990-41cf-bffb-de91fb4cd3dd",
+          "plan_name": "AARP Medicare Advantage Giveback from UHC NV-8 (PPO)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "AARP Medicare Advantage Giveback from UHC NV-8 (PPO)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H2001-128-0",
+          "parent_fpi": "6a8c9aa7-1b40-5c91-afd3-d6b631ff414a",
+          "f_plan_id": "d07f59f2-908a-4abd-abc9-33cd9b363bbc",
+          "plan_name": "AARP Medicare Advantage from UHC UT-0008 (PPO)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "AARP Medicare Advantage from UHC UT-0008 (PPO)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H2001-131-0",
+          "parent_fpi": "6a8c9aa7-1b40-5c91-afd3-d6b631ff414a",
+          "f_plan_id": "f74b7087-050c-4c21-87d1-ea7d90ac014c",
+          "plan_name": "AARP Medicare Advantage Giveback from UHC UT-9 (PPO)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "AARP Medicare Advantage Giveback from UHC UT-9 (PPO)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H2001-133-0",
+          "parent_fpi": "6a8c9aa7-1b40-5c91-afd3-d6b631ff414a",
+          "f_plan_id": "cf503cae-b0f2-4899-8f8a-20aea7fa3456",
+          "plan_name": "UHC Complete Care MN-7 (PPO C-SNP)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "UHC Complete Care MN-7 (PPO C-SNP)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H2001-134-0",
+          "parent_fpi": "6a8c9aa7-1b40-5c91-afd3-d6b631ff414a",
+          "f_plan_id": "2c9b4ba4-976b-4a41-bc6f-adb94de6697c",
+          "plan_name": "UHC Complete Care Support MN-8 (PPO C-SNP)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "UHC Complete Care Support MN-8 (PPO C-SNP)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H2001-135-0",
+          "parent_fpi": "6a8c9aa7-1b40-5c91-afd3-d6b631ff414a",
+          "f_plan_id": "acfc6699-4f46-4200-b504-150948c495e5",
+          "plan_name": "UHC Complete Care Support FG-5 (PPO C-SNP)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "UHC Complete Care Support FG-5 (PPO C-SNP)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H2001-139-0",
+          "parent_fpi": "6a8c9aa7-1b40-5c91-afd3-d6b631ff414a",
+          "f_plan_id": "c679b032-9891-4903-a7d3-a9a1007fd709",
+          "plan_name": "AARP Medicare Advantage Patriot No Rx SI-MA2 (PPO)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "AARP Medicare Advantage Patriot No Rx SI-MA2 (PPO)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H2001-140-0",
+          "parent_fpi": "6a8c9aa7-1b40-5c91-afd3-d6b631ff414a",
+          "f_plan_id": "56088182-3493-4797-acdd-2f8200a8f172",
+          "plan_name": "AARP Medicare Advantage Patriot No Rx SC-MA2 (PPO)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "AARP Medicare Advantage Patriot No Rx SC-MA2 (PPO)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H2001-141-0",
+          "parent_fpi": "6a8c9aa7-1b40-5c91-afd3-d6b631ff414a",
+          "f_plan_id": "24c04da0-516c-438d-96b5-6f999808f13f",
+          "plan_name": "UHC Dual Complete NV-S6 (PPO D-SNP)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "UHC Dual Complete NV-S6 (PPO D-SNP)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H2001-142-0",
+          "parent_fpi": "6a8c9aa7-1b40-5c91-afd3-d6b631ff414a",
+          "f_plan_id": "6e6ced5b-cb9b-45cb-b588-c3dabc440579",
+          "plan_name": "UHC Dual Complete NV-S7 (PPO D-SNP)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "UHC Dual Complete NV-S7 (PPO D-SNP)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H2001-143-0",
+          "parent_fpi": "6a8c9aa7-1b40-5c91-afd3-d6b631ff414a",
+          "f_plan_id": "05f3fc1e-2d60-42b5-82ca-ead90e7727ce",
+          "plan_name": "UHC Dual Complete NV-Q3 (PPO D-SNP)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "UHC Dual Complete NV-Q3 (PPO D-SNP)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H2001-144-0",
+          "parent_fpi": "6a8c9aa7-1b40-5c91-afd3-d6b631ff414a",
+          "f_plan_id": "e9ac2d96-f9b7-440d-a6c7-c8794f63ae82",
+          "plan_name": "UHC Dual Complete NV-Q4 (PPO D-SNP)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "UHC Dual Complete NV-Q4 (PPO D-SNP)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H2001-146-0",
+          "parent_fpi": "6a8c9aa7-1b40-5c91-afd3-d6b631ff414a",
+          "f_plan_id": "5dd8adf0-6dc3-4401-a867-e581f93e2021",
+          "plan_name": "AARP Medicare Advantage from UHC WA-18 (PPO)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "AARP Medicare Advantage from UHC WA-18 (PPO)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H2001-147-0",
+          "parent_fpi": "6a8c9aa7-1b40-5c91-afd3-d6b631ff414a",
+          "f_plan_id": "1874b648-2784-4353-8229-15b68e36c1b2",
+          "plan_name": "AARP Medicare Advantage from UHC WA-19 (PPO)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "AARP Medicare Advantage from UHC WA-19 (PPO)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H2001-148-0",
+          "parent_fpi": "6a8c9aa7-1b40-5c91-afd3-d6b631ff414a",
+          "f_plan_id": "58ce323a-b85e-49d8-8cb6-3593e83577bb",
+          "plan_name": "AARP Medicare Advantage Patriot No RX WA-MA3 (PPO)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "AARP Medicare Advantage Patriot No RX WA-MA3 (PPO)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H2001-153-0",
+          "parent_fpi": "6a8c9aa7-1b40-5c91-afd3-d6b631ff414a",
+          "f_plan_id": "764fbd09-4f6d-4dda-acb9-9615bdf330b7",
+          "plan_name": "AARP Medicare Advantage from UHC ME-0002 (PPO)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "AARP Medicare Advantage from UHC ME-0002 (PPO)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H2001-17-0",
+          "parent_fpi": "6a8c9aa7-1b40-5c91-afd3-d6b631ff414a",
+          "f_plan_id": "4bf42035-2823-4ccb-9101-5e47cac0cf0c",
+          "plan_name": "AARP Medicare Advantage from UHC UT-0001 (PPO)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "AARP Medicare Advantage from UHC UT-0001 (PPO)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H2001-21-0",
+          "parent_fpi": "6a8c9aa7-1b40-5c91-afd3-d6b631ff414a",
+          "f_plan_id": "67ebc719-f215-407a-b096-be25b1310d57",
+          "plan_name": "AARP Medicare Advantage Patriot No Rx ME-MA01 (PPO)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "AARP Medicare Advantage Patriot No Rx ME-MA01 (PPO)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H2001-23-0",
+          "parent_fpi": "6a8c9aa7-1b40-5c91-afd3-d6b631ff414a",
+          "f_plan_id": "11457ab1-db72-4408-b12b-ba831ff021fb",
+          "plan_name": "AARP Medicare Advantage from UHC UT-0002 (PPO)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "AARP Medicare Advantage from UHC UT-0002 (PPO)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H2001-28-0",
+          "parent_fpi": "6a8c9aa7-1b40-5c91-afd3-d6b631ff414a",
+          "f_plan_id": "52ea8dc2-72b3-47dc-b0ab-51fb1471683d",
+          "plan_name": "UHC Medicare Advantage NH-001A (PPO)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "UHC Medicare Advantage NH-001A (PPO)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H2001-30-0",
+          "parent_fpi": "6a8c9aa7-1b40-5c91-afd3-d6b631ff414a",
+          "f_plan_id": "ae37a3a5-c944-40a3-9d9c-07f40d7c5993",
+          "plan_name": "UHC Dual Complete WV-Q1 (PPO D-SNP)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "UHC Dual Complete WV-Q1 (PPO D-SNP)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H2001-31-0",
+          "parent_fpi": "6a8c9aa7-1b40-5c91-afd3-d6b631ff414a",
+          "f_plan_id": "71a6a122-2b07-4eb4-8f45-42c0f533c24b",
+          "plan_name": "UHC Dual Complete CT-S001 (PPO D-SNP)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "UHC Dual Complete CT-S001 (PPO D-SNP)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H2001-32-0",
+          "parent_fpi": "6a8c9aa7-1b40-5c91-afd3-d6b631ff414a",
+          "f_plan_id": "3b6042b7-21dd-4811-81b8-63713b5841d0",
+          "plan_name": "UHC Dual Complete SC-S001 (PPO D-SNP)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "UHC Dual Complete SC-S001 (PPO D-SNP)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H2001-34-0",
+          "parent_fpi": "6a8c9aa7-1b40-5c91-afd3-d6b631ff414a",
+          "f_plan_id": "f76bd3c7-dcec-4084-84be-a56b92ca9df0",
+          "plan_name": "UHC Dual Complete AR-Q1 (PPO D-SNP)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "UHC Dual Complete AR-Q1 (PPO D-SNP)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H2001-35-0",
+          "parent_fpi": "6a8c9aa7-1b40-5c91-afd3-d6b631ff414a",
+          "f_plan_id": "23e3cd64-ecb8-433f-a3da-95147d563ccc",
+          "plan_name": "UHC Dual Advantage AR-V1 (PPO D-SNP)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "UHC Dual Advantage AR-V1 (PPO D-SNP)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H2001-36-0",
+          "parent_fpi": "6a8c9aa7-1b40-5c91-afd3-d6b631ff414a",
+          "f_plan_id": "7a389081-50c0-43ea-b0c7-4e8ed86e7b58",
+          "plan_name": "UHC Complete Care Support AZ-1A (PPO C-SNP)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "UHC Complete Care Support AZ-1A (PPO C-SNP)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H2001-37-0",
+          "parent_fpi": "6a8c9aa7-1b40-5c91-afd3-d6b631ff414a",
+          "f_plan_id": "42f69273-2408-4a6f-b13d-2f7a55b6d5ed",
+          "plan_name": "UHC Complete Care Support ST-1A (PPO C-SNP)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "UHC Complete Care Support ST-1A (PPO C-SNP)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H2001-38-0",
+          "parent_fpi": "6a8c9aa7-1b40-5c91-afd3-d6b631ff414a",
+          "f_plan_id": "232e3faf-1fce-4ad1-8422-80da5eb53913",
+          "plan_name": "UHC Complete Care Support IL-1A (PPO C-SNP)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "UHC Complete Care Support IL-1A (PPO C-SNP)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H2001-39-0",
+          "parent_fpi": "6a8c9aa7-1b40-5c91-afd3-d6b631ff414a",
+          "f_plan_id": "d12a4400-c4f8-4e73-b41c-445845e8a289",
+          "plan_name": "UHC Dual Complete MI-S001 (PPO D-SNP)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "UHC Dual Complete MI-S001 (PPO D-SNP)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H2001-40-0",
+          "parent_fpi": "6a8c9aa7-1b40-5c91-afd3-d6b631ff414a",
+          "f_plan_id": "6a5d0c32-43b4-42c0-b3b4-03c7d856a09e",
+          "plan_name": "UHC Dual Complete MO-Q2 (PPO D-SNP)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "UHC Dual Complete MO-Q2 (PPO D-SNP)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H2001-41-0",
+          "parent_fpi": "6a8c9aa7-1b40-5c91-afd3-d6b631ff414a",
+          "f_plan_id": "ac5d2cf0-a65c-4150-b436-7a789e93bbd7",
+          "plan_name": "UHC Dual Complete MT-S001 (PPO D-SNP)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "UHC Dual Complete MT-S001 (PPO D-SNP)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H2001-42-0",
+          "parent_fpi": "6a8c9aa7-1b40-5c91-afd3-d6b631ff414a",
+          "f_plan_id": "9d6558bf-8eaf-45c2-9d0e-c6c9794bb9bb",
+          "plan_name": "UHC Complete Care Support NM-1A (PPO C-SNP)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "UHC Complete Care Support NM-1A (PPO C-SNP)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H2001-43-0",
+          "parent_fpi": "6a8c9aa7-1b40-5c91-afd3-d6b631ff414a",
+          "f_plan_id": "34bb7f3e-c5a8-480d-b788-5933050ff809",
+          "plan_name": "UHC Complete Care Support EP-1A (PPO C-SNP)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "UHC Complete Care Support EP-1A (PPO C-SNP)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H2001-44-0",
+          "parent_fpi": "6a8c9aa7-1b40-5c91-afd3-d6b631ff414a",
+          "f_plan_id": "f310f27d-3cb3-4dcb-9804-030882673872",
+          "plan_name": "UHC Complete Care Support NM-2A (PPO C-SNP)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "UHC Complete Care Support NM-2A (PPO C-SNP)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H2001-45-0",
+          "parent_fpi": "6a8c9aa7-1b40-5c91-afd3-d6b631ff414a",
+          "f_plan_id": "2248c974-e2b7-4721-ba99-834b4dc30702",
+          "plan_name": "UHC Complete Care Support OR-1A (PPO C-SNP)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "UHC Complete Care Support OR-1A (PPO C-SNP)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H2001-46-0",
+          "parent_fpi": "6a8c9aa7-1b40-5c91-afd3-d6b631ff414a",
+          "f_plan_id": "edef3b8e-0eb8-4ef3-b848-74bf24bbd6be",
+          "plan_name": "UHC Dual Complete SD-Q1 (PPO D-SNP)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "UHC Dual Complete SD-Q1 (PPO D-SNP)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H2001-47-0",
+          "parent_fpi": "6a8c9aa7-1b40-5c91-afd3-d6b631ff414a",
+          "f_plan_id": "bd2e634a-1ed2-4849-8f91-2c1992be891d",
+          "plan_name": "UHC Dual Complete UT-Q1 (PPO D-SNP)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "UHC Dual Complete UT-Q1 (PPO D-SNP)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H2001-48-0",
+          "parent_fpi": "6a8c9aa7-1b40-5c91-afd3-d6b631ff414a",
+          "f_plan_id": "0e9cb0fc-3947-4b31-bb0a-56c49c0c4550",
+          "plan_name": "UHC Dual Advantage UT-V1 (PPO D-SNP)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "UHC Dual Advantage UT-V1 (PPO D-SNP)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H2001-50-0",
+          "parent_fpi": "6a8c9aa7-1b40-5c91-afd3-d6b631ff414a",
+          "f_plan_id": "20a93c78-3881-4173-9ce9-7d3e6f8ca7e8",
+          "plan_name": "UHC Complete Care Support ID-1A (PPO C-SNP)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "UHC Complete Care Support ID-1A (PPO C-SNP)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H2001-51-0",
+          "parent_fpi": "6a8c9aa7-1b40-5c91-afd3-d6b631ff414a",
+          "f_plan_id": "7b5bdd2c-2e59-4e1d-b1b1-f1c59eac1919",
+          "plan_name": "UHC Dual Complete WA-S5 (PPO D-SNP)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "UHC Dual Complete WA-S5 (PPO D-SNP)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H2001-52-0",
+          "parent_fpi": "6a8c9aa7-1b40-5c91-afd3-d6b631ff414a",
+          "f_plan_id": "a0ebf032-3934-4cac-b0f1-9af77540973e",
+          "plan_name": "UHC Dual Advantage CO-V1 (PPO D-SNP)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "UHC Dual Advantage CO-V1 (PPO D-SNP)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H2001-53-0",
+          "parent_fpi": "6a8c9aa7-1b40-5c91-afd3-d6b631ff414a",
+          "f_plan_id": "ec6bc578-0f93-4bd0-b6bb-3ff61a891598",
+          "plan_name": "UHC Dual Complete CO-Q2 (PPO D-SNP)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "UHC Dual Complete CO-Q2 (PPO D-SNP)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H2001-54-0",
+          "parent_fpi": "6a8c9aa7-1b40-5c91-afd3-d6b631ff414a",
+          "f_plan_id": "2fdb630d-6405-4c84-b4dc-e0f0b5083495",
+          "plan_name": "UHC Dual Complete NE-S002 (PPO D-SNP)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "UHC Dual Complete NE-S002 (PPO D-SNP)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H2001-55-0",
+          "parent_fpi": "6a8c9aa7-1b40-5c91-afd3-d6b631ff414a",
+          "f_plan_id": "da4b818a-f2e7-47c5-8eea-d930affd83eb",
+          "plan_name": "UHC Complete Care MO-1 (PPO C-SNP)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "UHC Complete Care MO-1 (PPO C-SNP)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H2001-56-0",
+          "parent_fpi": "6a8c9aa7-1b40-5c91-afd3-d6b631ff414a",
+          "f_plan_id": "cdd99048-c0d7-4cb3-8ff0-85a8a300c515",
+          "plan_name": "UHC Dual Complete OK-S001 (PPO D-SNP)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "UHC Dual Complete OK-S001 (PPO D-SNP)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H2001-59-0",
+          "parent_fpi": "6a8c9aa7-1b40-5c91-afd3-d6b631ff414a",
+          "f_plan_id": "fbdad7a1-efbd-4c7b-af72-01b6025c0c74",
+          "plan_name": "UHC Dual Advantage SC-V1 (PPO D-SNP)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "UHC Dual Advantage SC-V1 (PPO D-SNP)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H2001-60-0",
+          "parent_fpi": "6a8c9aa7-1b40-5c91-afd3-d6b631ff414a",
+          "f_plan_id": "a5eec6ff-f577-497d-8eda-5668122579b5",
+          "plan_name": "UHC Complete Care SC-1 (PPO C-SNP)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "UHC Complete Care SC-1 (PPO C-SNP)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H2001-61-0",
+          "parent_fpi": "6a8c9aa7-1b40-5c91-afd3-d6b631ff414a",
+          "f_plan_id": "b1ba20c4-7cfd-4d2a-b163-a157eb91ce84",
+          "plan_name": "UHC Dual Advantage WV-V1 (PPO D-SNP)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "UHC Dual Advantage WV-V1 (PPO D-SNP)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H2001-62-0",
+          "parent_fpi": "6a8c9aa7-1b40-5c91-afd3-d6b631ff414a",
+          "f_plan_id": "3f287116-b966-4a91-baa6-11344f24c12f",
+          "plan_name": "UHC Dual Complete CT-Q001 (PPO D-SNP)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "UHC Dual Complete CT-Q001 (PPO D-SNP)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H2001-63-1",
+          "parent_fpi": "6a8c9aa7-1b40-5c91-afd3-d6b631ff414a",
+          "f_plan_id": "13ae0520-421b-4910-8592-897f65e856d2",
+          "plan_name": "UHC Dual Complete NY-S001 (PPO D-SNP)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "UHC Dual Complete NY-S001 (PPO D-SNP)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H2001-63-2",
+          "parent_fpi": "6a8c9aa7-1b40-5c91-afd3-d6b631ff414a",
+          "f_plan_id": "6d7f5623-02b5-439f-b300-edc1324049da",
+          "plan_name": "UHC Dual Complete NY-S001 (PPO D-SNP)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "UHC Dual Complete NY-S001 (PPO D-SNP)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H2001-65-0",
+          "parent_fpi": "6a8c9aa7-1b40-5c91-afd3-d6b631ff414a",
+          "f_plan_id": "c053dc9f-91c7-4030-921a-b1a118151bb0",
+          "plan_name": "UHC Dual Complete AR-S2 (PPO D-SNP)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "UHC Dual Complete AR-S2 (PPO D-SNP)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H2001-66-0",
+          "parent_fpi": "6a8c9aa7-1b40-5c91-afd3-d6b631ff414a",
+          "f_plan_id": "183dfe2c-44a2-4787-adda-8b0cc305a182",
+          "plan_name": "UHC Dual Complete CT-S2 (PPO D-SNP)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "UHC Dual Complete CT-S2 (PPO D-SNP)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H2001-68-1",
+          "parent_fpi": "6a8c9aa7-1b40-5c91-afd3-d6b631ff414a",
+          "f_plan_id": "af8ebb99-9f78-4436-8ab8-872dcbaf05b8",
+          "plan_name": "UHC Dual Complete ME-S1 (PPO D-SNP)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "UHC Dual Complete ME-S1 (PPO D-SNP)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H2001-68-2",
+          "parent_fpi": "6a8c9aa7-1b40-5c91-afd3-d6b631ff414a",
+          "f_plan_id": "4efa91d1-2ca9-49c0-8850-a6d32cff904d",
+          "plan_name": "UHC Dual Complete ME-S1 (PPO D-SNP)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "UHC Dual Complete ME-S1 (PPO D-SNP)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H2001-69-1",
+          "parent_fpi": "6a8c9aa7-1b40-5c91-afd3-d6b631ff414a",
+          "f_plan_id": "41f1eb2c-71d0-4d1b-aa2d-16138898aec9",
+          "plan_name": "UHC Dual Complete ME-Q2 (PPO D-SNP)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "UHC Dual Complete ME-Q2 (PPO D-SNP)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H2001-69-2",
+          "parent_fpi": "6a8c9aa7-1b40-5c91-afd3-d6b631ff414a",
+          "f_plan_id": "bab5d276-0850-4461-8ddf-4dae721f9c44",
+          "plan_name": "UHC Dual Complete ME-Q2 (PPO D-SNP)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "UHC Dual Complete ME-Q2 (PPO D-SNP)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H2001-70-0",
+          "parent_fpi": "6a8c9aa7-1b40-5c91-afd3-d6b631ff414a",
+          "f_plan_id": "c3749508-f4e9-4e99-ade8-7eb97e3146f6",
+          "plan_name": "UHC Complete Care NM-11 (PPO C-SNP)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "UHC Complete Care NM-11 (PPO C-SNP)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H2001-75-0",
+          "parent_fpi": "6a8c9aa7-1b40-5c91-afd3-d6b631ff414a",
+          "f_plan_id": "00525923-345b-4bdd-8bc4-b19e5df3ba77",
+          "plan_name": "UHC Dual Complete SC-S2 (PPO D-SNP)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "UHC Dual Complete SC-S2 (PPO D-SNP)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H2001-76-0",
+          "parent_fpi": "6a8c9aa7-1b40-5c91-afd3-d6b631ff414a",
+          "f_plan_id": "9f5b2a05-58ce-4944-9ba0-987d4a9ae193",
+          "plan_name": "UHC Complete Care Support SC-7 (PPO C-SNP)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "UHC Complete Care Support SC-7 (PPO C-SNP)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H2001-77-0",
+          "parent_fpi": "6a8c9aa7-1b40-5c91-afd3-d6b631ff414a",
+          "f_plan_id": "583f9a1d-ff52-46c0-afe3-3e0a1b4bcd33",
+          "plan_name": "UHC Dual Complete SD-S2 (PPO D-SNP)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "UHC Dual Complete SD-S2 (PPO D-SNP)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H2001-78-0",
+          "parent_fpi": "6a8c9aa7-1b40-5c91-afd3-d6b631ff414a",
+          "f_plan_id": "c1f71c79-1102-4c1f-b987-d87ed34dd097",
+          "plan_name": "UHC Dual Complete WA-S1 (PPO D-SNP)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "UHC Dual Complete WA-S1 (PPO D-SNP)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H2001-79-0",
+          "parent_fpi": "6a8c9aa7-1b40-5c91-afd3-d6b631ff414a",
+          "f_plan_id": "daf5d7b1-cdd4-4d47-b47c-3cc429ef3cfa",
+          "plan_name": "UHC Dual Complete WA-Q1 (PPO D-SNP)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "UHC Dual Complete WA-Q1 (PPO D-SNP)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H2001-80-0",
+          "parent_fpi": "6a8c9aa7-1b40-5c91-afd3-d6b631ff414a",
+          "f_plan_id": "8a9b0741-5173-49f7-8472-199948f59fad",
+          "plan_name": "UHC Dual Advantage WA-V2 (PPO D-SNP)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "UHC Dual Advantage WA-V2 (PPO D-SNP)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H2001-81-0",
+          "parent_fpi": "6a8c9aa7-1b40-5c91-afd3-d6b631ff414a",
+          "f_plan_id": "dbb137ac-6bd7-4cfe-af91-13b5bccc6bda",
+          "plan_name": "UHC Dual Complete WA-S2 (PPO D-SNP)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "UHC Dual Complete WA-S2 (PPO D-SNP)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H2001-82-0",
+          "parent_fpi": "6a8c9aa7-1b40-5c91-afd3-d6b631ff414a",
+          "f_plan_id": "7836d8c7-508c-42f4-a34e-80593f8bd6c3",
+          "plan_name": "UHC Dual Complete WV-S2 (PPO D-SNP)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "UHC Dual Complete WV-S2 (PPO D-SNP)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H2001-85-0",
+          "parent_fpi": "6a8c9aa7-1b40-5c91-afd3-d6b631ff414a",
+          "f_plan_id": "c393c58d-98d2-4aaa-bda5-4bab25e9007c",
+          "plan_name": "UHC Dual Complete ND-S1 (PPO D-SNP)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "UHC Dual Complete ND-S1 (PPO D-SNP)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H2001-90-0",
+          "parent_fpi": "6a8c9aa7-1b40-5c91-afd3-d6b631ff414a",
+          "f_plan_id": "afa82f0a-4fc2-48b9-91ea-dba137f97c0b",
+          "plan_name": "AARP Medicare Advantage from UHC NC-0001 (PPO)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "AARP Medicare Advantage from UHC NC-0001 (PPO)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H2001-94-0",
+          "parent_fpi": "6a8c9aa7-1b40-5c91-afd3-d6b631ff414a",
+          "f_plan_id": "498586d1-269f-4ed8-a039-cde7aa74a247",
+          "plan_name": "AARP Medicare Advantage from UHC TN-0002 (PPO)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "AARP Medicare Advantage from UHC TN-0002 (PPO)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H2001-95-0",
+          "parent_fpi": "6a8c9aa7-1b40-5c91-afd3-d6b631ff414a",
+          "f_plan_id": "8837a9b2-fb6e-4c9b-a20f-398da47ce8f8",
+          "plan_name": "AARP Medicare Advantage from UHC VA-0003 (PPO)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "AARP Medicare Advantage from UHC VA-0003 (PPO)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H2001-96-0",
+          "parent_fpi": "6a8c9aa7-1b40-5c91-afd3-d6b631ff414a",
+          "f_plan_id": "04c57b56-a5b0-4f9c-b16b-ec62282019c2",
+          "plan_name": "AARP Medicare Advantage from UHC VA-0004 (PPO)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "AARP Medicare Advantage from UHC VA-0004 (PPO)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H2001-97-0",
+          "parent_fpi": "6a8c9aa7-1b40-5c91-afd3-d6b631ff414a",
+          "f_plan_id": "9af38dc7-2ea2-4519-bb00-61efa1f5775a",
+          "plan_name": "AARP Medicare Advantage from UHC VA-0005 (PPO)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "AARP Medicare Advantage from UHC VA-0005 (PPO)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H2001-98-0",
+          "parent_fpi": "6a8c9aa7-1b40-5c91-afd3-d6b631ff414a",
+          "f_plan_id": "f1235415-ce71-421a-868b-721048c2c50c",
+          "plan_name": "AARP Medicare Advantage Essentials from UHC VA-6 (PPO)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "AARP Medicare Advantage Essentials from UHC VA-6 (PPO)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H2001-99-0",
+          "parent_fpi": "6a8c9aa7-1b40-5c91-afd3-d6b631ff414a",
+          "f_plan_id": "4774bf4d-7eef-4fa7-8619-faa284aa39e4",
+          "plan_name": "AARP Medicare Advantage Patriot No Rx VA-MA01 (PPO)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "AARP Medicare Advantage Patriot No Rx VA-MA01 (PPO)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H5652-9-0",
+          "parent_fpi": "6a8c9aa7-1b40-5c91-afd3-d6b631ff414a",
+          "f_plan_id": "4c3982c4-ec88-487b-ae96-140b1f4e755d",
+          "plan_name": "AARP Medicare Advantage from UHC PA-19 (HMO-POS)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "AARP Medicare Advantage from UHC PA-19 (HMO-POS)"
+          ]
+        }
+      ],
+      "plan_group_string_search_match": [
+        "SIERRA HEALTH AND LIFE INSURANCE COMPANY, INC.",
+        "UnitedHealthcare"
+      ],
+      "plan_endpoints": {}
+    }
+  ],
+  "is_seeded": false
+}
