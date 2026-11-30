@@ -1,0 +1,99 @@
+{
+  "copied_from_url": null,
+  "resourceType": "http://hl7.org/fhir/us/fast-ndh/StructureDefinition/NDHPayerWellknownDefinition",
+  "line_of_business": "medicare_advantage",
+  "identifier": [
+    {
+      "system": "https://directory.cms.gov/payer_identification_system/fpi",
+      "value": "b2994719-fa17-53de-927a-394aff59a342",
+      "is_fpi": true,
+      "payerLegalName": "Preferred Care Network, Inc.",
+      "payerContactWebsite": "PLACEHOLDER-PENDING-CONFIRMATION",
+      "payer_level_string_search_matches": [
+        "Preferred Care Network, Inc.",
+        "UnitedHealthcare"
+      ],
+      "fpi_source_system": "https://directory.cms.gov/payer_identification_system/ein",
+      "fpi_source_value": "01-0788576"
+    },
+    {
+      "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id",
+      "value": "H5420",
+      "is_fpi": false,
+      "parent_fpi": "b2994719-fa17-53de-927a-394aff59a342",
+      "notes": "Medicare Advantage/Part D contract held by this payer. Crosswalk identifier only.",
+      "expiration": "current"
+    }
+  ],
+  "index_endpoints": {
+    "davinci_pdex_provider_directory_endpoint#1.1": "https://flex.optum.com/fhirpublic/R4/",
+    "carin_bluebutton_endpoint#2.0": "https://flex.optum.com/fhir/R4/",
+    "davinci_pdex_payer_endpoint#2.1": "https://flex.optum.com/fhir/R4/",
+    "davinci_pdex_provider_endpoint#1.1": "https://apigw.optum.com/oihub/fhirprovideraccess/v1/R4/{payerId}/{lob}/",
+    "davinci_crd_hook_endpoint#1.1": "https://apigw.optum.com/oihub/fhirpriorauth/v1/cdsHooksServer/{payerId}/{lob}/api/cds-services",
+    "davinci_dtr_qpackage_endpoint#1.2": "https://apigw.optum.com/oihub/fhirpriorauth/v1/fhirpa/R4/{payerId}/{lob}/",
+    "davinci_pas_submission_endpoint#1.2": "https://apigw.optum.com/oihub/fhirpriorauth/v1/fhirpa/R4/{payerId}/{lob}/",
+    "ndh_meta_fhir_signup_url": [
+      "https://flex.optum.com/portal/homepage",
+      "https://marketplace.optum.com/products/optum-real-for-medical/optum-real-apis-for-medical-providers"
+    ],
+    "ndh_meta_documentation_url": [
+      "https://www.uhc.com/legal/interoperability-apis",
+      "https://developer.optum.com/optumreal-medical/reference/overview-interoperability"
+    ]
+  },
+  "index_endpoints_sandbox": {
+    "davinci_pdex_provider_directory_endpoint#1.1": "https://flex.optum.com/fhir/sandbox/R4/",
+    "carin_bluebutton_endpoint#2.0": "https://flex.optum.com/fhir/sandbox/R4/",
+    "davinci_pdex_payer_endpoint#2.1": "PLACEHOLDER-PENDING-CONFIRMATION",
+    "davinci_pdex_provider_endpoint#1.1": "https://sandbox-apigw.optum.com/oihub/fhirprovideraccess/v1/R4/{payerId}/{lob}/",
+    "davinci_crd_hook_endpoint#1.1": "https://sandbox-apigw.optum.com/oihub/fhirpriorauth/v1/cdsHooksServer/{payerId}/{lob}/api/cds-services",
+    "davinci_dtr_qpackage_endpoint#1.2": "https://sandbox-apigw.optum.com/oihub/fhirpriorauth/v1/fhirpa/R4/{payerId}/{lob}/",
+    "davinci_pas_submission_endpoint#1.2": "https://sandbox-apigw.optum.com/oihub/fhirpriorauth/v1/fhirpa/R4/{payerId}/{lob}/"
+  },
+  "plan_groups": [
+    {
+      "plan_identifiers": [
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H5420-1-0",
+          "parent_fpi": "b2994719-fa17-53de-927a-394aff59a342",
+          "f_plan_id": "ec21e384-19e0-426f-9ff9-cb7d6ab8b540",
+          "plan_name": "UHC MedicareMax Medicare Advantage FL-0028 (HMO)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "UHC MedicareMax Medicare Advantage FL-0028 (HMO)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H5420-14-0",
+          "parent_fpi": "b2994719-fa17-53de-927a-394aff59a342",
+          "f_plan_id": "97fb9f69-884c-4f9f-bb92-f7e0eb59ca1f",
+          "plan_name": "UHC MedicareMax Complete Care FL-30 (HMO C-SNP)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "UHC MedicareMax Complete Care FL-30 (HMO C-SNP)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H5420-3-0",
+          "parent_fpi": "b2994719-fa17-53de-927a-394aff59a342",
+          "f_plan_id": "efe6e528-c024-4fca-b8bb-330e57d37298",
+          "plan_name": "UHC MedicareMax Medicare Advantage FL-0029 (HMO)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "UHC MedicareMax Medicare Advantage FL-0029 (HMO)"
+          ]
+        }
+      ],
+      "plan_group_string_search_match": [
+        "Preferred Care Network, Inc.",
+        "UnitedHealthcare"
+      ],
+      "plan_endpoints": {}
+    }
+  ],
+  "is_seeded": false
+}

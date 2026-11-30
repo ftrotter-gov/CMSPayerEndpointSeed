@@ -1,0 +1,418 @@
+{
+  "copied_from_url": null,
+  "resourceType": "http://hl7.org/fhir/us/fast-ndh/StructureDefinition/NDHPayerWellknownDefinition",
+  "line_of_business": "medicare_advantage",
+  "identifier": [
+    {
+      "system": "https://directory.cms.gov/payer_identification_system/fpi",
+      "value": "4b5733ec-d3f0-51a0-a027-fb8c75fe8fb8",
+      "is_fpi": true,
+      "payerLegalName": "PREFERRED CARE PARTNERS, INC.",
+      "payerContactWebsite": "PLACEHOLDER-PENDING-CONFIRMATION",
+      "payer_level_string_search_matches": [
+        "PREFERRED CARE PARTNERS, INC.",
+        "UnitedHealthcare"
+      ],
+      "fpi_source_system": "https://directory.cms.gov/payer_identification_system/ein",
+      "fpi_source_value": "65-0885893"
+    },
+    {
+      "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id",
+      "value": "H1045",
+      "is_fpi": false,
+      "parent_fpi": "4b5733ec-d3f0-51a0-a027-fb8c75fe8fb8",
+      "notes": "Medicare Advantage/Part D contract held by this payer. Crosswalk identifier only.",
+      "expiration": "current"
+    }
+  ],
+  "index_endpoints": {
+    "davinci_pdex_provider_directory_endpoint#1.1": "https://flex.optum.com/fhirpublic/R4/",
+    "carin_bluebutton_endpoint#2.0": "https://flex.optum.com/fhir/R4/",
+    "davinci_pdex_payer_endpoint#2.1": "https://flex.optum.com/fhir/R4/",
+    "davinci_pdex_provider_endpoint#1.1": "https://apigw.optum.com/oihub/fhirprovideraccess/v1/R4/{payerId}/{lob}/",
+    "davinci_crd_hook_endpoint#1.1": "https://apigw.optum.com/oihub/fhirpriorauth/v1/cdsHooksServer/{payerId}/{lob}/api/cds-services",
+    "davinci_dtr_qpackage_endpoint#1.2": "https://apigw.optum.com/oihub/fhirpriorauth/v1/fhirpa/R4/{payerId}/{lob}/",
+    "davinci_pas_submission_endpoint#1.2": "https://apigw.optum.com/oihub/fhirpriorauth/v1/fhirpa/R4/{payerId}/{lob}/",
+    "ndh_meta_fhir_signup_url": [
+      "https://flex.optum.com/portal/homepage",
+      "https://marketplace.optum.com/products/optum-real-for-medical/optum-real-apis-for-medical-providers"
+    ],
+    "ndh_meta_documentation_url": [
+      "https://www.uhc.com/legal/interoperability-apis",
+      "https://developer.optum.com/optumreal-medical/reference/overview-interoperability"
+    ]
+  },
+  "index_endpoints_sandbox": {
+    "davinci_pdex_provider_directory_endpoint#1.1": "https://flex.optum.com/fhir/sandbox/R4/",
+    "carin_bluebutton_endpoint#2.0": "https://flex.optum.com/fhir/sandbox/R4/",
+    "davinci_pdex_payer_endpoint#2.1": "PLACEHOLDER-PENDING-CONFIRMATION",
+    "davinci_pdex_provider_endpoint#1.1": "https://sandbox-apigw.optum.com/oihub/fhirprovideraccess/v1/R4/{payerId}/{lob}/",
+    "davinci_crd_hook_endpoint#1.1": "https://sandbox-apigw.optum.com/oihub/fhirpriorauth/v1/cdsHooksServer/{payerId}/{lob}/api/cds-services",
+    "davinci_dtr_qpackage_endpoint#1.2": "https://sandbox-apigw.optum.com/oihub/fhirpriorauth/v1/fhirpa/R4/{payerId}/{lob}/",
+    "davinci_pas_submission_endpoint#1.2": "https://sandbox-apigw.optum.com/oihub/fhirpriorauth/v1/fhirpa/R4/{payerId}/{lob}/"
+  },
+  "plan_groups": [
+    {
+      "plan_identifiers": [
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H1045-1-0",
+          "parent_fpi": "4b5733ec-d3f0-51a0-a027-fb8c75fe8fb8",
+          "f_plan_id": "3a90feda-8341-45f1-a903-d55e4d905ed6",
+          "plan_name": "UHC Preferred Medicare Advantage FL-0001 (HMO)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "UHC Preferred Medicare Advantage FL-0001 (HMO)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H1045-12-0",
+          "parent_fpi": "4b5733ec-d3f0-51a0-a027-fb8c75fe8fb8",
+          "f_plan_id": "23d340d3-30c0-4554-afa4-8a759ab586b7",
+          "plan_name": "UHC Preferred Dual Complete FL-QV4 (HMO D-SNP)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "UHC Preferred Dual Complete FL-QV4 (HMO D-SNP)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H1045-18-0",
+          "parent_fpi": "4b5733ec-d3f0-51a0-a027-fb8c75fe8fb8",
+          "f_plan_id": "92dbf339-1083-4276-bc4f-249830e94d85",
+          "plan_name": "UHC Preferred Complete Care FL-0003 (HMO C-SNP)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "UHC Preferred Complete Care FL-0003 (HMO C-SNP)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H1045-25-0",
+          "parent_fpi": "4b5733ec-d3f0-51a0-a027-fb8c75fe8fb8",
+          "f_plan_id": "e2ce3a23-a4d6-47d7-9116-3510caaafeb0",
+          "plan_name": "UHC The Villages Medicare Advantage FL-0004 (HMO-POS)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "UHC The Villages Medicare Advantage FL-0004 (HMO-POS)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H1045-26-0",
+          "parent_fpi": "4b5733ec-d3f0-51a0-a027-fb8c75fe8fb8",
+          "f_plan_id": "14a7a208-7547-4ef9-ba92-dee4937ec5f1",
+          "plan_name": "AARP Medicare Advantage from UHC FL-0005 (HMO-POS)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "AARP Medicare Advantage from UHC FL-0005 (HMO-POS)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H1045-28-0",
+          "parent_fpi": "4b5733ec-d3f0-51a0-a027-fb8c75fe8fb8",
+          "f_plan_id": "3fbcb93e-e887-4897-b48d-407af186c8f2",
+          "plan_name": "AARP Medicare Advantage from UHC FL-0006 (HMO-POS)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "AARP Medicare Advantage from UHC FL-0006 (HMO-POS)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H1045-30-0",
+          "parent_fpi": "4b5733ec-d3f0-51a0-a027-fb8c75fe8fb8",
+          "f_plan_id": "d85f3ebb-7fba-4d50-9790-935c6d5e628d",
+          "plan_name": "AARP Medicare Advantage from UHC FL-0007 (HMO-POS)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "AARP Medicare Advantage from UHC FL-0007 (HMO-POS)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H1045-31-0",
+          "parent_fpi": "4b5733ec-d3f0-51a0-a027-fb8c75fe8fb8",
+          "f_plan_id": "2460e752-5b26-4c02-a6a6-dc6f36481c34",
+          "plan_name": "AARP Medicare Advantage from UHC FL-0008 (HMO-POS)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "AARP Medicare Advantage from UHC FL-0008 (HMO-POS)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H1045-33-0",
+          "parent_fpi": "4b5733ec-d3f0-51a0-a027-fb8c75fe8fb8",
+          "f_plan_id": "184dfb2a-a0e8-48e8-a1a2-08484011231f",
+          "plan_name": "AARP Medicare Advantage from UHC FL-0009 (HMO-POS)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "AARP Medicare Advantage from UHC FL-0009 (HMO-POS)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H1045-34-0",
+          "parent_fpi": "4b5733ec-d3f0-51a0-a027-fb8c75fe8fb8",
+          "f_plan_id": "261912bd-7b5d-4be9-ac5f-a605a37aa049",
+          "plan_name": "AARP Medicare Advantage from UHC FL-0010 (HMO-POS)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "AARP Medicare Advantage from UHC FL-0010 (HMO-POS)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H1045-36-0",
+          "parent_fpi": "4b5733ec-d3f0-51a0-a027-fb8c75fe8fb8",
+          "f_plan_id": "12361a85-05b4-4daf-966e-2c380c9b6644",
+          "plan_name": "AARP Medicare Advantage from UHC FL-001P (HMO-POS)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "AARP Medicare Advantage from UHC FL-001P (HMO-POS)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H1045-37-0",
+          "parent_fpi": "4b5733ec-d3f0-51a0-a027-fb8c75fe8fb8",
+          "f_plan_id": "b9a85961-78e6-4c72-8778-5769444fcba3",
+          "plan_name": "UHC Preferred Medicare Advantage FL-002P (HMO)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "UHC Preferred Medicare Advantage FL-002P (HMO)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H1045-38-0",
+          "parent_fpi": "4b5733ec-d3f0-51a0-a027-fb8c75fe8fb8",
+          "f_plan_id": "cbc769a6-b03a-401e-8694-211aa557260b",
+          "plan_name": "UHC Preferred Dual Complete FL-QV1P (HMO D-SNP)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "UHC Preferred Dual Complete FL-QV1P (HMO D-SNP)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H1045-39-0",
+          "parent_fpi": "4b5733ec-d3f0-51a0-a027-fb8c75fe8fb8",
+          "f_plan_id": "f93d399a-0de2-4e8c-b160-2ae143024f3b",
+          "plan_name": "UHC Dual Complete FL-QV2 (HMO-POS D-SNP)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "UHC Dual Complete FL-QV2 (HMO-POS D-SNP)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H1045-41-0",
+          "parent_fpi": "4b5733ec-d3f0-51a0-a027-fb8c75fe8fb8",
+          "f_plan_id": "ee63a2e6-f7a2-4352-b605-0bb2400e21a8",
+          "plan_name": "AARP Medicare Advantage from UHC FL-0011 (HMO-POS)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "AARP Medicare Advantage from UHC FL-0011 (HMO-POS)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H1045-42-0",
+          "parent_fpi": "4b5733ec-d3f0-51a0-a027-fb8c75fe8fb8",
+          "f_plan_id": "671bcf00-a858-4e90-9e8e-72aaa4e375f6",
+          "plan_name": "AARP Medicare Advantage from UHC FL-0012 (HMO-POS)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "AARP Medicare Advantage from UHC FL-0012 (HMO-POS)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H1045-43-0",
+          "parent_fpi": "4b5733ec-d3f0-51a0-a027-fb8c75fe8fb8",
+          "f_plan_id": "6e40aa33-1b9a-4572-ae61-d0bfc1023419",
+          "plan_name": "AARP Medicare Advantage from UHC FL-0013 (HMO-POS)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "AARP Medicare Advantage from UHC FL-0013 (HMO-POS)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H1045-45-0",
+          "parent_fpi": "4b5733ec-d3f0-51a0-a027-fb8c75fe8fb8",
+          "f_plan_id": "d0f43566-9b3a-455d-8484-879de3d1ecc6",
+          "plan_name": "AARP Medicare Advantage from UHC FL-003P (HMO-POS)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "AARP Medicare Advantage from UHC FL-003P (HMO-POS)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H1045-48-1",
+          "parent_fpi": "4b5733ec-d3f0-51a0-a027-fb8c75fe8fb8",
+          "f_plan_id": "5457e5b3-3d5f-4802-82c5-d6047a0afd5f",
+          "plan_name": "UHC Complete Care FL-14 (HMO-POS C-SNP)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "UHC Complete Care FL-14 (HMO-POS C-SNP)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H1045-48-2",
+          "parent_fpi": "4b5733ec-d3f0-51a0-a027-fb8c75fe8fb8",
+          "f_plan_id": "ec394e52-0d99-4ac3-95db-6eb03522fa57",
+          "plan_name": "UHC Complete Care FL-14 (HMO-POS C-SNP)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "UHC Complete Care FL-14 (HMO-POS C-SNP)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H1045-48-3",
+          "parent_fpi": "4b5733ec-d3f0-51a0-a027-fb8c75fe8fb8",
+          "f_plan_id": "fc81aa1b-28ae-4ebe-8e1c-3ab434bfa445",
+          "plan_name": "UHC Complete Care FL-14 (HMO-POS C-SNP)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "UHC Complete Care FL-14 (HMO-POS C-SNP)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H1045-5-0",
+          "parent_fpi": "4b5733ec-d3f0-51a0-a027-fb8c75fe8fb8",
+          "f_plan_id": "35f7d3c5-3e9b-439e-b1d0-58092435aee9",
+          "plan_name": "UHC Preferred Medicare Advantage FL-0002 (HMO)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "UHC Preferred Medicare Advantage FL-0002 (HMO)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H1045-55-0",
+          "parent_fpi": "4b5733ec-d3f0-51a0-a027-fb8c75fe8fb8",
+          "f_plan_id": "aee3cf26-aa66-4790-ad4f-502a2ed7588c",
+          "plan_name": "AARP Medicare Advantage from UHC FL-0015 (HMO-POS)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "AARP Medicare Advantage from UHC FL-0015 (HMO-POS)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H1045-56-0",
+          "parent_fpi": "4b5733ec-d3f0-51a0-a027-fb8c75fe8fb8",
+          "f_plan_id": "0622a3db-d858-4f44-9269-96d06646bdf0",
+          "plan_name": "UHC The Villages Medicare Advantage FL-004P (HMO-POS)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "UHC The Villages Medicare Advantage FL-004P (HMO-POS)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H1045-59-0",
+          "parent_fpi": "4b5733ec-d3f0-51a0-a027-fb8c75fe8fb8",
+          "f_plan_id": "c09a8f72-1b79-4a76-9a9a-ca3fb3c0cdda",
+          "plan_name": "AARP Medicare Advantage CareFlex from UHC FL-34 (HMO-POS)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "AARP Medicare Advantage CareFlex from UHC FL-34 (HMO-POS)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H1045-61-0",
+          "parent_fpi": "4b5733ec-d3f0-51a0-a027-fb8c75fe8fb8",
+          "f_plan_id": "0c8cddb6-959c-49b1-adf5-c04a96efa282",
+          "plan_name": "UHC Preferred Dual Complete FL-QV5 (HMO D-SNP)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "UHC Preferred Dual Complete FL-QV5 (HMO D-SNP)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H1045-63-0",
+          "parent_fpi": "4b5733ec-d3f0-51a0-a027-fb8c75fe8fb8",
+          "f_plan_id": "ea502da8-13f3-4be3-af96-b58a450a07b4",
+          "plan_name": "UHC Preferred Dual Complete FL-Y6 (HMO-POS D-SNP)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "UHC Preferred Dual Complete FL-Y6 (HMO-POS D-SNP)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H1045-65-0",
+          "parent_fpi": "4b5733ec-d3f0-51a0-a027-fb8c75fe8fb8",
+          "f_plan_id": "4508a4a2-5381-474c-8915-448d9431d64c",
+          "plan_name": "UHC Preferred Dual Complete FL-Y3P (HMO-POS D-SNP)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "UHC Preferred Dual Complete FL-Y3P (HMO-POS D-SNP)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H1045-67-0",
+          "parent_fpi": "4b5733ec-d3f0-51a0-a027-fb8c75fe8fb8",
+          "f_plan_id": "50852682-1a5a-400e-9d04-35e098a5c484",
+          "plan_name": "AARP Medicare Advantage CareFlex from UHC FL-37 (HMO-POS)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "AARP Medicare Advantage CareFlex from UHC FL-37 (HMO-POS)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H1045-69-0",
+          "parent_fpi": "4b5733ec-d3f0-51a0-a027-fb8c75fe8fb8",
+          "f_plan_id": "eeb99cc1-d7f5-49fe-bc05-1e2994fbbe96",
+          "plan_name": "AARP Medicare Advantage CareFlex from UHC FL-39 (HMO-POS)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "AARP Medicare Advantage CareFlex from UHC FL-39 (HMO-POS)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H1045-71-0",
+          "parent_fpi": "4b5733ec-d3f0-51a0-a027-fb8c75fe8fb8",
+          "f_plan_id": "9e625d84-7122-46f3-aa3d-655fb8e6df6b",
+          "plan_name": "AARP Medicare Advantage Giveback from UHC FL-40 (HMO-POS)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "AARP Medicare Advantage Giveback from UHC FL-40 (HMO-POS)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H1045-73-0",
+          "parent_fpi": "4b5733ec-d3f0-51a0-a027-fb8c75fe8fb8",
+          "f_plan_id": "a1651930-5f4e-4993-9d0f-55acb0b5476c",
+          "plan_name": "UHC Dual Complete FL-Y5 (HMO-POS D-SNP)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "UHC Dual Complete FL-Y5 (HMO-POS D-SNP)"
+          ]
+        }
+      ],
+      "plan_group_string_search_match": [
+        "PREFERRED CARE PARTNERS, INC.",
+        "UnitedHealthcare"
+      ],
+      "plan_endpoints": {}
+    }
+  ],
+  "is_seeded": false
+}

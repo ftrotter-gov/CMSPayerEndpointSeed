@@ -1,0 +1,275 @@
+{
+  "copied_from_url": null,
+  "resourceType": "http://hl7.org/fhir/us/fast-ndh/StructureDefinition/NDHPayerWellknownDefinition",
+  "line_of_business": "medicare_advantage",
+  "identifier": [
+    {
+      "system": "https://directory.cms.gov/payer_identification_system/fpi",
+      "value": "4779a8c4-21d4-57e0-a00e-1e6ac48dc3d3",
+      "is_fpi": true,
+      "payerLegalName": "PEOPLES HEALTH, INC.",
+      "payerContactWebsite": "PLACEHOLDER-PENDING-CONFIRMATION",
+      "payer_level_string_search_matches": [
+        "PEOPLES HEALTH, INC.",
+        "Peoples Health"
+      ],
+      "fpi_source_system": "https://directory.cms.gov/payer_identification_system/ein",
+      "fpi_source_value": "20-5662149"
+    },
+    {
+      "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id",
+      "value": "H1961",
+      "is_fpi": false,
+      "parent_fpi": "4779a8c4-21d4-57e0-a00e-1e6ac48dc3d3",
+      "notes": "Medicare Advantage/Part D contract held by this payer. Crosswalk identifier only.",
+      "expiration": "current"
+    }
+  ],
+  "index_endpoints": {
+    "davinci_pdex_provider_directory_endpoint#1.1": "https://flex.optum.com/fhirpublic/R4/",
+    "carin_bluebutton_endpoint#2.0": "https://flex.optum.com/fhir/R4/",
+    "davinci_pdex_payer_endpoint#2.1": "https://flex.optum.com/fhir/R4/",
+    "davinci_pdex_provider_endpoint#1.1": "https://apigw.optum.com/oihub/fhirprovideraccess/v1/R4/{payerId}/{lob}/",
+    "davinci_crd_hook_endpoint#1.1": "https://apigw.optum.com/oihub/fhirpriorauth/v1/cdsHooksServer/{payerId}/{lob}/api/cds-services",
+    "davinci_dtr_qpackage_endpoint#1.2": "https://apigw.optum.com/oihub/fhirpriorauth/v1/fhirpa/R4/{payerId}/{lob}/",
+    "davinci_pas_submission_endpoint#1.2": "https://apigw.optum.com/oihub/fhirpriorauth/v1/fhirpa/R4/{payerId}/{lob}/",
+    "ndh_meta_fhir_signup_url": [
+      "https://flex.optum.com/portal/homepage",
+      "https://marketplace.optum.com/products/optum-real-for-medical/optum-real-apis-for-medical-providers"
+    ],
+    "ndh_meta_documentation_url": [
+      "https://www.uhc.com/legal/interoperability-apis",
+      "https://developer.optum.com/optumreal-medical/reference/overview-interoperability"
+    ]
+  },
+  "index_endpoints_sandbox": {
+    "davinci_pdex_provider_directory_endpoint#1.1": "https://flex.optum.com/fhir/sandbox/R4/",
+    "carin_bluebutton_endpoint#2.0": "https://flex.optum.com/fhir/sandbox/R4/",
+    "davinci_pdex_payer_endpoint#2.1": "PLACEHOLDER-PENDING-CONFIRMATION",
+    "davinci_pdex_provider_endpoint#1.1": "https://sandbox-apigw.optum.com/oihub/fhirprovideraccess/v1/R4/{payerId}/{lob}/",
+    "davinci_crd_hook_endpoint#1.1": "https://sandbox-apigw.optum.com/oihub/fhirpriorauth/v1/cdsHooksServer/{payerId}/{lob}/api/cds-services",
+    "davinci_dtr_qpackage_endpoint#1.2": "https://sandbox-apigw.optum.com/oihub/fhirpriorauth/v1/fhirpa/R4/{payerId}/{lob}/",
+    "davinci_pas_submission_endpoint#1.2": "https://sandbox-apigw.optum.com/oihub/fhirpriorauth/v1/fhirpa/R4/{payerId}/{lob}/"
+  },
+  "plan_groups": [
+    {
+      "plan_identifiers": [
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H1961-14-1",
+          "parent_fpi": "4779a8c4-21d4-57e0-a00e-1e6ac48dc3d3",
+          "f_plan_id": "accc86c6-185e-4d37-ac62-a1850aa1b294",
+          "plan_name": "Peoples Health Choices 65 (HMO-POS)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "Peoples Health Choices 65 (HMO-POS)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H1961-14-2",
+          "parent_fpi": "4779a8c4-21d4-57e0-a00e-1e6ac48dc3d3",
+          "f_plan_id": "92de65bb-13ce-4728-b7dc-a91fb679b7a5",
+          "plan_name": "Peoples Health Choices 65 (HMO-POS)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "Peoples Health Choices 65 (HMO-POS)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H1961-14-3",
+          "parent_fpi": "4779a8c4-21d4-57e0-a00e-1e6ac48dc3d3",
+          "f_plan_id": "161e7827-0c60-45d8-8c6a-a80037571b6e",
+          "plan_name": "Peoples Health Choices 65 (HMO-POS)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "Peoples Health Choices 65 (HMO-POS)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H1961-17-0",
+          "parent_fpi": "4779a8c4-21d4-57e0-a00e-1e6ac48dc3d3",
+          "f_plan_id": "737fe1ae-cee8-4b8f-ae36-c96a739111f8",
+          "plan_name": "Peoples Health Essentials (HMO-POS)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "Peoples Health Essentials (HMO-POS)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H1961-20-0",
+          "parent_fpi": "4779a8c4-21d4-57e0-a00e-1e6ac48dc3d3",
+          "f_plan_id": "1443b781-f5f7-44a7-b87c-0a70dc4ccb03",
+          "plan_name": "Peoples Health Medicare Advantage Giveback LA-4 (HMO-POS)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "Peoples Health Medicare Advantage Giveback LA-4 (HMO-POS)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H1961-22-0",
+          "parent_fpi": "4779a8c4-21d4-57e0-a00e-1e6ac48dc3d3",
+          "f_plan_id": "84dccea0-f26b-4fc6-b4f5-52f8565a0e2e",
+          "plan_name": "Peoples Health Complete Care LA-5 (HMO-POS C-SNP)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "Peoples Health Complete Care LA-5 (HMO-POS C-SNP)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H1961-23-0",
+          "parent_fpi": "4779a8c4-21d4-57e0-a00e-1e6ac48dc3d3",
+          "f_plan_id": "8666cdd4-f967-47c3-a382-cfceab1ba9f2",
+          "plan_name": "Peoples Health Complete Care LA-6 (HMO-POS C-SNP)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "Peoples Health Complete Care LA-6 (HMO-POS C-SNP)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H1961-26-0",
+          "parent_fpi": "4779a8c4-21d4-57e0-a00e-1e6ac48dc3d3",
+          "f_plan_id": "3b6aa593-ef9a-46c9-a10d-5c13fd0332db",
+          "plan_name": "Peoples Health Medicare Advantage Patriot No Rx LA (HMO-POS)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "Peoples Health Medicare Advantage Patriot No Rx LA (HMO-POS)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H1961-28-0",
+          "parent_fpi": "4779a8c4-21d4-57e0-a00e-1e6ac48dc3d3",
+          "f_plan_id": "e3d78112-bf2d-40f0-a1ed-d8b5e1523dcc",
+          "plan_name": "Peoples Health Extras (HMO-POS)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "Peoples Health Extras (HMO-POS)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H1961-29-1",
+          "parent_fpi": "4779a8c4-21d4-57e0-a00e-1e6ac48dc3d3",
+          "f_plan_id": "13513f41-bed6-403d-87c0-4de09a5e21ad",
+          "plan_name": "Peoples Health Complete Care Support (HMO-POS C-SNP)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "Peoples Health Complete Care Support (HMO-POS C-SNP)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H1961-29-2",
+          "parent_fpi": "4779a8c4-21d4-57e0-a00e-1e6ac48dc3d3",
+          "f_plan_id": "451c8e10-7a09-4cc0-872f-c924a88c14fe",
+          "plan_name": "Peoples Health Complete Care Support (HMO-POS C-SNP)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "Peoples Health Complete Care Support (HMO-POS C-SNP)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H1961-30-1",
+          "parent_fpi": "4779a8c4-21d4-57e0-a00e-1e6ac48dc3d3",
+          "f_plan_id": "bdf91cd2-139c-4125-be70-511320dc11b3",
+          "plan_name": "Peoples Health Dual Complete LA-S5 (HMO-POS D-SNP)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "Peoples Health Dual Complete LA-S5 (HMO-POS D-SNP)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H1961-30-2",
+          "parent_fpi": "4779a8c4-21d4-57e0-a00e-1e6ac48dc3d3",
+          "f_plan_id": "3ae2a27a-450c-4688-b123-ee15190412f6",
+          "plan_name": "Peoples Health Dual Complete LA-S5 (HMO-POS D-SNP)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "Peoples Health Dual Complete LA-S5 (HMO-POS D-SNP)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H1961-31-1",
+          "parent_fpi": "4779a8c4-21d4-57e0-a00e-1e6ac48dc3d3",
+          "f_plan_id": "738bce63-b287-4a6c-be10-fe5a57a64024",
+          "plan_name": "Peoples Health Secure Complete (HMO-POS D-SNP)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "Peoples Health Secure Complete (HMO-POS D-SNP)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H1961-31-2",
+          "parent_fpi": "4779a8c4-21d4-57e0-a00e-1e6ac48dc3d3",
+          "f_plan_id": "83c07e0a-4215-4ba5-bb45-be9f06d524c1",
+          "plan_name": "Peoples Health Secure Complete (HMO-POS D-SNP)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "Peoples Health Secure Complete (HMO-POS D-SNP)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H1961-32-1",
+          "parent_fpi": "4779a8c4-21d4-57e0-a00e-1e6ac48dc3d3",
+          "f_plan_id": "9725fb84-3e86-4233-945c-74afbd274fdf",
+          "plan_name": "Peoples Health Secure Health (HMO-POS D-SNP)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "Peoples Health Secure Health (HMO-POS D-SNP)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H1961-32-2",
+          "parent_fpi": "4779a8c4-21d4-57e0-a00e-1e6ac48dc3d3",
+          "f_plan_id": "089e48c4-a627-4943-9d65-bae9fcbd52a1",
+          "plan_name": "Peoples Health Secure Health (HMO-POS D-SNP)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "Peoples Health Secure Health (HMO-POS D-SNP)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H1961-33-1",
+          "parent_fpi": "4779a8c4-21d4-57e0-a00e-1e6ac48dc3d3",
+          "f_plan_id": "b698b68f-632e-47fb-bfd7-1e57e9e12841",
+          "plan_name": "Peoples Health Complete Care LA-7 (HMO-POS C-SNP)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "Peoples Health Complete Care LA-7 (HMO-POS C-SNP)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H1961-33-2",
+          "parent_fpi": "4779a8c4-21d4-57e0-a00e-1e6ac48dc3d3",
+          "f_plan_id": "f63ef2fa-98c0-4277-925d-630a7d60b62a",
+          "plan_name": "Peoples Health Complete Care LA-7 (HMO-POS C-SNP)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "Peoples Health Complete Care LA-7 (HMO-POS C-SNP)"
+          ]
+        }
+      ],
+      "plan_group_string_search_match": [
+        "PEOPLES HEALTH, INC.",
+        "Peoples Health"
+      ],
+      "plan_endpoints": {}
+    }
+  ],
+  "is_seeded": false
+}

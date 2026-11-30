@@ -1,0 +1,517 @@
+{
+  "copied_from_url": null,
+  "resourceType": "http://hl7.org/fhir/us/fast-ndh/StructureDefinition/NDHPayerWellknownDefinition",
+  "line_of_business": "medicare_advantage",
+  "identifier": [
+    {
+      "system": "https://directory.cms.gov/payer_identification_system/fpi",
+      "value": "ea77b043-8f4e-5f3a-b325-5ab4bea672fb",
+      "is_fpi": true,
+      "payerLegalName": "UHC OF CALIFORNIA",
+      "payerContactWebsite": "PLACEHOLDER-PENDING-CONFIRMATION",
+      "payer_level_string_search_matches": [
+        "UHC OF CALIFORNIA",
+        "UnitedHealthcare"
+      ],
+      "fpi_source_system": "https://directory.cms.gov/payer_identification_system/ein",
+      "fpi_source_value": "95-2931460"
+    },
+    {
+      "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id",
+      "value": "H0543",
+      "is_fpi": false,
+      "parent_fpi": "ea77b043-8f4e-5f3a-b325-5ab4bea672fb",
+      "notes": "Medicare Advantage/Part D contract held by this payer. Crosswalk identifier only.",
+      "expiration": "current"
+    }
+  ],
+  "index_endpoints": {
+    "davinci_pdex_provider_directory_endpoint#1.1": "https://flex.optum.com/fhirpublic/R4/",
+    "carin_bluebutton_endpoint#2.0": "https://flex.optum.com/fhir/R4/",
+    "davinci_pdex_payer_endpoint#2.1": "https://flex.optum.com/fhir/R4/",
+    "davinci_pdex_provider_endpoint#1.1": "https://apigw.optum.com/oihub/fhirprovideraccess/v1/R4/{payerId}/{lob}/",
+    "davinci_crd_hook_endpoint#1.1": "https://apigw.optum.com/oihub/fhirpriorauth/v1/cdsHooksServer/{payerId}/{lob}/api/cds-services",
+    "davinci_dtr_qpackage_endpoint#1.2": "https://apigw.optum.com/oihub/fhirpriorauth/v1/fhirpa/R4/{payerId}/{lob}/",
+    "davinci_pas_submission_endpoint#1.2": "https://apigw.optum.com/oihub/fhirpriorauth/v1/fhirpa/R4/{payerId}/{lob}/",
+    "ndh_meta_fhir_signup_url": [
+      "https://flex.optum.com/portal/homepage",
+      "https://marketplace.optum.com/products/optum-real-for-medical/optum-real-apis-for-medical-providers"
+    ],
+    "ndh_meta_documentation_url": [
+      "https://www.uhc.com/legal/interoperability-apis",
+      "https://developer.optum.com/optumreal-medical/reference/overview-interoperability"
+    ]
+  },
+  "index_endpoints_sandbox": {
+    "davinci_pdex_provider_directory_endpoint#1.1": "https://flex.optum.com/fhir/sandbox/R4/",
+    "carin_bluebutton_endpoint#2.0": "https://flex.optum.com/fhir/sandbox/R4/",
+    "davinci_pdex_payer_endpoint#2.1": "PLACEHOLDER-PENDING-CONFIRMATION",
+    "davinci_pdex_provider_endpoint#1.1": "https://sandbox-apigw.optum.com/oihub/fhirprovideraccess/v1/R4/{payerId}/{lob}/",
+    "davinci_crd_hook_endpoint#1.1": "https://sandbox-apigw.optum.com/oihub/fhirpriorauth/v1/cdsHooksServer/{payerId}/{lob}/api/cds-services",
+    "davinci_dtr_qpackage_endpoint#1.2": "https://sandbox-apigw.optum.com/oihub/fhirpriorauth/v1/fhirpa/R4/{payerId}/{lob}/",
+    "davinci_pas_submission_endpoint#1.2": "https://sandbox-apigw.optum.com/oihub/fhirpriorauth/v1/fhirpa/R4/{payerId}/{lob}/"
+  },
+  "plan_groups": [
+    {
+      "plan_identifiers": [
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H0543-121-0",
+          "parent_fpi": "ea77b043-8f4e-5f3a-b325-5ab4bea672fb",
+          "f_plan_id": "28a627cf-af97-4e27-a578-4217d7790f72",
+          "plan_name": "AARP Medicare Advantage Patriot No Rx CA-MA1P (HMO-POS)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "AARP Medicare Advantage Patriot No Rx CA-MA1P (HMO-POS)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H0543-13-0",
+          "parent_fpi": "ea77b043-8f4e-5f3a-b325-5ab4bea672fb",
+          "f_plan_id": "c2cc39a2-bfe0-412c-b696-c19017a4e614",
+          "plan_name": "AARP Medicare Advantage from UHC CA-0001 (HMO-POS)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "AARP Medicare Advantage from UHC CA-0001 (HMO-POS)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H0543-140-0",
+          "parent_fpi": "ea77b043-8f4e-5f3a-b325-5ab4bea672fb",
+          "f_plan_id": "1c3ec9fd-cfbb-4c41-b527-e11549fa51ad",
+          "plan_name": "AARP Medicare Advantage from UHC CA-0010 (HMO-POS)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "AARP Medicare Advantage from UHC CA-0010 (HMO-POS)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H0543-145-0",
+          "parent_fpi": "ea77b043-8f4e-5f3a-b325-5ab4bea672fb",
+          "f_plan_id": "042406ab-4b42-4a6d-819f-6a9575afeb5c",
+          "plan_name": "UHC Sharp Medicare Advantage CA-001P (HMO-POS)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "UHC Sharp Medicare Advantage CA-001P (HMO-POS)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H0543-151-0",
+          "parent_fpi": "ea77b043-8f4e-5f3a-b325-5ab4bea672fb",
+          "f_plan_id": "1a3bcd06-8c9a-469c-a07d-8260df263da3",
+          "plan_name": "AARP Medicare Advantage from UHC CA-003P (HMO-POS)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "AARP Medicare Advantage from UHC CA-003P (HMO-POS)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H0543-152-0",
+          "parent_fpi": "ea77b043-8f4e-5f3a-b325-5ab4bea672fb",
+          "f_plan_id": "2058e4f9-32cd-424f-979e-e14c4c649d59",
+          "plan_name": "AARP Medicare Advantage from UHC CA-0012 (HMO-POS)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "AARP Medicare Advantage from UHC CA-0012 (HMO-POS)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H0543-166-0",
+          "parent_fpi": "ea77b043-8f4e-5f3a-b325-5ab4bea672fb",
+          "f_plan_id": "4daf7ad2-05ce-4bf6-b5b7-622163d2e48d",
+          "plan_name": "AARP Medicare Advantage from UHC CA-0015 (HMO-POS)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "AARP Medicare Advantage from UHC CA-0015 (HMO-POS)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H0543-168-0",
+          "parent_fpi": "ea77b043-8f4e-5f3a-b325-5ab4bea672fb",
+          "f_plan_id": "44d7a8fd-a551-4eb5-bd00-ad77c0729065",
+          "plan_name": "AARP Medicare Advantage from UHC CA-004P (HMO-POS)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "AARP Medicare Advantage from UHC CA-004P (HMO-POS)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H0543-169-0",
+          "parent_fpi": "ea77b043-8f4e-5f3a-b325-5ab4bea672fb",
+          "f_plan_id": "fa18db84-1e0f-4a41-a223-bb2f94be961c",
+          "plan_name": "AARP Medicare Advantage from UHC CA-005P (HMO-POS)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "AARP Medicare Advantage from UHC CA-005P (HMO-POS)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H0543-170-0",
+          "parent_fpi": "ea77b043-8f4e-5f3a-b325-5ab4bea672fb",
+          "f_plan_id": "704c1cae-85fe-471c-926c-f2435be5af72",
+          "plan_name": "AARP Medicare Advantage from UHC CA-006P (HMO-POS)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "AARP Medicare Advantage from UHC CA-006P (HMO-POS)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H0543-188-0",
+          "parent_fpi": "ea77b043-8f4e-5f3a-b325-5ab4bea672fb",
+          "f_plan_id": "5df13794-981c-400b-ae55-529aa0ad4fd2",
+          "plan_name": "AARP Medicare Advantage from UHC CA-7 (HMO-POS)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "AARP Medicare Advantage from UHC CA-7 (HMO-POS)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H0543-19-0",
+          "parent_fpi": "ea77b043-8f4e-5f3a-b325-5ab4bea672fb",
+          "f_plan_id": "c0e9f52d-d1ca-4a4f-9bff-62426dfff1b6",
+          "plan_name": "AARP Medicare Advantage from UHC CA-0002 (HMO-POS)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "AARP Medicare Advantage from UHC CA-0002 (HMO-POS)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H0543-191-0",
+          "parent_fpi": "ea77b043-8f4e-5f3a-b325-5ab4bea672fb",
+          "f_plan_id": "5748624c-6a8a-4f0e-ba23-d6f7d378379a",
+          "plan_name": "AARP Medicare Advantage from UHC CA-9 (HMO-POS)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "AARP Medicare Advantage from UHC CA-9 (HMO-POS)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H0543-204-0",
+          "parent_fpi": "ea77b043-8f4e-5f3a-b325-5ab4bea672fb",
+          "f_plan_id": "8175c1e2-08c8-4731-98f2-ecf54fe4bb14",
+          "plan_name": "UHC Sharp Medicare Advantage ValueRx CA-12P (HMO-POS)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "UHC Sharp Medicare Advantage ValueRx CA-12P (HMO-POS)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H0543-214-0",
+          "parent_fpi": "ea77b043-8f4e-5f3a-b325-5ab4bea672fb",
+          "f_plan_id": "365fa275-d8de-4d81-b81a-51fb0b7fe75f",
+          "plan_name": "UHC Sharp Complete Care CA-15P (HMO-POS C-SNP)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "UHC Sharp Complete Care CA-15P (HMO-POS C-SNP)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H0543-217-0",
+          "parent_fpi": "ea77b043-8f4e-5f3a-b325-5ab4bea672fb",
+          "f_plan_id": "b3fb4f20-11d2-4135-9277-1880fbec2aa7",
+          "plan_name": "UHC Complete Care CA-18P (HMO-POS C-SNP)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "UHC Complete Care CA-18P (HMO-POS C-SNP)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H0543-218-0",
+          "parent_fpi": "ea77b043-8f4e-5f3a-b325-5ab4bea672fb",
+          "f_plan_id": "97701712-a703-40a8-a1a7-1842a4c62cc7",
+          "plan_name": "UHC Complete Care CA-19P (HMO-POS C-SNP)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "UHC Complete Care CA-19P (HMO-POS C-SNP)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H0543-219-0",
+          "parent_fpi": "ea77b043-8f4e-5f3a-b325-5ab4bea672fb",
+          "f_plan_id": "75caeada-327c-4a9b-83c1-1b64ac4913fb",
+          "plan_name": "UHC Complete Care CA-20P (HMO-POS C-SNP)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "UHC Complete Care CA-20P (HMO-POS C-SNP)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H0543-220-0",
+          "parent_fpi": "ea77b043-8f4e-5f3a-b325-5ab4bea672fb",
+          "f_plan_id": "76c11311-329f-4426-aa7d-1b971d364222",
+          "plan_name": "AARP Medicare Advantage from UHC CA-021P (HMO-POS)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "AARP Medicare Advantage from UHC CA-021P (HMO-POS)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H0543-221-0",
+          "parent_fpi": "ea77b043-8f4e-5f3a-b325-5ab4bea672fb",
+          "f_plan_id": "b25fae3a-8df1-49c5-b212-2dba13be827c",
+          "plan_name": "AARP Medicare Advantage from UHC CA-022P (HMO-POS)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "AARP Medicare Advantage from UHC CA-022P (HMO-POS)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H0543-222-0",
+          "parent_fpi": "ea77b043-8f4e-5f3a-b325-5ab4bea672fb",
+          "f_plan_id": "c84f508e-eecb-48b6-bd90-5c8257081186",
+          "plan_name": "AARP Medicare Advantage from UHC CA-023P (HMO-POS)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "AARP Medicare Advantage from UHC CA-023P (HMO-POS)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H0543-225-0",
+          "parent_fpi": "ea77b043-8f4e-5f3a-b325-5ab4bea672fb",
+          "f_plan_id": "6f0c1d14-6c76-4545-b9a6-e5bc3beec86f",
+          "plan_name": "UHC Sharp Medicare Advantage CA-026P (HMO-POS)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "UHC Sharp Medicare Advantage CA-026P (HMO-POS)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H0543-226-0",
+          "parent_fpi": "ea77b043-8f4e-5f3a-b325-5ab4bea672fb",
+          "f_plan_id": "0cb11087-7eaa-48c9-938a-49749a001b2a",
+          "plan_name": "UHC Complete Care CA-27P (HMO-POS C-SNP)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "UHC Complete Care CA-27P (HMO-POS C-SNP)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H0543-232-0",
+          "parent_fpi": "ea77b043-8f4e-5f3a-b325-5ab4bea672fb",
+          "f_plan_id": "f897a188-939b-4bd7-93df-ed7f106864ba",
+          "plan_name": "AARP Medicare Advantage from UHC CA-33 (HMO-POS)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "AARP Medicare Advantage from UHC CA-33 (HMO-POS)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H0543-236-0",
+          "parent_fpi": "ea77b043-8f4e-5f3a-b325-5ab4bea672fb",
+          "f_plan_id": "ecc019a9-b0d0-4e60-9f66-af7cbce66122",
+          "plan_name": "AARP Medicare Advantage Giveback from UHC CA-30P (HMO-POS)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "AARP Medicare Advantage Giveback from UHC CA-30P (HMO-POS)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H0543-237-0",
+          "parent_fpi": "ea77b043-8f4e-5f3a-b325-5ab4bea672fb",
+          "f_plan_id": "1726521c-ceec-4b08-89d8-06e20f1b32d1",
+          "plan_name": "AARP Medicare Advantage Giveback from UHC CA-31P (HMO-POS)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "AARP Medicare Advantage Giveback from UHC CA-31P (HMO-POS)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H0543-238-0",
+          "parent_fpi": "ea77b043-8f4e-5f3a-b325-5ab4bea672fb",
+          "f_plan_id": "55e1ac54-684f-4524-9a64-3d6a8695d41b",
+          "plan_name": "AARP Medicare Advantage Giveback from UHC CA-32P (HMO-POS)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "AARP Medicare Advantage Giveback from UHC CA-32P (HMO-POS)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H0543-239-0",
+          "parent_fpi": "ea77b043-8f4e-5f3a-b325-5ab4bea672fb",
+          "f_plan_id": "ec8c24c5-f082-40a9-bef0-5a5055233909",
+          "plan_name": "UHC Complete Care Support CA-1AP (HMO C-SNP)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "UHC Complete Care Support CA-1AP (HMO C-SNP)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H0543-240-0",
+          "parent_fpi": "ea77b043-8f4e-5f3a-b325-5ab4bea672fb",
+          "f_plan_id": "159d46ae-4e94-4439-ba81-e9ffb1afe9b0",
+          "plan_name": "UHC Complete Care Support CA-2AP (HMO C-SNP)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "UHC Complete Care Support CA-2AP (HMO C-SNP)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H0543-241-0",
+          "parent_fpi": "ea77b043-8f4e-5f3a-b325-5ab4bea672fb",
+          "f_plan_id": "36a6a12e-f669-496d-bb92-75e5ddd4381c",
+          "plan_name": "UHC Complete Care Support CA-3AP (HMO C-SNP)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "UHC Complete Care Support CA-3AP (HMO C-SNP)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H0543-242-0",
+          "parent_fpi": "ea77b043-8f4e-5f3a-b325-5ab4bea672fb",
+          "f_plan_id": "187f84d8-52d7-4776-9179-280caec73b19",
+          "plan_name": "UHC Complete Care Support CA-4AP (HMO C-SNP)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "UHC Complete Care Support CA-4AP (HMO C-SNP)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H0543-246-0",
+          "parent_fpi": "ea77b043-8f4e-5f3a-b325-5ab4bea672fb",
+          "f_plan_id": "4063ccbf-1744-47f8-b50d-4c4fbc5ed6ad",
+          "plan_name": "UHC Sharp Complete Care Support CA-6AP (HMO C-SNP)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "UHC Sharp Complete Care Support CA-6AP (HMO C-SNP)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H0543-249-0",
+          "parent_fpi": "ea77b043-8f4e-5f3a-b325-5ab4bea672fb",
+          "f_plan_id": "e60f8be2-815d-42db-b5cc-8c2da2e4a85a",
+          "plan_name": "UHC Complete Care Support CA-8AP (HMO-POS C-SNP)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "UHC Complete Care Support CA-8AP (HMO-POS C-SNP)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H0543-254-0",
+          "parent_fpi": "ea77b043-8f4e-5f3a-b325-5ab4bea672fb",
+          "f_plan_id": "32dfb3c5-b190-4695-9065-278acb79ebb5",
+          "plan_name": "AARP Medicare Advantage from UHC CA-33P (HMO-POS)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "AARP Medicare Advantage from UHC CA-33P (HMO-POS)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H0543-255-0",
+          "parent_fpi": "ea77b043-8f4e-5f3a-b325-5ab4bea672fb",
+          "f_plan_id": "9d61b352-4d41-48b0-baf6-7fd7f750bc08",
+          "plan_name": "AARP Medicare Advantage from UHC CA-34P (HMO-POS)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "AARP Medicare Advantage from UHC CA-34P (HMO-POS)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H0543-258-0",
+          "parent_fpi": "ea77b043-8f4e-5f3a-b325-5ab4bea672fb",
+          "f_plan_id": "8c57c3b5-70a9-4ba9-9fa7-ae282f06c6dd",
+          "plan_name": "AARP Medicare Advantage Patriot No Rx CA-MA2 (HMO-POS)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "AARP Medicare Advantage Patriot No Rx CA-MA2 (HMO-POS)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H0543-260-0",
+          "parent_fpi": "ea77b043-8f4e-5f3a-b325-5ab4bea672fb",
+          "f_plan_id": "794d6c27-f617-44c0-b50a-643005db5240",
+          "plan_name": "AARP Medicare Advantage from UHC CA-45 (HMO-POS)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "AARP Medicare Advantage from UHC CA-45 (HMO-POS)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H0543-262-0",
+          "parent_fpi": "ea77b043-8f4e-5f3a-b325-5ab4bea672fb",
+          "f_plan_id": "d03d10e5-d00f-4026-b605-e3d1f50a812a",
+          "plan_name": "AARP Medicare Advantage from UHC CA-46 (HMO-POS)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "AARP Medicare Advantage from UHC CA-46 (HMO-POS)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H0543-35-0",
+          "parent_fpi": "ea77b043-8f4e-5f3a-b325-5ab4bea672fb",
+          "f_plan_id": "5bcffe7f-fe3e-46f2-ad7f-9e97f9287afe",
+          "plan_name": "AARP Medicare Advantage from UHC CA-0005 (HMO-POS)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "AARP Medicare Advantage from UHC CA-0005 (HMO-POS)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H0543-60-0",
+          "parent_fpi": "ea77b043-8f4e-5f3a-b325-5ab4bea672fb",
+          "f_plan_id": "6cbf0e9a-e6dc-480d-b2ad-f0f03cfd5d3c",
+          "plan_name": "AARP Medicare Advantage from UHC CA-0007 (HMO-POS)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "AARP Medicare Advantage from UHC CA-0007 (HMO-POS)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H0543-86-0",
+          "parent_fpi": "ea77b043-8f4e-5f3a-b325-5ab4bea672fb",
+          "f_plan_id": "b2b30bc3-f989-4aa7-b8b1-9f18f474bfa5",
+          "plan_name": "AARP Medicare Advantage from UHC CA-0008 (HMO-POS)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "AARP Medicare Advantage from UHC CA-0008 (HMO-POS)"
+          ]
+        }
+      ],
+      "plan_group_string_search_match": [
+        "UHC OF CALIFORNIA",
+        "UnitedHealthcare"
+      ],
+      "plan_endpoints": {}
+    }
+  ],
+  "is_seeded": false
+}
