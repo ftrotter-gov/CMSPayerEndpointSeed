@@ -1,142 +1,114 @@
 # UNITEDHEALTHCARE INSURANCE COMPANY
 
-**FPI:** `b4b01325-46ac-59f0-ba40-a9b60f160265`
+**FPI:** `d28831a2-bdf3-5dfd-9f36-7fe36ec7dcca`
 
 **Category:** medicare_advantage
 
 ## Well-Known Payer Import Files
 
-- [unitedhealthcare_insurance_company_b4b01325-46ac-59f0-ba40-a9b60f160265.well_known_payer.json](../../payer_index_files/medicare_advantage/unitedhealthcare_insurance_company/unitedhealthcare_insurance_company_b4b01325-46ac-59f0-ba40-a9b60f160265.well_known_payer.json)
+- [unitedhealthcare_insurance_company_d28831a2-bdf3-5dfd-9f36-7fe36ec7dcca.well_known_payer.json](../../payer_index_files/medicare_advantage/unitedhealthcare_insurance_company/unitedhealthcare_insurance_company_d28831a2-bdf3-5dfd-9f36-7fe36ec7dcca.well_known_payer.json)
 
-## Plan Groups (4 groups, 79 plans total)
+## Plan Groups (1 group, 93 plans total)
 
-### Plan Group 1 of 4
+### Plan Group 1 of 1
 
 **Endpoints:** _(none specified)_
 
-**Plans (59):**
+**Plans (93):**
 
 | Plan ID | Plan Name |
 |---------|-----------|
-| H1537-801 | UnitedHealthcare Group Medicare Advantage (PPO) |
-| H1537-802 | UnitedHealthcare Group Medicare Advantage (PPO) |
-| H1537-803 | UnitedHealthcare Group Medicare Advantage (PPO) |
-| H1537-804 | UnitedHealthcare Group Medicare Advantage (PPO) |
-| H1537-805 | UnitedHealthcare Group Medicare Advantage (PPO) |
-| H1537-806 | UnitedHealthcare Group Medicare Advantage (PPO) |
-| H1537-807 | UnitedHealthcare Group Medicare Advantage (PPO) |
-| H1537-808 | UnitedHealthcare Group Medicare Advantage (PPO) |
-| H1537-809 | UnitedHealthcare Group Medicare Advantage (PPO) |
-| H1537-816 | UnitedHealthcare Group Medicare Advantage (PPO) |
-| H1537-817 | UnitedHealthcare Group Medicare Advantage (PPO) |
-| H1537-823 | UnitedHealthcare Group Medicare Advantage (PPO) |
-| H1537-824 | UnitedHealthcare Group Medicare Advantage (PPO) |
-| H1537-825 | UnitedHealthcare Group Medicare Advantage (PPO) |
-| H1537-826 | UnitedHealthcare Group Medicare Advantage (PPO) |
-| H1537-827 | UnitedHealthcare Group Medicare Advantage (PPO) |
-| H1537-828 | UnitedHealthcare Group Medicare Advantage (PPO) |
-| H1537-829 | UnitedHealthcare Group Medicare Advantage (PPO) |
-| H1537-830 | UnitedHealthcare Group Medicare Advantage (PPO) |
-| H1537-831 | UnitedHealthcare Group Medicare Advantage (PPO) |
-| H1537-832 | UnitedHealthcare Group Medicare Advantage (PPO) |
-| H1537-833 | UnitedHealthcare Group Medicare Advantage (PPO) |
-| H1537-834 | UnitedHealthcare Group Medicare Advantage (PPO) |
-| H1537-835 | UnitedHealthcare Group Medicare Advantage (PPO) |
-| H1537-836 | UnitedHealthcare Group Medicare Advantage (PPO) |
-| H1537-837 | UnitedHealthcare Group Medicare Advantage (PPO) |
-| H1537-838 | UnitedHealthcare Group Medicare Advantage (PPO) |
-| H1537-839 | UnitedHealthcare Group Medicare Advantage (PPO) |
-| H1537-840 | UnitedHealthcare Group Medicare Advantage (PPO) |
-| H1537-841 | UnitedHealthcare Group Medicare Advantage (PPO) |
-| H1537-842 | UnitedHealthcare Group Medicare Advantage (PPO) |
-| H1537-843 | UnitedHealthcare Group Medicare Advantage (PPO) |
-| H1537-844 | UnitedHealthcare Group Medicare Advantage (PPO) |
-| H1537-845 | UnitedHealthcare Group Medicare Advantage (PPO) |
-| H1537-846 | UnitedHealthcare Group Medicare Advantage (PPO) |
-| H1537-847 | UnitedHealthcare Group Medicare Advantage (PPO) |
-| H1537-848 | UnitedHealthcare Group Medicare Advantage (PPO) |
-| H1537-849 | UnitedHealthcare Group Medicare Advantage (PPO) |
-| H1537-850 | UnitedHealthcare Group Medicare Advantage (PPO) |
-| H1537-851 | UnitedHealthcare Group Medicare Advantage (PPO) |
-| H1537-852 | UnitedHealthcare Group Medicare Advantage (PPO) |
-| H1537-853 | UnitedHealthcare Group Medicare Advantage (PPO) |
-| H1537-854 | UnitedHealthcare Group Medicare Advantage (PPO) |
-| H1537-855 | UnitedHealthcare Group Medicare Advantage (PPO) |
-| H1537-856 | UnitedHealthcare Group Medicare Advantage (PPO) |
-| H1537-857 | UnitedHealthcare Group Medicare Advantage (PPO) |
-| H1537-858 | UnitedHealthcare Group Medicare Advantage (PPO) |
-| H1537-859 | UnitedHealthcare Group Medicare Advantage (PPO) |
-| H1537-860 | UnitedHealthcare Group Medicare Advantage (PPO) |
-| H1537-861 | UnitedHealthcare Group Medicare Advantage (PPO) |
-| H1537-862 | UnitedHealthcare Group Medicare Advantage (PPO) |
-| H1537-863 | UnitedHealthcare Group Medicare Advantage (PPO) |
-| H1537-864 | UnitedHealthcare Group Medicare Advantage (PPO) |
-| H1537-865 | UnitedHealthcare Group Medicare Advantage (PPO) |
-| H1537-866 | UnitedHealthcare Group Medicare Advantage (PPO) |
-| H1537-867 | UnitedHealthcare Group Medicare Advantage (PPO) |
-| H1537-868 | UnitedHealthcare Group Medicare Advantage (PPO) |
-| H1537-869 | UnitedHealthcare Group Medicare Advantage (PPO) |
-| R3175-807 | UnitedHealthcare Group Medicare Advantage (Regional PPO) |
-
-### Plan Group 2 of 4
-
-**Endpoints:**
-
-| Key | Value |
-|-----|-------|
-| cms_provider_directory_machine_readable_format_endpoint | https://cms-mpf.optum-uhc-prod.net/api/cms/plans/H0294/2027 |
-| davinci_pdex_provider_directory_endpoint#1.1 | https://flex.optum.com/fhirpublic |
-
-**Plans (14):**
-
-| Plan ID | Plan Name |
-|---------|-----------|
-| H0294-002 | UHC Complete Care WI-1 (PPO C-SNP) |
-| H0294-004 | AARP Medicare Advantage from UHC WI-0002 (PPO) |
-| H0294-014 | AARP Medicare Advantage Patriot No Rx WI-MA01 (PPO) |
-| H0294-015 | AARP Medicare Advantage from UHC WI-6 (PPO) |
-| H0294-016 | AARP Medicare Advantage from UHC WI-0007 (PPO) |
-| H0294-017 | AARP Medicare Advantage from UHC MI-0001 (PPO) |
-| H0294-018 | AARP Medicare Advantage from UHC MI-0002 (PPO) |
-| H0294-022 | AARP Medicare Advantage Patriot No Rx MI-MA01 (PPO) |
-| H0294-027 | UHC Dual Complete WI-D001 (PPO D-SNP) |
-| H0294-032 | AARP Medicare Advantage from UHC CA-0024 (PPO) |
-| H0294-048 | UHC Complete Care Support MI-3 (PPO C-SNP) |
-| H0294-049 | UHC Dual Complete NM-Y1 (PPO D-SNP) |
-| H0294-050 | UHC Dual Complete NM-S1 (PPO D-SNP) |
-| H0294-051 | UHC Dual Complete NM-V1 (PPO D-SNP) |
-
-### Plan Group 3 of 4
-
-**Endpoints:**
-
-| Key | Value |
-|-----|-------|
-| cms_provider_directory_machine_readable_format_endpoint | https://cms-mpf.optum-uhc-prod.net/api/cms/plans/H2385/2027 |
-| davinci_pdex_provider_directory_endpoint#1.1 | https://flex.optum.com/fhirpublic |
-
-**Plans (4):**
-
-| Plan ID | Plan Name |
-|---------|-----------|
-| H2385-001 | UHC Dual Complete IN-S002 (PPO D-SNP) |
-| H2385-002 | UHC Dual Complete IN-D001 (PPO D-SNP) |
-| H2385-003 | UHC PathWays Dual Care IN-S1 (PPO D-SNP) |
-| H2385-004 | UHC PathWays Dual Care IN-S3 (PPO D-SNP) |
-
-### Plan Group 4 of 4
-
-**Endpoints:**
-
-| Key | Value |
-|-----|-------|
-| cms_provider_directory_machine_readable_format_endpoint | https://cms-mpf.optum-uhc-prod.net/api/cms/plans/H6824/2027 |
-| davinci_pdex_provider_directory_endpoint#1.1 | https://flex.optum.com/fhirpublic |
-
-**Plans (2):**
-
-| Plan ID | Plan Name |
-|---------|-----------|
-| H6824-001 | UHC Dual Complete HI-S001 (PPO D-SNP) |
-| H6824-002 | UHC Dual Complete HI-Y1 (PPO D-SNP) |
+| H0294-14-0 | AARP Medicare Advantage Patriot No Rx WI-MA01 (PPO) |
+| H0294-15-0 | AARP Medicare Advantage from UHC WI-6 (PPO) |
+| H0294-17-0 | AARP Medicare Advantage from UHC MI-0001 (PPO) |
+| H0294-18-0 | AARP Medicare Advantage from UHC MI-0002 (PPO) |
+| H0294-2-0 | UHC Complete Care WI-1 (PPO C-SNP) |
+| H0294-22-0 | AARP Medicare Advantage Patriot No Rx MI-MA01 (PPO) |
+| H0294-27-0 | UHC Dual Advantage WI-V2 (PPO D-SNP) |
+| H0294-32-0 | AARP Medicare Advantage from UHC CA-0024 (PPO) |
+| H0294-4-0 | AARP Medicare Advantage from UHC WI-0002 (PPO) |
+| H0294-48-0 | UHC Complete Care Support MI-3 (PPO C-SNP) |
+| H0294-50-0 | UHC Dual Complete NM-Q1 (PPO D-SNP) |
+| H0294-51-0 | UHC Dual Advantage NM-V1 (PPO D-SNP) |
+| H0294-52-1 | UHC Dual Complete NM-S2 (PPO D-SNP) |
+| H0294-52-2 | UHC Dual Complete NM-S2 (PPO D-SNP) |
+| H2385-1-0 | UHC Dual Complete IN-S002 (PPO D-SNP) |
+| H2385-2-0 | UHC Dual Complete IN-Q1 (PPO D-SNP) |
+| H2385-3-0 | UHC PathWays Dual Care IN-Y1 (PPO D-SNP) |
+| H2385-4-0 | UHC PathWays Dual Care IN-YL (PPO D-SNP) |
+| H6824-2-0 | UHC Dual Complete HI-Y1 (PPO D-SNP) |
+| H6824-3-0 | UHC Dual Complete HI-YL (PPO D-SNP) |
+| S5820-34-0 | AARP Medicare Rx Preferred from UHC (PDP) |
+| S5820-35-0 | AARP Medicare Rx Preferred from UHC (PDP) |
+| S5820-36-0 | AARP Medicare Rx Preferred from UHC (PDP) |
+| S5820-37-0 | AARP Medicare Rx Preferred from UHC (PDP) |
+| S5820-38-0 | AARP Medicare Rx Preferred from UHC (PDP) |
+| S5921-348-0 | AARP Medicare Rx Saver from UHC (PDP) |
+| S5921-349-0 | AARP Medicare Rx Saver from UHC (PDP) |
+| S5921-350-0 | AARP Medicare Rx Saver from UHC (PDP) |
+| S5921-351-0 | AARP Medicare Rx Saver from UHC (PDP) |
+| S5921-352-0 | AARP Medicare Rx Saver from UHC (PDP) |
+| S5921-353-0 | AARP Medicare Rx Saver from UHC (PDP) |
+| S5921-354-0 | AARP Medicare Rx Saver from UHC (PDP) |
+| S5921-355-0 | AARP Medicare Rx Saver from UHC (PDP) |
+| S5921-356-0 | AARP Medicare Rx Saver from UHC (PDP) |
+| S5921-357-0 | AARP Medicare Rx Saver from UHC (PDP) |
+| S5921-358-0 | AARP Medicare Rx Saver from UHC (PDP) |
+| S5921-359-0 | AARP Medicare Rx Saver from UHC (PDP) |
+| S5921-360-0 | AARP Medicare Rx Saver from UHC (PDP) |
+| S5921-361-0 | AARP Medicare Rx Saver from UHC (PDP) |
+| S5921-362-0 | AARP Medicare Rx Saver from UHC (PDP) |
+| S5921-363-0 | AARP Medicare Rx Saver from UHC (PDP) |
+| S5921-364-0 | AARP Medicare Rx Saver from UHC (PDP) |
+| S5921-365-0 | AARP Medicare Rx Saver from UHC (PDP) |
+| S5921-366-0 | AARP Medicare Rx Saver from UHC (PDP) |
+| S5921-367-0 | AARP Medicare Rx Saver from UHC (PDP) |
+| S5921-368-0 | AARP Medicare Rx Saver from UHC (PDP) |
+| S5921-369-0 | AARP Medicare Rx Saver from UHC (PDP) |
+| S5921-370-0 | AARP Medicare Rx Saver from UHC (PDP) |
+| S5921-371-0 | AARP Medicare Rx Saver from UHC (PDP) |
+| S5921-372-0 | AARP Medicare Rx Saver from UHC (PDP) |
+| S5921-373-0 | AARP Medicare Rx Saver from UHC (PDP) |
+| S5921-374-0 | AARP Medicare Rx Saver from UHC (PDP) |
+| S5921-375-0 | AARP Medicare Rx Saver from UHC (PDP) |
+| S5921-376-0 | AARP Medicare Rx Saver from UHC (PDP) |
+| S5921-377-0 | AARP Medicare Rx Saver from UHC (PDP) |
+| S5921-378-0 | AARP Medicare Rx Saver from UHC (PDP) |
+| S5921-379-0 | AARP Medicare Rx Saver from UHC (PDP) |
+| S5921-380-0 | AARP Medicare Rx Saver from UHC (PDP) |
+| S5921-381-0 | AARP Medicare Rx Saver from UHC (PDP) |
+| S5921-382-0 | AARP Medicare Rx Preferred from UHC (PDP) |
+| S5921-383-0 | AARP Medicare Rx Preferred from UHC (PDP) |
+| S5921-384-0 | AARP Medicare Rx Preferred from UHC (PDP) |
+| S5921-385-0 | AARP Medicare Rx Preferred from UHC (PDP) |
+| S5921-386-0 | AARP Medicare Rx Preferred from UHC (PDP) |
+| S5921-387-0 | AARP Medicare Rx Preferred from UHC (PDP) |
+| S5921-388-0 | AARP Medicare Rx Preferred from UHC (PDP) |
+| S5921-389-0 | AARP Medicare Rx Preferred from UHC (PDP) |
+| S5921-390-0 | AARP Medicare Rx Preferred from UHC (PDP) |
+| S5921-391-0 | AARP Medicare Rx Preferred from UHC (PDP) |
+| S5921-392-0 | AARP Medicare Rx Preferred from UHC (PDP) |
+| S5921-393-0 | AARP Medicare Rx Preferred from UHC (PDP) |
+| S5921-394-0 | AARP Medicare Rx Preferred from UHC (PDP) |
+| S5921-395-0 | AARP Medicare Rx Preferred from UHC (PDP) |
+| S5921-396-0 | AARP Medicare Rx Preferred from UHC (PDP) |
+| S5921-397-0 | AARP Medicare Rx Preferred from UHC (PDP) |
+| S5921-398-0 | AARP Medicare Rx Preferred from UHC (PDP) |
+| S5921-399-0 | AARP Medicare Rx Preferred from UHC (PDP) |
+| S5921-400-0 | AARP Medicare Rx Preferred from UHC (PDP) |
+| S5921-401-0 | AARP Medicare Rx Preferred from UHC (PDP) |
+| S5921-402-0 | AARP Medicare Rx Preferred from UHC (PDP) |
+| S5921-403-0 | AARP Medicare Rx Preferred from UHC (PDP) |
+| S5921-404-0 | AARP Medicare Rx Preferred from UHC (PDP) |
+| S5921-405-0 | AARP Medicare Rx Preferred from UHC (PDP) |
+| S5921-406-0 | AARP Medicare Rx Preferred from UHC (PDP) |
+| S5921-407-0 | AARP Medicare Rx Preferred from UHC (PDP) |
+| S5921-408-0 | AARP Medicare Rx Preferred from UHC (PDP) |
+| S5921-409-0 | AARP Medicare Rx Preferred from UHC (PDP) |
+| S5921-410-0 | AARP Medicare Rx Preferred from UHC (PDP) |
+| S5921-411-0 | AARP Medicare Rx Preferred from UHC (PDP) |
+| S5921-412-0 | AARP Medicare Rx Preferred from UHC (PDP) |
+| S5921-413-0 | AARP Medicare Rx Preferred from UHC (PDP) |
+| S5921-414-0 | AARP Medicare Rx Preferred from UHC (PDP) |
+| S5921-415-0 | AARP Medicare Rx Preferred from UHC (PDP) |
 

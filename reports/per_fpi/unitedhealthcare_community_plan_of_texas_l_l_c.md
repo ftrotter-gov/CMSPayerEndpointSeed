@@ -1,54 +1,35 @@
 # UNITEDHEALTHCARE COMMUNITY PLAN OF TEXAS, L.L.C.
 
-**FPI:** `f26c3fb5-972a-58ec-9c7b-52d8c44edd91`
+**FPI:** `36f46ce6-86e3-530a-ba81-e41531afd3ca`
 
 **Category:** medicare_advantage
 
 ## Well-Known Payer Import Files
 
-- [unitedhealthcare_community_plan_of_texas_llc_f26c3fb5-972a-58ec-9c7b-52d8c44edd91.well_known_payer.json](../../payer_index_files/medicare_advantage/unitedhealthcare_community_plan_of_texas_llc/unitedhealthcare_community_plan_of_texas_llc_f26c3fb5-972a-58ec-9c7b-52d8c44edd91.well_known_payer.json)
+- [unitedhealthcare_community_plan_of_texas_llc_36f46ce6-86e3-530a-ba81-e41531afd3ca.well_known_payer.json](../../payer_index_files/medicare_advantage/unitedhealthcare_community_plan_of_texas_llc/unitedhealthcare_community_plan_of_texas_llc_36f46ce6-86e3-530a-ba81-e41531afd3ca.well_known_payer.json)
 
-## Plan Groups (2 groups, 14 plans total)
+## Plan Groups (1 group, 14 plans total)
 
-### Plan Group 1 of 2
+### Plan Group 1 of 1
 
-**Endpoints:**
+**Endpoints:** _(none specified)_
 
-| Key | Value |
-|-----|-------|
-| cms_provider_directory_machine_readable_format_endpoint | https://cms-mpf.optum-uhc-prod.net/api/cms/plans/H3868/2027 |
-| davinci_pdex_provider_directory_endpoint#1.1 | https://flex.optum.com/fhirpublic |
-
-**Plans (1):**
+**Plans (14):**
 
 | Plan ID | Plan Name |
 |---------|-----------|
-| H3868-001 | UHC Dual Complete TX-Y1 (HMO-POS D-SNP) |
-
-### Plan Group 2 of 2
-
-**Endpoints:**
-
-| Key | Value |
-|-----|-------|
-| cms_provider_directory_machine_readable_format_endpoint | https://cms-mpf.optum-uhc-prod.net/api/cms/plans/H4514/2027 |
-| davinci_pdex_provider_directory_endpoint#1.1 | https://flex.optum.com/fhirpublic |
-
-**Plans (13):**
-
-| Plan ID | Plan Name |
-|---------|-----------|
-| H4514-007 | AARP Medicare Advantage from UHC TX-0009 (HMO-POS) |
-| H4514-014 | AARP Medicare Advantage from UHC TX-001P (HMO-POS) |
-| H4514-015 | UHC Complete Care TX-2P (HMO-POS C-SNP) |
-| H4514-016 | UHC Dual Complete TX-D01P (HMO-POS D-SNP) |
-| H4514-017 | AARP Medicare Advantage from UHC TX-0010 (HMO-POS) |
-| H4514-018 | UHC Dual Complete TX-V01P (HMO-POS D-SNP) |
-| H4514-021 | UHC Dual Complete TX-S003 (HMO-POS D-SNP) |
-| H4514-022 | AARP Medicare Advantage from UHC TX-4P (HMO-POS) |
-| H4514-023 | UHC Dual Complete TX-D002 (HMO-POS D-SNP) |
-| H4514-024 | UHC Dual Complete TX-Q3 (HMO-POS D-SNP) |
-| H4514-801 | UnitedHealthcare Group Medicare Advantage (HMO) |
-| H4514-803 | UnitedHealthcare Group Medicare Advantage (HMO) |
-| H4514-806 | UnitedHealthcare Group Medicare Advantage (HMO) |
+| H3868-1-0 | UHC Dual Complete TX-Y1 (HMO-POS D-SNP) |
+| H3868-3-1 | UHC Dual Complete TX-Q6 (HMO-POS D-SNP) |
+| H3868-3-2 | UHC Dual Complete TX-Q6 (HMO-POS D-SNP) |
+| H3868-3-3 | UHC Dual Complete TX-Q6 (HMO-POS D-SNP) |
+| H3868-4-1 | UHC Dual Complete TX-S6 (HMO-POS D-SNP) |
+| H3868-4-2 | UHC Dual Complete TX-S6 (HMO-POS D-SNP) |
+| H3868-5-0 | UHC Dual Advantage TX-V11 (HMO-POS D-SNP) |
+| H3868-7-0 | UHC Dual Complete TX-YL2 (HMO-POS D-SNP) |
+| H4514-14-0 | AARP Medicare Advantage from UHC TX-001P (HMO-POS) |
+| H4514-15-0 | UHC Complete Care TX-2P (HMO-POS C-SNP) |
+| H4514-17-0 | AARP Medicare Advantage from UHC TX-0010 (HMO-POS) |
+| H4514-22-0 | AARP Medicare Advantage from UHC TX-4P (HMO-POS) |
+| H4514-23-0 | UHC Dual Complete TX-Q7 (HMO-POS D-SNP) |
+| H4514-7-0 | AARP Medicare Advantage from UHC TX-0009 (HMO-POS) |
 
