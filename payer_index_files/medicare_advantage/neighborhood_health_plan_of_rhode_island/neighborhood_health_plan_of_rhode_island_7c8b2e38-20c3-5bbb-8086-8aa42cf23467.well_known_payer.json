@@ -35,7 +35,15 @@
           "parent_fpi": "7c8b2e38-20c3-5bbb-8086-8aa42cf23467",
           "f_plan_id": "22b42232-eef4-4e34-8a87-bd505162fbff",
           "plan_name": "Neighborhood Dual CONNECT (HMO D-SNP)"
-        },
+        }
+      ],
+      "plan_endpoints": {
+        "davinci_pdex_provider_directory_endpoint#1.1": "https://api-nhp-prd.safhir.io/v1/api/providerdirectory/cms-hpms-manifest/[ppp-cccc-nnn]",
+        "davinci_pdex_provider_directory_endpoint_all_at_once#1.1": "https://files.nhpri.org/MedicarePlanFinder/ProviderDirectory/H2126/"
+      }
+    },
+    {
+      "plan_identifiers": [
         {
           "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
           "value": "H7635-001",
@@ -46,7 +54,7 @@
       ],
       "plan_endpoints": {
         "davinci_pdex_provider_directory_endpoint#1.1": "https://api-nhp-prd.safhir.io/v1/api/providerdirectory/cms-hpms-manifest/[ppp-cccc-nnn]",
-        "davinci_pdex_provider_directory_endpoint_all_at_once#1.1": "https://files.nhpri.org/MedicarePlanFinder/ProviderDirectory/"
+        "davinci_pdex_provider_directory_endpoint_all_at_once#1.1": "https://files.nhpri.org/MedicarePlanFinder/ProviderDirectory/H7635/"
       }
     }
   ],

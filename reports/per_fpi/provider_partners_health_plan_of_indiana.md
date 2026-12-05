@@ -17,7 +17,7 @@
 | Key | Value |
 |-----|-------|
 | cms_provider_directory_machine_readable_format_endpoint | https://www.pphealthplan.com/directory-search/JSON/H4444/2027 |
-| davinci_pdex_provider_directory_endpoint#1.1 | https://www.pphealthplan.com/directory-search/FHIR/H4444/2027 |
+| davinci_pdex_provider_directory_endpoint#1.1 | https://www.pphealthplan.com/FHIR/2027/H4444/ |
 
 **Plans (3):**
 

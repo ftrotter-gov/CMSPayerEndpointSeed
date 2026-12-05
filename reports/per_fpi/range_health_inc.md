@@ -16,8 +16,8 @@
 
 | Key | Value |
 |-----|-------|
+| cms_provider_directory_machine_readable_format_endpoint | https://pubdocs.infosyshelix.com/provider_directory_v5_cms_20260917_index.json |
 | davinci_pdex_provider_directory_endpoint#1.1 | https://apif.infosyshelix.com/tenant/rangehealth/fhir/v1/providerdirectory |
-| davinci_pdex_provider_directory_endpoint_all_at_once#1.1 | https://apif.infosyshelix.com/tenant/rangehealth/fhir/v1/providerdirectory |
 
 **Plans (0):**
 

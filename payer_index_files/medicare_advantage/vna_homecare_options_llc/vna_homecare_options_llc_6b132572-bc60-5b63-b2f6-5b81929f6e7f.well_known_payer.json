@@ -8,24 +8,48 @@
       "is_fpi": true,
       "payerLegalName": "VNA HOMECARE OPTIONS, LLC",
       "payer_level_string_search_matches": [
-        "VNA HOMECARE OPTIONS, LLC"
+        "VNA HOMECARE OPTIONS, LLC",
+        "Nascentia Health Plus",
+        "VISITING NURSE ASSOCIATION OF CENTRAL NEW YORK"
       ],
       "fpi_source_system": "https://directory.cms.gov/payer_identification_system/legal_name_hash",
       "fpi_source_value": "VNA HOMECARE OPTIONS, LLC"
     },
     {
       "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id",
-      "value": "H1769",
+      "value": "H9066",
       "is_fpi": false,
       "parent_fpi": "6b132572-bc60-5b63-b2f6-5b81929f6e7f"
     }
   ],
   "plan_groups": [
     {
-      "plan_identifiers": [],
+      "plan_identifiers": [
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H9066-001",
+          "parent_fpi": "6b132572-bc60-5b63-b2f6-5b81929f6e7f",
+          "f_plan_id": "20116eeb-0270-4eb7-bb5e-823033fca440",
+          "plan_name": "Nascentia Medicaid Advantage Plus (HMO D-SNP)"
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H9066-002",
+          "parent_fpi": "6b132572-bc60-5b63-b2f6-5b81929f6e7f",
+          "f_plan_id": "8cfa17d7-6793-4126-b3a9-fcf8bf646ed2",
+          "plan_name": "Nascentia Skilled Nursing Facility (HMO I-SNP)"
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H9066-003",
+          "parent_fpi": "6b132572-bc60-5b63-b2f6-5b81929f6e7f",
+          "f_plan_id": "09d889fb-ae29-42e0-a4d6-0c44767f345f",
+          "plan_name": "Nascentia Dual Advantage (HMO D-SNP)"
+        }
+      ],
       "plan_endpoints": {
         "davinci_pdex_provider_directory_endpoint#1.1": "https://data.healthlx.com:8004/NASCENTIA",
-        "davinci_pdex_provider_directory_endpoint_all_at_once#1.1": "https://providerdirectory.healthlx.com/NASCENTIA/H1769/2027/index.json"
+        "davinci_pdex_provider_directory_endpoint_all_at_once#1.1": "https://providerdirectory.healthlx.com/NASCENTIA/H9066/2027/index.json"
       }
     }
   ],

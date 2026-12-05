@@ -32,8 +32,8 @@
         }
       ],
       "plan_endpoints": {
-        "cms_provider_directory_machine_readable_format_endpoint": "https://cmsmedicare.blob.core.windows.net/cmsmedicare/Index.json",
-        "davinci_pdex_provider_directory_endpoint#1.1": "https://us120.fhir.edifecsfedcloud.com/aha_pdfhir"
+        "davinci_pdex_provider_directory_endpoint#1.1": "https://us120.fhir.edifecsfedcloud.com/aha_pdfhir",
+        "davinci_pdex_provider_directory_endpoint_all_at_once#1.1": "https://uat120.fhir.edifecsfedcloud.com/aha_cms/cms-report/H2035/index.json"
       }
     }
   ],

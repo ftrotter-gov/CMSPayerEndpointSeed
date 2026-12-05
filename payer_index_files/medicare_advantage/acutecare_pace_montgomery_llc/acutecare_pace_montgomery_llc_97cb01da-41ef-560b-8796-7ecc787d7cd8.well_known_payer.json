@@ -1,0 +1,46 @@
+{
+  "copied_from_url": null,
+  "resourceType": "http://hl7.org/fhir/us/fast-ndh/StructureDefinition/NDHPayerWellknownDefinition",
+  "identifier": [
+    {
+      "system": "https://directory.cms.gov/payer_identification_system/fpi",
+      "value": "97cb01da-41ef-560b-8796-7ecc787d7cd8",
+      "is_fpi": true,
+      "payerLegalName": "ACUTECARE PACE MONTGOMERY, LLC",
+      "payer_level_string_search_matches": [
+        "ACUTECARE PACE MONTGOMERY, LLC",
+        "BoldAge PACE, LLC"
+      ],
+      "fpi_source_system": "https://directory.cms.gov/payer_identification_system/legal_name_hash",
+      "fpi_source_value": "ACUTECARE PACE MONTGOMERY, LLC"
+    },
+    {
+      "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id",
+      "value": "H6958",
+      "is_fpi": false,
+      "parent_fpi": "97cb01da-41ef-560b-8796-7ecc787d7cd8"
+    }
+  ],
+  "plan_groups": [
+    {
+      "plan_identifiers": [
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H6958-001",
+          "parent_fpi": "97cb01da-41ef-560b-8796-7ecc787d7cd8",
+          "f_plan_id": "afa5499e-cb17-4ebd-b908-eee67a67c4ca",
+          "plan_name": "BoldAge PACE Montgomery-Dual (PACE)"
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H6958-002",
+          "parent_fpi": "97cb01da-41ef-560b-8796-7ecc787d7cd8",
+          "f_plan_id": "7b77d583-3b80-4113-a04c-4983a42f4d97",
+          "plan_name": "BoldAge PACE Montgomery-Medicare Only (PACE)"
+        }
+      ],
+      "plan_endpoints": {}
+    }
+  ],
+  "is_seeded": true
+}

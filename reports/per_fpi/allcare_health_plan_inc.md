@@ -16,7 +16,7 @@
 
 | Key | Value |
 |-----|-------|
-| davinci_pdex_provider_directory_endpoint#1.1 | https://interop-adv.api.allcarehealth.com/ |
+| davinci_pdex_provider_directory_endpoint#1.1 | https://www.allcarehealth.com/provdir/Organizations.json |
 | davinci_pdex_provider_directory_endpoint_all_at_once#1.1 | https://www.allcarehealth.com/provdir/index.json |
 
 **Plans (1):**

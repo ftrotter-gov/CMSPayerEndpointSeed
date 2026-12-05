@@ -16,7 +16,7 @@
 
 | Key | Value |
 |-----|-------|
-| davinci_pdex_provider_directory_endpoint_all_at_once#1.1 | https://cencalhealth.org/provider-directory-json/individuals.json |
+| cms_provider_directory_machine_readable_format_endpoint | https://cencalhealth.org/provider-directory-json/index.json |
 
 **Plans (1):**
 

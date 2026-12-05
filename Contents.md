@@ -20,6 +20,10 @@ What lives where in this repository.
   [`tools/FPI_maker_cli.py`](tools/FPI_maker_cli.py); no other tool may
   generate Federated Payer Identifiers. See [`tools/ReadMe.md`](tools/ReadMe.md)
   for the per-tool breakdown, and [RunSeed.md](RunSeed.md) for how to run them.
+* [`tools/seed_medicare_advantage/go.py`](tools/seed_medicare_advantage/go.py)
+  — the one command that reseeds Medicare Advantage data from new source
+  files. Drop the CSVs into
+  [`source_data/`](tools/seed_medicare_advantage/source_data) and run it.
 
 ## Generated output
 

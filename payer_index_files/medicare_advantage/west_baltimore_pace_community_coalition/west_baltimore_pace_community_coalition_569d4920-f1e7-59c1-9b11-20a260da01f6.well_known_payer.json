@@ -30,14 +30,14 @@
           "value": "H3740-001",
           "parent_fpi": "569d4920-f1e7-59c1-9b11-20a260da01f6",
           "f_plan_id": "f1781ed2-4b83-4bea-9754-a4ae09634c12",
-          "plan_name": "Edebridge PACE of West Baltimore-Dual Eligible (PACE)"
+          "plan_name": "PACE of West Baltimore-Dual Eligible (PACE)"
         },
         {
           "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
           "value": "H3740-002",
           "parent_fpi": "569d4920-f1e7-59c1-9b11-20a260da01f6",
           "f_plan_id": "6baf202e-6736-47a2-8f2b-55c2a387e7f2",
-          "plan_name": "Edenbridge PACE of West Baltimore- Medicare Only (PACE)"
+          "plan_name": "PACE of West Baltimore- Medicare Only (PACE)"
         }
       ],
       "plan_endpoints": {}

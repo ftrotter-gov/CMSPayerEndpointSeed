@@ -1,0 +1,46 @@
+{
+  "copied_from_url": null,
+  "resourceType": "http://hl7.org/fhir/us/fast-ndh/StructureDefinition/NDHPayerWellknownDefinition",
+  "identifier": [
+    {
+      "system": "https://directory.cms.gov/payer_identification_system/fpi",
+      "value": "0cd73150-7b6a-5dce-84eb-3dd5d64d9bcd",
+      "is_fpi": true,
+      "payerLegalName": "PACE GEORGIA, INC.",
+      "payer_level_string_search_matches": [
+        "PACE GEORGIA, INC.",
+        "PACE Georgia"
+      ],
+      "fpi_source_system": "https://directory.cms.gov/payer_identification_system/legal_name_hash",
+      "fpi_source_value": "PACE GEORGIA, INC."
+    },
+    {
+      "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id",
+      "value": "H7131",
+      "is_fpi": false,
+      "parent_fpi": "0cd73150-7b6a-5dce-84eb-3dd5d64d9bcd"
+    }
+  ],
+  "plan_groups": [
+    {
+      "plan_identifiers": [
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H7131-001",
+          "parent_fpi": "0cd73150-7b6a-5dce-84eb-3dd5d64d9bcd",
+          "f_plan_id": "56b280c4-e26e-4726-b0e8-6ce92d26de96",
+          "plan_name": "PACE Georgia - Dual (PACE)"
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H7131-002",
+          "parent_fpi": "0cd73150-7b6a-5dce-84eb-3dd5d64d9bcd",
+          "f_plan_id": "43eddcc2-6f76-435e-abeb-5725366e52ab",
+          "plan_name": "PACE Georgia - Medicare Only (PACE)"
+        }
+      ],
+      "plan_endpoints": {}
+    }
+  ],
+  "is_seeded": true
+}

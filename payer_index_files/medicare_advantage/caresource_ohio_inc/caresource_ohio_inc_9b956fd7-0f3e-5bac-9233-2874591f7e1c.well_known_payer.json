@@ -34,7 +34,7 @@
         }
       ],
       "plan_endpoints": {
-        "cms_provider_directory_machine_readable_format_endpoint": "https://www.caresource.com/rest/cs/data/1.0/provider-directory/oh/dual/2026",
+        "cms_provider_directory_machine_readable_format_endpoint": "https://www.caresource.com/vendor/oh/cms-data-index.json",
         "davinci_pdex_provider_directory_endpoint#1.1": "https://orchestrateserver.caresource.careevolution.com/api/fhir/provider-directory/metadata"
       }
     }

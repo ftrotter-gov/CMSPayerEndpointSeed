@@ -16,7 +16,7 @@
 
 | Key | Value |
 |-----|-------|
-| cms_provider_directory_machine_readable_format_endpoint | https://healthy.kaiserpermanente.org/content/dam/kporg/data/md/mpf-medicare.json |
+| cms_provider_directory_machine_readable_format_endpoint | https://healthy.kaiserpermanente.org/content/dam/kporg/data/md/index-mpf.json |
 | davinci_pdex_provider_directory_endpoint#1.1 | https://kpx-service-bus.kp.org/service/hp/mhpo/healthplanproviderv1rc |
 
 **Plans (23):**

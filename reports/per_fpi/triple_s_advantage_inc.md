@@ -16,7 +16,7 @@
 
 | Key | Value |
 |-----|-------|
-| cms_provider_directory_machine_readable_format_endpoint | https://devtshcontenportalblob.blob.core.windows.net/mpf-files/index_H4005_2026.json |
+| cms_provider_directory_machine_readable_format_endpoint | https://devtshcontenportalblob.blob.core.windows.net/mpf-files/index_H4005_20261008.json |
 | davinci_pdex_provider_directory_endpoint#1.1 | https://fdp.edifecsfedcloud.com/#/portal/triple.s/fhir-apis |
 
 **Plans (8):**
@@ -38,7 +38,7 @@
 
 | Key | Value |
 |-----|-------|
-| cms_provider_directory_machine_readable_format_endpoint | https://devtshcontenportalblob.blob.core.windows.net/mpf-files/index_H5774_2026.json |
+| cms_provider_directory_machine_readable_format_endpoint | https://devtshcontenportalblob.blob.core.windows.net/mpf-files/index_H5774_20261008.json |
 | davinci_pdex_provider_directory_endpoint#1.1 | https://fdp.edifecsfedcloud.com/#/portal/triple.s/fhir-apis |
 
 **Plans (30):**

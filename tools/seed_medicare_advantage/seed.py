@@ -79,6 +79,7 @@ well-known JSON file.  Plans from different contracts that point to different
 FHIR endpoints are placed in separate plan_groups within that one file.
 """
 
+import argparse
 import csv
 import json
 import os
@@ -90,10 +91,31 @@ import uuid
 SCRIPT_DIR = os.path.dirname(os.path.abspath(__file__))
 REPO_ROOT = os.path.abspath(os.path.join(SCRIPT_DIR, "..", ".."))
 
-PAYER_URL_FILE = os.path.join(SCRIPT_DIR, "source_data", "payer_url_list.csv")
-FHIR_API_URL_FILE = os.path.join(SCRIPT_DIR, "source_data", "payer_fhir_api_url.csv")
-MONTHLY_REPORT_FILE = os.path.join(
-    SCRIPT_DIR, "source_data", "Monthly_Report_By_Plan_2026_08.puf.csv"
+# Make this directory importable so the shared .env helper can be loaded
+# whether seed.py is run as a script or imported by go.py.
+if SCRIPT_DIR not in sys.path:
+    sys.path.insert(0, SCRIPT_DIR)
+import seed_env  # noqa: E402
+
+# Built in defaults.  These remain the historical paths, so running
+#     python3 tools/seed_medicare_advantage/seed.py
+# with no .env and no flags behaves exactly as it always has.
+DEFAULT_PAYER_URL_FILE = os.path.join("source_data", "payer_url_list.csv")
+DEFAULT_FHIR_API_URL_FILE = os.path.join("source_data", "payer_fhir_api_url.csv")
+DEFAULT_MONTHLY_REPORT_FILE = os.path.join(
+    "source_data", "Monthly_Report_By_Plan_2026_08.puf.csv"
+)
+
+# Resolved at import time through: environment variable -> .env -> default.
+# A command line flag overrides all three; see parse_args() and main().
+PAYER_URL_FILE = seed_env.resolve_path(
+    name=seed_env.VAR_MPF_URLS, default=DEFAULT_PAYER_URL_FILE
+)
+FHIR_API_URL_FILE = seed_env.resolve_path(
+    name=seed_env.VAR_FHIR_API_URLS, default=DEFAULT_FHIR_API_URL_FILE
+)
+MONTHLY_REPORT_FILE = seed_env.resolve_path(
+    name=seed_env.VAR_MONTHLY_REPORT, default=DEFAULT_MONTHLY_REPORT_FILE
 )
 OUTPUT_BASE_DIR = os.path.join(REPO_ROOT, "payer_index_files", "medicare_advantage")
 
@@ -766,7 +788,7 @@ def load_existing_f_plan_ids(*, output_dir: str) -> dict:
     return existing
 
 
-def published_contract_ids() -> set:
+def published_contract_ids(*, output_base_dir=None) -> set:
     """Return every CMS contract ID already published under the output directory.
 
     Used to report contracts that were seeded by an earlier run but no longer
@@ -774,11 +796,12 @@ def published_contract_ids() -> set:
     never deletes files, so those files stay on disk; surfacing them keeps the
     staleness visible instead of silent.
     """
+    output_base_dir = output_base_dir or OUTPUT_BASE_DIR
     contract_ids = set()
-    if not os.path.isdir(OUTPUT_BASE_DIR):
+    if not os.path.isdir(output_base_dir):
         return contract_ids
-    for payer_dir in sorted(os.listdir(OUTPUT_BASE_DIR)):
-        full_dir = os.path.join(OUTPUT_BASE_DIR, payer_dir)
+    for payer_dir in sorted(os.listdir(output_base_dir)):
+        full_dir = os.path.join(output_base_dir, payer_dir)
         if not os.path.isdir(full_dir):
             continue
         for existing_name in sorted(os.listdir(full_dir)):
@@ -823,7 +846,7 @@ def directory_contains_curated_file(*, output_dir: str) -> bool:
     return False
 
 
-def write_output_file(doc, payer_name, fpi):
+def write_output_file(doc, payer_name, fpi, *, output_base_dir=None, dry_run=False):
     """Write the well-known JSON document to the appropriate subdirectory under payer_index_files/medicare_advantage/.
 
     Overwrite policy:
@@ -837,8 +860,9 @@ def write_output_file(doc, payer_name, fpi):
          and will NOT be overwritten.
     A warning is printed and the function returns (filepath, skipped=True) when skipping.
     """
+    output_base_dir = output_base_dir or OUTPUT_BASE_DIR
     dir_name = safe_name(payer_name)
-    output_dir = os.path.join(OUTPUT_BASE_DIR, dir_name)
+    output_dir = os.path.join(output_base_dir, dir_name)
 
     filename = f"{dir_name}_{fpi}.well_known_payer.json"
     filepath = os.path.join(output_dir, filename)
@@ -847,6 +871,22 @@ def write_output_file(doc, payer_name, fpi):
     if directory_contains_curated_file(output_dir=output_dir):
         print(f"    !! SKIPPED (directory contains manually curated file(s) — is_seeded not true):")
         return filepath, True
+
+    if dry_run:
+        # Report what would happen without creating directories or writing.
+        if os.path.exists(filepath):
+            try:
+                with open(filepath, encoding="utf-8") as f:
+                    existing_doc = json.load(f)
+                extra_fields = collect_extra_fields(existing_doc, doc)
+                if extra_fields:
+                    print(f"    !! SKIPPED (file has grown beyond seed data):")
+                    for field in extra_fields:
+                        print(f"       + {field}")
+                    return filepath, True
+            except (json.JSONDecodeError, OSError):
+                pass
+        return filepath, False
 
     os.makedirs(output_dir, exist_ok=True)
 
@@ -872,10 +912,76 @@ def write_output_file(doc, payer_name, fpi):
     return filepath, False
 
 
-def main():
+def parse_args(argv=None):
+    parser = argparse.ArgumentParser(
+        description=(
+            "Generate Medicare Advantage well-known payer JSON files. "
+            "With no arguments, source paths are resolved from the environment, "
+            "then from tools/seed_medicare_advantage/.env, then from built in "
+            "defaults. Run go.py to detect the newest sources automatically."
+        )
+    )
+    parser.add_argument(
+        "--monthly-report", default=None, metavar="CSV",
+        help="CMS Monthly Report By Plan CSV (the plan and payer census).",
+    )
+    parser.add_argument(
+        "--fhir-api-urls", default=None, metavar="CSV",
+        help="Queryable FHIR Plan-Net provider directory API URL CSV.",
+    )
+    parser.add_argument(
+        "--mpf-urls", default=None, metavar="CSV",
+        help="Medicare Plan Finder provider directory URL CSV.",
+    )
+    parser.add_argument(
+        "--output-dir", default=None, metavar="DIR",
+        help="Directory to write payer files into "
+             "(default: payer_index_files/medicare_advantage).",
+    )
+    parser.add_argument(
+        "--dry-run", action="store_true",
+        help="Run the full analysis and print the summary without writing files.",
+    )
+    return parser.parse_args(argv)
+
+
+def main(argv=None):
+    args = parse_args(argv)
+
+    # Flag beats environment variable beats .env beats default.
+    monthly_report_file = seed_env.resolve_path(
+        name=seed_env.VAR_MONTHLY_REPORT,
+        override=args.monthly_report,
+        default=DEFAULT_MONTHLY_REPORT_FILE,
+    )
+    fhir_api_url_file = seed_env.resolve_path(
+        name=seed_env.VAR_FHIR_API_URLS,
+        override=args.fhir_api_urls,
+        default=DEFAULT_FHIR_API_URL_FILE,
+    )
+    payer_url_file = seed_env.resolve_path(
+        name=seed_env.VAR_MPF_URLS,
+        override=args.mpf_urls,
+        default=DEFAULT_PAYER_URL_FILE,
+    )
+    output_base_dir = (
+        os.path.abspath(args.output_dir) if args.output_dir else OUTPUT_BASE_DIR
+    )
+    dry_run = args.dry_run
+
+    for label, path in (
+        ("monthly report", monthly_report_file),
+        ("FHIR API URL file", fhir_api_url_file),
+        ("MPF URL file", payer_url_file),
+    ):
+        if not path or not os.path.exists(path):
+            raise SystemExit(f"ERROR: {label} not found: {path}")
+
     print("=" * 60)
     print("Medicare Advantage Well-Known JSON Seed Generator")
     print("(Payer-Name-Based FPI Mode)")
+    if dry_run:
+        print("*** DRY RUN — no files will be written ***")
     print("=" * 60)
     print()
     print("Identifier strategy: FPI is derived from the normalized payer name")
@@ -898,14 +1004,14 @@ def main():
     print("  identifier's payer_level_string_search_matches list.")
     print()
 
-    print(f"Loading CMS monthly report from:\n  {MONTHLY_REPORT_FILE}")
-    monthly, monthly_stats = load_monthly_report(MONTHLY_REPORT_FILE)
+    print(f"Loading CMS monthly report from:\n  {monthly_report_file}")
+    monthly, monthly_stats = load_monthly_report(monthly_report_file)
 
-    print(f"\nLoading FHIR provider directory API URLs from:\n  {FHIR_API_URL_FILE}")
-    fhir_urls, fhir_stats = load_fhir_api_urls(FHIR_API_URL_FILE)
+    print(f"\nLoading FHIR provider directory API URLs from:\n  {fhir_api_url_file}")
+    fhir_urls, fhir_stats = load_fhir_api_urls(fhir_api_url_file)
 
-    print(f"\nLoading MPF provider directory URLs from:\n  {PAYER_URL_FILE}")
-    mpf_urls, mpf_stats = load_mpf_urls(PAYER_URL_FILE)
+    print(f"\nLoading MPF provider directory URLs from:\n  {payer_url_file}")
+    mpf_urls, mpf_stats = load_mpf_urls(payer_url_file)
 
     # Merge the three sources into one per-contract registry, then group the
     # contracts by normalized payer legal name.
@@ -925,7 +1031,7 @@ def main():
             org_type_counts.get(info["org_type"] or "(not in monthly report)", 0) + 1
         )
 
-    print(f"\nOutput directory:\n  {OUTPUT_BASE_DIR}")
+    print(f"\nOutput directory:\n  {output_base_dir}")
     print(f"\nContracts in the registry:   {len(registry)}")
     print(f"Unique payer names (groups): {len(name_groups)}")
     print(f"  → {len(registry) - len(name_groups)} contract(s) consolidated by shared name")
@@ -951,7 +1057,7 @@ def main():
 
         # Reuse f_plan_id values already published for this payer so that
         # re-running the seed does not churn every existing plan entry.
-        payer_dir = os.path.join(OUTPUT_BASE_DIR, safe_name(canonical_name))
+        payer_dir = os.path.join(output_base_dir, safe_name(canonical_name))
         existing_f_plan_ids = load_existing_f_plan_ids(output_dir=payer_dir)
 
         doc, fpi, plan_count = build_well_known_json(
@@ -959,7 +1065,10 @@ def main():
             search_matches=group["search_matches"],
             existing_f_plan_ids=existing_f_plan_ids,
         )
-        filepath, skipped = write_output_file(doc, canonical_name, fpi)
+        filepath, skipped = write_output_file(
+            doc, canonical_name, fpi,
+            output_base_dir=output_base_dir, dry_run=dry_run,
+        )
 
         contract_ids = ", ".join(e["contract_id"] for e in contract_entries)
         print(f"  [{contract_ids}] {canonical_name}")
@@ -987,7 +1096,9 @@ def main():
     # file.  The seed never deletes files, so these persist on disk as orphans.
     # They are reported rather than removed: deletion should be a deliberate,
     # separate act.
-    orphan_contracts = sorted(published_contract_ids() - set(registry))
+    orphan_contracts = sorted(
+        published_contract_ids(output_base_dir=output_base_dir) - set(registry)
+    )
 
     print()
     print("=" * 60)

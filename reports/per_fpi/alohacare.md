@@ -16,8 +16,8 @@
 
 | Key | Value |
 |-----|-------|
-| cms_provider_directory_machine_readable_format_endpoint | https://www.alohacare.org/userfiles/MONTHLY%20WEBSITE%20UPDATES/AlohaCare%20Provider%20Directory_AAP.json |
 | davinci_pdex_provider_directory_endpoint#1.1 | https://st.edifecscloud.com/alc_pd |
+| davinci_pdex_provider_directory_endpoint_all_at_once#1.1 | https://www.alohacare.org/userfiles/000/alohacare_fhir_index.json |
 
 **Plans (2):**
 

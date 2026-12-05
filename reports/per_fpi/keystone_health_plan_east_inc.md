@@ -17,7 +17,7 @@
 | Key | Value |
 |-----|-------|
 | davinci_pdex_provider_directory_endpoint#1.1 | https://eapics.ibx.com/provider/v1/fhir |
-| davinci_pdex_provider_directory_endpoint_all_at_once#1.1 | https://eapics.qa.ibx.com/api/mpf/IBC/2027/H3952/index.json |
+| davinci_pdex_provider_directory_endpoint_all_at_once#1.1 | https://eapics.ibx.com/api/mpf/IBC/2027/H3952/index.json |
 
 **Plans (14):**
 

@@ -27,7 +27,7 @@
 | Key | Value |
 |-----|-------|
 | davinci_pdex_provider_directory_endpoint#1.1 | https://api.mvphealthcare.com/provdirfhirapi/metadata |
-| davinci_pdex_provider_directory_endpoint_all_at_once#1.1 | https://cms-uat.healthsparq.com/mpf/v1/H3305/2026/H3305-2026-index.json |
+| davinci_pdex_provider_directory_endpoint_all_at_once#1.1 | https://cms.healthsparq.com/mpf/v1/H3305/2027/H3305-2027-index.json |
 
 **Plans (9):**
 
@@ -50,7 +50,7 @@
 | Key | Value |
 |-----|-------|
 | davinci_pdex_provider_directory_endpoint#1.1 | https://api.mvphealthcare.com/provdirfhirapi/metadata |
-| davinci_pdex_provider_directory_endpoint_all_at_once#1.1 | https://cms-uat.healthsparq.com/mpf/v1/H9615/2026/H9615-2026-index.json |
+| davinci_pdex_provider_directory_endpoint_all_at_once#1.1 | https://cms.healthsparq.com/mpf/v1/H9615/2027/H9615-2027-index.json |
 
 **Plans (8):**
 

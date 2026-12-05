@@ -16,7 +16,7 @@
 
 | Key | Value |
 |-----|-------|
-| cms_provider_directory_machine_readable_format_endpoint | https://providerdirectory.communityhealthchoice.org/index.json |
+| cms_provider_directory_machine_readable_format_endpoint | https://providerdirectory.communityhealthchoice.org/index_dsnp.json |
 
 **Plans (2):**
 

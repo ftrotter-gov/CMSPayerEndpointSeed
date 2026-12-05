@@ -16,8 +16,8 @@
 
 | Key | Value |
 |-----|-------|
-| cms_provider_directory_machine_readable_format_endpoint | https://medicare.stlukeshealthplan.org/files |
-| davinci_pdex_provider_directory_endpoint#1.1 | https://medicare.stlukeshealthplan.org/files |
+| cms_provider_directory_machine_readable_format_endpoint | https://slhs-iht-ma-fhir-api-prod-fudkddagh3e4g5ef.westus2-01.azurewebsites.net/api/FHIR/BulkPublish/Public/H3012_2027/MPF |
+| davinci_pdex_provider_directory_endpoint#1.1 | https://slhs-iht-ma-fhir-api-prod-fudkddagh3e4g5ef.westus2-01.azurewebsites.net/api/FHIR/BulkPublish/Public/H3012_2027 |
 
 **Plans (0):**
 

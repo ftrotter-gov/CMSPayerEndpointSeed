@@ -16,8 +16,8 @@
 
 | Key | Value |
 |-----|-------|
+| cms_provider_directory_machine_readable_format_endpoint | https://priorityhealth.stylelabs.cloud/api/public/content/cdc5a804b530408d988b19312a905853?v=f5d35288 |
 | davinci_pdex_provider_directory_endpoint#1.1 | https://eppoa.spectrumhealth.org/FHIRProxy/api/FHIR/BulkPublish/Public/H8379_2027/MPF |
-| davinci_pdex_provider_directory_endpoint_all_at_once#1.1 | https://eppoa.spectrumhealth.org/FHIRProxy/api/FHIR/BulkPublish/Public/H8379_2027/MPF |
 
 **Plans (2):**
 

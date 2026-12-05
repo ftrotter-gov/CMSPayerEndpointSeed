@@ -26,7 +26,7 @@
 
 | Key | Value |
 |-----|-------|
-| cms_provider_directory_machine_readable_format_endpoint | https://cms-uat.healthsparq.com/mpf/v1/H2458/2027/H2458-2027-index.json |
+| cms_provider_directory_machine_readable_format_endpoint | https://cms.healthsparq.com/mpf/v1/H2458/2027/H2458-2027-index.json |
 | davinci_pdex_provider_directory_endpoint#1.1 | https://medica.healthsparq.com/api/provider-fhir-service/v1/fhir/ |
 
 **Plans (1):**
@@ -41,7 +41,7 @@
 
 | Key | Value |
 |-----|-------|
-| cms_provider_directory_machine_readable_format_endpoint | https://cms-uat.healthsparq.com/mpf/v1/H8889/2027/H8889-2027-index.json |
+| cms_provider_directory_machine_readable_format_endpoint | https://cms.healthsparq.com/mpf/v1/H8889/2027/H8889-2027-index.json |
 | davinci_pdex_provider_directory_endpoint#1.1 | https://medica.healthsparq.com/api/provider-fhir-service/v1/fhir/ |
 
 **Plans (17):**

@@ -45,6 +45,85 @@
       "plan_identifiers": [
         {
           "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H2704-015",
+          "parent_fpi": "d7da1a2a-9065-52b7-81ed-784d34a852a0",
+          "f_plan_id": "6fe586b4-8ed2-4628-b405-f3b86b370ef2",
+          "plan_name": "Kaiser Permanente Dual Complete Oahu (HMO D-SNP)"
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H2704-016",
+          "parent_fpi": "d7da1a2a-9065-52b7-81ed-784d34a852a0",
+          "f_plan_id": "897c8b8b-be83-4451-862b-46d876f0e542",
+          "plan_name": "Kaiser Permanente Dual Complete Maui (HMO D-SNP)"
+        }
+      ],
+      "plan_endpoints": {
+        "cms_provider_directory_machine_readable_format_endpoint": "https://healthy.kaiserpermanente.org/content/dam/kporg/data/hi/index-hi-dsnp.json",
+        "davinci_pdex_provider_directory_endpoint#1.1": "https://kpx-service-bus.kp.org/service/hp/mhpo/healthplanproviderv1rc"
+      }
+    },
+    {
+      "plan_identifiers": [
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H1230-001",
+          "parent_fpi": "d7da1a2a-9065-52b7-81ed-784d34a852a0",
+          "f_plan_id": "180f24c3-81c8-46d3-8ea5-7a2c0c34a824",
+          "plan_name": "Kaiser Permanente Senior Advantage Enhanced (HMO)"
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H1230-003",
+          "parent_fpi": "d7da1a2a-9065-52b7-81ed-784d34a852a0",
+          "f_plan_id": "2dae71e8-b7cb-4ab5-8be9-bc322ebbf1b2",
+          "plan_name": "Kaiser Permanente Senior Advantage Basic (HMO)"
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H1230-013",
+          "parent_fpi": "d7da1a2a-9065-52b7-81ed-784d34a852a0",
+          "f_plan_id": "f0b389a9-5522-452b-bd03-0473e068fddf",
+          "plan_name": "Kaiser Permanente Senior Advantage Maui (HMO)"
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H1230-014",
+          "parent_fpi": "d7da1a2a-9065-52b7-81ed-784d34a852a0",
+          "f_plan_id": "56747ff6-de58-4e73-869b-d79cbc796cbd",
+          "plan_name": "Kaiser Permanente Senior Advantage Hawaii Island (HMO)"
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H1230-801",
+          "parent_fpi": "d7da1a2a-9065-52b7-81ed-784d34a852a0",
+          "f_plan_id": "a6dcef4a-e076-4ea8-a753-1eb7c63050da",
+          "plan_name": "Kaiser Permanente Employer Group MA only (HMO)"
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H1230-803",
+          "parent_fpi": "d7da1a2a-9065-52b7-81ed-784d34a852a0",
+          "f_plan_id": "18931661-71e4-438d-949b-5f7a9e78a040",
+          "plan_name": "Kaiser Permanente Employer Group MA-PD (HMO)"
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H1230-804",
+          "parent_fpi": "d7da1a2a-9065-52b7-81ed-784d34a852a0",
+          "f_plan_id": "4a8047fc-39bc-44b8-9c7b-7dfca79e81fc",
+          "plan_name": "Kaiser Permanente Employer Group MA-PD Part B (HMO)"
+        }
+      ],
+      "plan_endpoints": {
+        "cms_provider_directory_machine_readable_format_endpoint": "https://healthy.kaiserpermanente.org/content/dam/kporg/data/hi/index-hi-medicare.json",
+        "davinci_pdex_provider_directory_endpoint#1.1": "https://kpx-service-bus.kp.org/service/hp/mhpo/healthplanproviderv1rc"
+      }
+    },
+    {
+      "plan_identifiers": [
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
           "value": "H0524-003",
           "parent_fpi": "d7da1a2a-9065-52b7-81ed-784d34a852a0",
           "f_plan_id": "0fe06682-e9ad-4aa8-9d41-d4a28e6c8368",
@@ -315,7 +394,15 @@
           "parent_fpi": "d7da1a2a-9065-52b7-81ed-784d34a852a0",
           "f_plan_id": "3f0ec2fb-051e-4f79-996b-818f52deb523",
           "plan_name": "Kaiser Permanente Senior Advantage (HMO)"
-        },
+        }
+      ],
+      "plan_endpoints": {
+        "cms_provider_directory_machine_readable_format_endpoint": "https://healthy.kaiserpermanente.org/content/dam/kporg/data/ncal/index-ca-medicare.json",
+        "davinci_pdex_provider_directory_endpoint#1.1": "https://kpx-service-bus.kp.org/service/hp/mhpo/healthplanproviderv1rc"
+      }
+    },
+    {
+      "plan_identifiers": [
         {
           "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
           "value": "H8794-001",
@@ -437,86 +524,7 @@
         }
       ],
       "plan_endpoints": {
-        "cms_provider_directory_machine_readable_format_endpoint": "https://healthy.kaiserpermanente.org/content/dam/kporg/data/ca/index-mpf.json",
-        "davinci_pdex_provider_directory_endpoint#1.1": "https://kpx-service-bus.kp.org/service/hp/mhpo/healthplanproviderv1rc"
-      }
-    },
-    {
-      "plan_identifiers": [
-        {
-          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
-          "value": "H1230-001",
-          "parent_fpi": "d7da1a2a-9065-52b7-81ed-784d34a852a0",
-          "f_plan_id": "180f24c3-81c8-46d3-8ea5-7a2c0c34a824",
-          "plan_name": "Kaiser Permanente Senior Advantage Enhanced (HMO)"
-        },
-        {
-          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
-          "value": "H1230-003",
-          "parent_fpi": "d7da1a2a-9065-52b7-81ed-784d34a852a0",
-          "f_plan_id": "2dae71e8-b7cb-4ab5-8be9-bc322ebbf1b2",
-          "plan_name": "Kaiser Permanente Senior Advantage Basic (HMO)"
-        },
-        {
-          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
-          "value": "H1230-013",
-          "parent_fpi": "d7da1a2a-9065-52b7-81ed-784d34a852a0",
-          "f_plan_id": "f0b389a9-5522-452b-bd03-0473e068fddf",
-          "plan_name": "Kaiser Permanente Senior Advantage Maui (HMO)"
-        },
-        {
-          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
-          "value": "H1230-014",
-          "parent_fpi": "d7da1a2a-9065-52b7-81ed-784d34a852a0",
-          "f_plan_id": "56747ff6-de58-4e73-869b-d79cbc796cbd",
-          "plan_name": "Kaiser Permanente Senior Advantage Hawaii Island (HMO)"
-        },
-        {
-          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
-          "value": "H1230-801",
-          "parent_fpi": "d7da1a2a-9065-52b7-81ed-784d34a852a0",
-          "f_plan_id": "a6dcef4a-e076-4ea8-a753-1eb7c63050da",
-          "plan_name": "Kaiser Permanente Employer Group MA only (HMO)"
-        },
-        {
-          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
-          "value": "H1230-803",
-          "parent_fpi": "d7da1a2a-9065-52b7-81ed-784d34a852a0",
-          "f_plan_id": "18931661-71e4-438d-949b-5f7a9e78a040",
-          "plan_name": "Kaiser Permanente Employer Group MA-PD (HMO)"
-        },
-        {
-          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
-          "value": "H1230-804",
-          "parent_fpi": "d7da1a2a-9065-52b7-81ed-784d34a852a0",
-          "f_plan_id": "4a8047fc-39bc-44b8-9c7b-7dfca79e81fc",
-          "plan_name": "Kaiser Permanente Employer Group MA-PD Part B (HMO)"
-        }
-      ],
-      "plan_endpoints": {
-        "cms_provider_directory_machine_readable_format_endpoint": "https://healthy.kaiserpermanente.org/content/dam/kporg/data/hi/index-mpf.json",
-        "davinci_pdex_provider_directory_endpoint#1.1": "https://kpx-service-bus.kp.org/service/hp/mhpo/healthplanproviderv1rc"
-      }
-    },
-    {
-      "plan_identifiers": [
-        {
-          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
-          "value": "H2704-015",
-          "parent_fpi": "d7da1a2a-9065-52b7-81ed-784d34a852a0",
-          "f_plan_id": "6fe586b4-8ed2-4628-b405-f3b86b370ef2",
-          "plan_name": "Kaiser Permanente Dual Complete Oahu (HMO D-SNP)"
-        },
-        {
-          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
-          "value": "H2704-016",
-          "parent_fpi": "d7da1a2a-9065-52b7-81ed-784d34a852a0",
-          "f_plan_id": "897c8b8b-be83-4451-862b-46d876f0e542",
-          "plan_name": "Kaiser Permanente Dual Complete Maui (HMO D-SNP)"
-        }
-      ],
-      "plan_endpoints": {
-        "cms_provider_directory_machine_readable_format_endpoint": "https://healthy.kaiserpermanente.org/content/dam/kporg/data/hi/mpf-d-snp.json",
+        "cms_provider_directory_machine_readable_format_endpoint": "https://healthy.kaiserpermanente.org/content/dam/kporg/data/scal/index-ca-dsnp.json",
         "davinci_pdex_provider_directory_endpoint#1.1": "https://kpx-service-bus.kp.org/service/hp/mhpo/healthplanproviderv1rc"
       }
     }

@@ -16,7 +16,7 @@
 
 | Key | Value |
 |-----|-------|
-| cms_provider_directory_machine_readable_format_endpoint | https://www.caresource.com/rest/cs/data/1.0/provider-directory/ma/dual-ico/2026 |
+| cms_provider_directory_machine_readable_format_endpoint | https://www.caresource.com/vendor/ma-ico/cms-data-index.json |
 | davinci_pdex_provider_directory_endpoint#1.1 | https://orchestrateserver.caresource.careevolution.com/api/fhir/provider-directory/metadata |
 
 **Plans (1):**
@@ -31,7 +31,7 @@
 
 | Key | Value |
 |-----|-------|
-| cms_provider_directory_machine_readable_format_endpoint | https://www.caresource.com/rest/cs/data/1.0/provider-directory/ma/dual-sco/2026 |
+| cms_provider_directory_machine_readable_format_endpoint | https://www.caresource.com/vendor/ma-sco/cms-data-index.json |
 | davinci_pdex_provider_directory_endpoint#1.1 | https://orchestrateserver.caresource.careevolution.com/api/fhir/provider-directory/metadata |
 
 **Plans (1):**

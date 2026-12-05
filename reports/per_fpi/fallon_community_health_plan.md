@@ -27,8 +27,8 @@
 
 | Key | Value |
 |-----|-------|
-| davinci_pdex_provider_directory_endpoint#1.1 | https://api.fallonhealthfhir.com/r4/public/ |
-| davinci_pdex_provider_directory_endpoint_all_at_once#1.1 | https://gateway.1up.health/v1/fallon/r4/public/mpf/H8928-CY2027/index.json |
+| davinci_pdex_provider_directory_endpoint#1.1 | https://gateway.1up.health/v1/fallon-health/r4/public/ |
+| davinci_pdex_provider_directory_endpoint_all_at_once#1.1 | https://gateway.1up.health/v1/fallon-health/r4/public/mpf/H8928-CY2027/index.json |
 
 **Plans (1):**
 
@@ -42,8 +42,8 @@
 
 | Key | Value |
 |-----|-------|
-| davinci_pdex_provider_directory_endpoint#1.1 | https://api.fallonhealthfhir.com/r4/public/ |
-| davinci_pdex_provider_directory_endpoint_all_at_once#1.1 | https://gateway.1up.health/v1/fallon/r4/public/mpf/H9001-CY2027/index.json |
+| davinci_pdex_provider_directory_endpoint#1.1 | https://gateway.1up.health/v1/fallon-health/r4/public/ |
+| davinci_pdex_provider_directory_endpoint_all_at_once#1.1 | https://gateway.1up.health/v1/fallon-health/r4/public/mpf/H9001-CY2027/index.json |
 
 **Plans (5):**
 

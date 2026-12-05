@@ -152,8 +152,8 @@
         }
       ],
       "plan_endpoints": {
-        "davinci_pdex_provider_directory_endpoint#1.1": "https://eppoa.spectrumhealth.org/FHIRProxy/api/FHIR/BulkPublish/Public/H2320_2027/MPF",
-        "davinci_pdex_provider_directory_endpoint_all_at_once#1.1": "https://eppoa.spectrumhealth.org/FHIRProxy/api/FHIR/BulkPublish/Public/PlanNet/H2320_2027/MPF"
+        "cms_provider_directory_machine_readable_format_endpoint": "https://priorityhealth.stylelabs.cloud/api/public/content/14a66f9b1abe4e7c9aebea951a9b98b7?v=0f571f7d",
+        "davinci_pdex_provider_directory_endpoint#1.1": "https://eppoa.spectrumhealth.org/FHIRProxy/api/FHIR/BulkPublish/Public/H2320_2027/MPF"
       }
     },
     {
@@ -251,8 +251,8 @@
         }
       ],
       "plan_endpoints": {
-        "davinci_pdex_provider_directory_endpoint#1.1": "https://eppoa.spectrumhealth.org/FHIRProxy/api/FHIR/BulkPublish/Public/H4875_2027/MPF",
-        "davinci_pdex_provider_directory_endpoint_all_at_once#1.1": "https://eppoa.spectrumhealth.org/FHIRProxy/api/FHIR/BulkPublish/Public/H4875_2027/MPF"
+        "cms_provider_directory_machine_readable_format_endpoint": "https://priorityhealth.stylelabs.cloud/api/public/content/e917e5b2c77740189b27446caa6e647f?v=aaecef60",
+        "davinci_pdex_provider_directory_endpoint#1.1": "https://eppoa.spectrumhealth.org/FHIRProxy/api/FHIR/BulkPublish/Public/H4875_2027/MPF"
       }
     }
   ],

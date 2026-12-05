@@ -17,7 +17,7 @@
 | Key | Value |
 |-----|-------|
 | davinci_pdex_provider_directory_endpoint#1.1 | https://data.healthlx.com:8004/LMRS |
-| davinci_pdex_provider_directory_endpoint_all_at_once#1.1 | https://providerdirectory.healthlx.com/LUMERIS/H2610/2027/index.json |
+| davinci_pdex_provider_directory_endpoint_all_at_once#1.1 | https://providerdirectory.healthlx.com/LMRS/H2610/2027/index.json |
 
 **Plans (14):**
 

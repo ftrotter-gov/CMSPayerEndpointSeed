@@ -8,23 +8,36 @@
 
 - [arcadian_health_plan_inc_be096f84-0f01-5721-acdb-c73ad89cf341.well_known_payer.json](../../payer_index_files/medicare_advantage/arcadian_health_plan_inc/arcadian_health_plan_inc_be096f84-0f01-5721-acdb-c73ad89cf341.well_known_payer.json)
 
-## Plan Groups (1 group, 74 plans total)
+## Plan Groups (2 groups, 74 plans total)
 
-### Plan Group 1 of 1
+### Plan Group 1 of 2
 
 **Endpoints:**
 
 | Key | Value |
 |-----|-------|
-| davinci_pdex_provider_directory_endpoint_all_at_once#1.1 | https://fhir.humana.com/api |
+| davinci_pdex_provider_directory_endpoint_all_at_once#1.1 | https://provider.humana.com/mpf-directory/2027/H4939/index.json |
 
-**Plans (74):**
+**Plans (3):**
 
 | Plan ID | Plan Name |
 |---------|-----------|
 | H4939-001 | Humana PathWays Dual Care (HMO-POS D-SNP) |
 | H4939-002 | Humana Dual Select H4939-002 (HMO-POS D-SNP) |
 | H4939-003 | Humana Gold Plus SNP-DE H4939-003 (HMO-POS D-SNP) |
+
+### Plan Group 2 of 2
+
+**Endpoints:**
+
+| Key | Value |
+|-----|-------|
+| davinci_pdex_provider_directory_endpoint_all_at_once#1.1 | https://provider.humana.com/mpf-directory/2027/H5619/index.json |
+
+**Plans (71):**
+
+| Plan ID | Plan Name |
+|---------|-----------|
 | H5619-001 | Humana Gold Plus H5619-001 (HMO) |
 | H5619-003 | Humana Gold Plus SNP-DE H5619-003 (HMO D-SNP) |
 | H5619-012 | Humana Gold Plus H5619-012 (HMO) |

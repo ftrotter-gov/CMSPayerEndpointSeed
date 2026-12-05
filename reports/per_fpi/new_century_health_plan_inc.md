@@ -16,7 +16,7 @@
 
 | Key | Value |
 |-----|-------|
-| cms_provider_directory_machine_readable_format_endpoint | https://cms-compliance.tst-phynd.com/ucla-health/index.json |
+| cms_provider_directory_machine_readable_format_endpoint | https://cms-compliance.phynd.com/ucla-health/index.json |
 
 **Plans (2):**
 

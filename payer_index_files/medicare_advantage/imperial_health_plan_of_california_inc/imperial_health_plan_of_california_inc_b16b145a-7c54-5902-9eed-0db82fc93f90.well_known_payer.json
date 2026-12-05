@@ -47,8 +47,8 @@
         }
       ],
       "plan_endpoints": {
-        "cms_provider_directory_machine_readable_format_endpoint": "https://imperialhealthplan.com/california/los-angeles/members/provider-directory/",
-        "davinci_pdex_provider_directory_endpoint#1.1": "https://developers.imperialhealthholdings.com/api/getProviderList"
+        "davinci_pdex_provider_directory_endpoint#1.1": "https://developers.imperialhealthholdings.com/api/getProviderList",
+        "davinci_pdex_provider_directory_endpoint_all_at_once#1.1": "https://documents.imperialhealthplan.com/providers_json_temp/FHIR-MA-Provider-Directory_H5496_2027_INDEX.json"
       }
     }
   ],

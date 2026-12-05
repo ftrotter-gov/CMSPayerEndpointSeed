@@ -17,7 +17,7 @@
 | Key | Value |
 |-----|-------|
 | davinci_pdex_provider_directory_endpoint#1.1 | https://apicmsqa.hmhs.com/cms/fhir/v4/providers/HM/Practitioner |
-| davinci_pdex_provider_directory_endpoint_all_at_once#1.1 | https://mrfdata.hmhs.com/files/smilecdr/inbound/HM_Provider_Directory_Index.json |
+| davinci_pdex_provider_directory_endpoint_all_at_once#1.1 | https://mrfdata.hmhs.com/files/smilecdr/inbound/HM-H3916-Provider_Directory_Index.json |
 
 **Plans (37):**
 

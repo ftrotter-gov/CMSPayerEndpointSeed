@@ -34,8 +34,8 @@
         }
       ],
       "plan_endpoints": {
-        "davinci_pdex_provider_directory_endpoint#1.1": "https://us120.fhir.edifecsfedcloud.com/sfhp_pdfhir",
-        "davinci_pdex_provider_directory_endpoint_all_at_once#1.1": "https://uat120.fhir.edifecsfedcloud.com/sfhp_cms/cms-report/H8051/index.json"
+        "davinci_pdex_provider_directory_endpoint#1.1": "https://us120.fhir.edifecsfedcloud.com/sfhp-pdfhir",
+        "davinci_pdex_provider_directory_endpoint_all_at_once#1.1": "https://us120.fhir.edifecsfedcloud.com/sfhp_cms/cms-report/H8051/index.json"
       }
     }
   ],

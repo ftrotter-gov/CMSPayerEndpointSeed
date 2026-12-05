@@ -8,17 +8,17 @@
 
 - [humana_insurance_company_d476c29e-5c66-559b-99de-b11454be84bc.well_known_payer.json](../../payer_index_files/medicare_advantage/humana_insurance_company/humana_insurance_company_d476c29e-5c66-559b-99de-b11454be84bc.well_known_payer.json)
 
-## Plan Groups (1 group, 330 plans total)
+## Plan Groups (8 groups, 330 plans total)
 
-### Plan Group 1 of 1
+### Plan Group 1 of 8
 
 **Endpoints:**
 
 | Key | Value |
 |-----|-------|
-| davinci_pdex_provider_directory_endpoint_all_at_once#1.1 | https://fhir.humana.com/api |
+| davinci_pdex_provider_directory_endpoint_all_at_once#1.1 | https://provider.humana.com/mpf-directory/2027/H5216/index.json |
 
-**Plans (330):**
+**Plans (264):**
 
 | Plan ID | Plan Name |
 |---------|-----------|
@@ -286,6 +286,19 @@
 | H5216-818 | Humana Medicare Employer (PPO) |
 | H5216-821 | Humana Medicare Employer (PPO) |
 | H5216-824 | Humana Medicare Employer (PPO) |
+
+### Plan Group 2 of 8
+
+**Endpoints:**
+
+| Key | Value |
+|-----|-------|
+| davinci_pdex_provider_directory_endpoint_all_at_once#1.1 | https://provider.humana.com/mpf-directory/2027/H8145/index.json |
+
+**Plans (11):**
+
+| Plan ID | Plan Name |
+|---------|-----------|
 | H8145-004 | Humana Gold Choice H8145-004 (PFFS) |
 | H8145-006 | Humana Gold Choice H8145-006 (PFFS) |
 | H8145-032 | Humana Gold Choice H8145-032 (PFFS) |
@@ -297,6 +310,19 @@
 | H8145-091 | Humana Gold Choice H8145-091 (PFFS) |
 | H8145-126 | Humana Gold Choice H8145-126 (PFFS) |
 | H8145-163 | Humana Gold Choice H8145-163 (PFFS) |
+
+### Plan Group 3 of 8
+
+**Endpoints:**
+
+| Key | Value |
+|-----|-------|
+| davinci_pdex_provider_directory_endpoint_all_at_once#1.1 | https://provider.humana.com/mpf-directory/2027/R0110/index.json |
+
+**Plans (33):**
+
+| Plan ID | Plan Name |
+|---------|-----------|
 | R0110-001 | HumanaChoice R0110-001 (Regional PPO) |
 | R0110-003 | Humana Full Access R0110-003 (Regional PPO) |
 | R0110-004 | HumanaChoice R0110-004 (Regional PPO) |
@@ -330,24 +356,89 @@
 | R0110-815 | Humana Medicare Employer (Regional PPO) |
 | R0110-816 | Humana Medicare Employer (Regional PPO) |
 | R0110-817 | Humana Medicare Employer (Regional PPO) |
+
+### Plan Group 4 of 8
+
+**Endpoints:**
+
+| Key | Value |
+|-----|-------|
+| davinci_pdex_provider_directory_endpoint_all_at_once#1.1 | https://provider.humana.com/mpf-directory/2027/R1532/index.json |
+
+**Plans (4):**
+
+| Plan ID | Plan Name |
+|---------|-----------|
 | R1532-001 | Humana USAA Honor Giveback (Regional PPO) |
 | R1532-002 | HumanaChoice R1532-002 (Regional PPO) |
 | R1532-801 | Humana Medicare Employer (Regional PPO) |
 | R1532-802 | Humana Medicare Employer (Regional PPO) |
+
+### Plan Group 5 of 8
+
+**Endpoints:**
+
+| Key | Value |
+|-----|-------|
+| davinci_pdex_provider_directory_endpoint_all_at_once#1.1 | https://provider.humana.com/mpf-directory/2027/R4182/index.json |
+
+**Plans (5):**
+
+| Plan ID | Plan Name |
+|---------|-----------|
 | R4182-001 | HumanaChoice R4182-001 (Regional PPO) |
 | R4182-003 | HumanaChoice R4182-003 (Regional PPO) |
 | R4182-004 | HumanaChoice R4182-004 (Regional PPO) |
 | R4182-801 | Humana Medicare Employer (Regional PPO) |
 | R4182-802 | Humana Medicare Employer (Regional PPO) |
+
+### Plan Group 6 of 8
+
+**Endpoints:**
+
+| Key | Value |
+|-----|-------|
+| davinci_pdex_provider_directory_endpoint_all_at_once#1.1 | https://provider.humana.com/mpf-directory/2027/R5361/index.json |
+
+**Plans (4):**
+
+| Plan ID | Plan Name |
+|---------|-----------|
 | R5361-001 | Humana USAA Honor Giveback (Regional PPO) |
 | R5361-002 | HumanaChoice R5361-002 (Regional PPO) |
 | R5361-801 | Humana Medicare Employer (Regional PPO) |
 | R5361-802 | Humana Medicare Employer (Regional PPO) |
+
+### Plan Group 7 of 8
+
+**Endpoints:**
+
+| Key | Value |
+|-----|-------|
+| davinci_pdex_provider_directory_endpoint_all_at_once#1.1 | https://provider.humana.com/mpf-directory/2027/R5826/index.json |
+
+**Plans (5):**
+
+| Plan ID | Plan Name |
+|---------|-----------|
 | R5826-005 | HumanaChoice R5826-005 (Regional PPO) |
 | R5826-018 | HumanaChoice R5826-018 (Regional PPO) |
 | R5826-074 | HumanaChoice R5826-074 (Regional PPO) |
 | R5826-805 | Humana Medicare Employer (Regional PPO) |
 | R5826-819 | Humana Medicare Employer (Regional PPO) |
+
+### Plan Group 8 of 8
+
+**Endpoints:**
+
+| Key | Value |
+|-----|-------|
+| davinci_pdex_provider_directory_endpoint_all_at_once#1.1 | https://provider.humana.com/mpf-directory/2027/R7220/index.json |
+
+**Plans (4):**
+
+| Plan ID | Plan Name |
+|---------|-----------|
 | R7220-001 | HumanaChoice R7220-001 (Regional PPO) |
 | R7220-002 | HumanaChoice R7220-002 (Regional PPO) |
 | R7220-801 | Humana Medicare Employer (Regional PPO) |

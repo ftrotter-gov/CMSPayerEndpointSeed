@@ -16,7 +16,7 @@
 
 | Key | Value |
 |-----|-------|
-| cms_provider_directory_machine_readable_format_endpoint | https://cms-mpf.optum-uhc-stage.net/api/cms/plans/H0609/2027 |
+| cms_provider_directory_machine_readable_format_endpoint | https://cms-mpf.optum-uhc-prod.net/api/cms/plans/H0609/2027 |
 | davinci_pdex_provider_directory_endpoint#1.1 | https://flex.optum.com/fhirpublic |
 
 **Plans (67):**
@@ -97,7 +97,7 @@
 
 | Key | Value |
 |-----|-------|
-| cms_provider_directory_machine_readable_format_endpoint | https://cms-mpf.optum-uhc-stage.net/api/cms/plans/H0624/2027 |
+| cms_provider_directory_machine_readable_format_endpoint | https://cms-mpf.optum-uhc-prod.net/api/cms/plans/H0624/2027 |
 | davinci_pdex_provider_directory_endpoint#1.1 | https://flex.optum.com/fhirpublic |
 
 **Plans (2):**
@@ -113,7 +113,7 @@
 
 | Key | Value |
 |-----|-------|
-| cms_provider_directory_machine_readable_format_endpoint | https://cms-mpf.optum-uhc-stage.net/api/cms/plans/H1360/2027 |
+| cms_provider_directory_machine_readable_format_endpoint | https://cms-mpf.optum-uhc-prod.net/api/cms/plans/H1360/2027 |
 | davinci_pdex_provider_directory_endpoint#1.1 | https://flex.optum.com/fhirpublic |
 
 **Plans (3):**
@@ -130,7 +130,7 @@
 
 | Key | Value |
 |-----|-------|
-| cms_provider_directory_machine_readable_format_endpoint | https://cms-mpf.optum-uhc-stage.net/api/cms/plans/H3805/2027 |
+| cms_provider_directory_machine_readable_format_endpoint | https://cms-mpf.optum-uhc-prod.net/api/cms/plans/H3805/2027 |
 | davinci_pdex_provider_directory_endpoint#1.1 | https://flex.optum.com/fhirpublic |
 
 **Plans (20):**
@@ -164,7 +164,7 @@
 
 | Key | Value |
 |-----|-------|
-| cms_provider_directory_machine_readable_format_endpoint | https://cms-mpf.optum-uhc-stage.net/api/cms/plans/H6706/2027 |
+| cms_provider_directory_machine_readable_format_endpoint | https://cms-mpf.optum-uhc-prod.net/api/cms/plans/H6706/2027 |
 | davinci_pdex_provider_directory_endpoint#1.1 | https://flex.optum.com/fhirpublic |
 
 **Plans (1):**

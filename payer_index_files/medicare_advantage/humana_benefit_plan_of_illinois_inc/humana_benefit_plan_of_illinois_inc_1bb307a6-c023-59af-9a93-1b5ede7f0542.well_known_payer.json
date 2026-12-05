@@ -92,14 +92,28 @@
           "parent_fpi": "1bb307a6-c023-59af-9a93-1b5ede7f0542",
           "f_plan_id": "e96cde9b-8615-4566-afc9-f490c828e5d1",
           "plan_name": "Humana Medicare Employer (HMO)"
-        },
+        }
+      ],
+      "plan_endpoints": {
+        "davinci_pdex_provider_directory_endpoint_all_at_once#1.1": "https://provider.humana.com/mpf-directory/2027/H1468/index.json"
+      }
+    },
+    {
+      "plan_identifiers": [
         {
           "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
           "value": "H4329-001",
           "parent_fpi": "1bb307a6-c023-59af-9a93-1b5ede7f0542",
           "f_plan_id": "83a45a25-6ffc-496b-a7ee-18b6b39b556a",
           "plan_name": "Humana Dual Fully Integrated (HMO D-SNP)"
-        },
+        }
+      ],
+      "plan_endpoints": {
+        "davinci_pdex_provider_directory_endpoint_all_at_once#1.1": "https://provider.humana.com/mpf-directory/2027/H4329/index.json"
+      }
+    },
+    {
+      "plan_identifiers": [
         {
           "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
           "value": "H5525-004",
@@ -424,7 +438,7 @@
         }
       ],
       "plan_endpoints": {
-        "davinci_pdex_provider_directory_endpoint_all_at_once#1.1": "https://fhir.humana.com/api"
+        "davinci_pdex_provider_directory_endpoint_all_at_once#1.1": "https://provider.humana.com/mpf-directory/2027/H5525/index.json"
       }
     }
   ],

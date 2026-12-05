@@ -33,13 +33,6 @@
       "plan_identifiers": [
         {
           "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
-          "value": "H2563-020",
-          "parent_fpi": "8afdc11a-ae6c-551b-9aa6-34541b23cc68",
-          "f_plan_id": "396482aa-cc64-49d6-9f2a-4b2daac555d2",
-          "plan_name": "Sentara Community Complete Select (HMO D-SNP)"
-        },
-        {
-          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
           "value": "H4499-001",
           "parent_fpi": "8afdc11a-ae6c-551b-9aa6-34541b23cc68",
           "f_plan_id": "903d3d29-3d10-499c-9dbe-bcb3555104fe",
@@ -47,7 +40,22 @@
         }
       ],
       "plan_endpoints": {
-        "cms_provider_directory_machine_readable_format_endpoint": "https://www.sentarahealthplans.com/en/vendor/machine-readable-data",
+        "cms_provider_directory_machine_readable_format_endpoint": "https://shc-p-001.sitecorecontenthub.cloud/api/public/content/2ab8c1d9942042f39408e88e6e2cf68d?v=94f5c1ef",
+        "davinci_pdex_provider_directory_endpoint#1.1": "https://shpp.interop.sentara.com/shpp/api/plannet/Practitioner"
+      }
+    },
+    {
+      "plan_identifiers": [
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H2563-020",
+          "parent_fpi": "8afdc11a-ae6c-551b-9aa6-34541b23cc68",
+          "f_plan_id": "396482aa-cc64-49d6-9f2a-4b2daac555d2",
+          "plan_name": "Sentara Community Complete Select (HMO D-SNP)"
+        }
+      ],
+      "plan_endpoints": {
+        "cms_provider_directory_machine_readable_format_endpoint": "https://shc-p-001.sitecorecontenthub.cloud/api/public/content/5f62aaa3f0494ac39074842400d6dbec?v=792b65d9",
         "davinci_pdex_provider_directory_endpoint#1.1": "https://shpp.interop.sentara.com/shpp/api/plannet/Practitioner"
       }
     }

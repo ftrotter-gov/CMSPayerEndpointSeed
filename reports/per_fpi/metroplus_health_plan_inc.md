@@ -16,7 +16,7 @@
 
 | Key | Value |
 |-----|-------|
-| cms_provider_directory_machine_readable_format_endpoint | https://saeastmrfb2b.blob.core.windows.net/mrf-files/MAPROVIDERS_CODES_2027_20260701.json |
+| cms_provider_directory_machine_readable_format_endpoint | https://saeastmrfb2b.blob.core.windows.net/mrf-files/index.json |
 | davinci_pdex_provider_directory_endpoint#1.1 | https://interop.metroplus.org:9443/fhir/r4/providerdirectory |
 
 **Plans (3):**

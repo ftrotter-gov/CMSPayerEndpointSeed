@@ -17,7 +17,7 @@
 | Key | Value |
 |-----|-------|
 | davinci_pdex_provider_directory_endpoint#1.1 | https://us120.fhir.m2.edifecsfedcloud.com/hne_pd |
-| davinci_pdex_provider_directory_endpoint_all_at_once#1.1 | https://us120.fhir.m2.edifecsfedcloud.com/hne_cmsreport/H2737/index.json |
+| davinci_pdex_provider_directory_endpoint_all_at_once#1.1 | https://us120.fhir.m2.edifecsfedcloud.com/hne_cms/cms-report/H2737/index.json |
 
 **Plans (4):**
 
@@ -35,7 +35,7 @@
 | Key | Value |
 |-----|-------|
 | davinci_pdex_provider_directory_endpoint#1.1 | https://us120.fhir.m2.edifecsfedcloud.com/hne_pd |
-| davinci_pdex_provider_directory_endpoint_all_at_once#1.1 | https://us120.fhir.m2.edifecsfedcloud.com/hne_cmsreport/H8578/index.json |
+| davinci_pdex_provider_directory_endpoint_all_at_once#1.1 | https://us120.fhir.m2.edifecsfedcloud.com/hne_cms/cms-report/H8578/index.json |
 
 **Plans (8):**
 

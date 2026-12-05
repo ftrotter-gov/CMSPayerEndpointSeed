@@ -17,7 +17,7 @@
 | Key | Value |
 |-----|-------|
 | davinci_pdex_provider_directory_endpoint#1.1 | https://fhirprovider.medmutual.com/provider/R4 |
-| davinci_pdex_provider_directory_endpoint_all_at_once#1.1 | https://cms-uat.healthsparq.com/mpf/v1/H4497/2027/H4497-2027-index.json |
+| davinci_pdex_provider_directory_endpoint_all_at_once#1.1 | https://cms.healthsparq.com/mpf/v1/H4497/2027/H4497-2027-index.json |
 
 **Plans (7):**
 
@@ -38,7 +38,7 @@
 | Key | Value |
 |-----|-------|
 | davinci_pdex_provider_directory_endpoint#1.1 | https://fhirprovider.medmutual.com/provider/R4 |
-| davinci_pdex_provider_directory_endpoint_all_at_once#1.1 | https://cms-uat.healthsparq.com/mpf/v1/H6723/2027/H6723-2027-index.json |
+| davinci_pdex_provider_directory_endpoint_all_at_once#1.1 | https://cms.healthsparq.com/mpf/v1/H6723/2027/H6723-2027-index.json |
 
 **Plans (7):**
 

@@ -17,7 +17,7 @@
 | Key | Value |
 |-----|-------|
 | davinci_pdex_provider_directory_endpoint#1.1 | https://api-chgsd-prd.safhir.io/v1/api/provider-directory/ |
-| davinci_pdex_provider_directory_endpoint_all_at_once#1.1 | https://cmsproviderdirectory.chgsd.com/H4733/2026/index.json |
+| davinci_pdex_provider_directory_endpoint_all_at_once#1.1 | https://cmsproviderdirectory.chgsd.com/H4733/2027/index.json |
 
 **Plans (1):**
 
@@ -32,7 +32,7 @@
 | Key | Value |
 |-----|-------|
 | davinci_pdex_provider_directory_endpoint#1.1 | https://api-chgsd-prd.safhir.io/v1/api/provider-directory/ |
-| davinci_pdex_provider_directory_endpoint_all_at_once#1.1 | https://cmsproviderdirectory.chgsd.com/H6248/2026/index.json |
+| davinci_pdex_provider_directory_endpoint_all_at_once#1.1 | https://cmsproviderdirectory.chgsd.com/H6248/2027/index.json |
 
 **Plans (1):**
 

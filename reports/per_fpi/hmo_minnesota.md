@@ -17,7 +17,7 @@
 | Key | Value |
 |-----|-------|
 | davinci_pdex_provider_directory_endpoint#1.1 | https://fhir-developer.bluecrossmn.com/provider-directory |
-| davinci_pdex_provider_directory_endpoint_all_at_once#1.1 | https://fhir-developer.bluecrossmn.com/provider-directory |
+| davinci_pdex_provider_directory_endpoint_all_at_once#1.1 | https://mrfdata.hmhs.com/files/smilecdr/inbound/BCBSMN-H2425-Provider_Directory_Index.json |
 
 **Plans (1):**
 

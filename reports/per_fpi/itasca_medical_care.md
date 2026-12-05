@@ -17,7 +17,7 @@
 | Key | Value |
 |-----|-------|
 | cms_provider_directory_machine_readable_format_endpoint | https://itascacountymn.gov/DocumentCenter/View/12887/MPF-Index-File |
-| davinci_pdex_provider_directory_endpoint#1.1 | https://apis.ssctech.com/interop-imc/open/fhir/R4/Organization?_tag=provider&_source=provider |
+| davinci_pdex_provider_directory_endpoint#1.1 | https://apis.ssctech.com/interop-imc/open/fhir/R4/Organization?_source=provider&_tag=provider&_tag=provider%2Cplan&_format=json |
 
 **Plans (1):**
 

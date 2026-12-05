@@ -16,8 +16,7 @@
 
 | Key | Value |
 |-----|-------|
-| davinci_pdex_provider_directory_endpoint#1.1 | https://api-thp-prd.safhir.io/v1/api/provider-directory/cms-hpms-manifest/thp-h5314-nnn |
-| davinci_pdex_provider_directory_endpoint_all_at_once#1.1 | https://cms-uat.healthsparq.com/mpf/v1/H5314/2026/H5314-2026-index.json |
+| cms_provider_directory_machine_readable_format_endpoint | https://cms.healthsparq.com/mpf/v1/H5314/2027/H5314-2027-index.json |
 
 **Plans (2):**
 

@@ -16,8 +16,8 @@
 
 | Key | Value |
 |-----|-------|
-| davinci_pdex_provider_directory_endpoint#1.1 | https://api-MPHC-prd.safhir.io/v1/api/provider-directory |
-| davinci_pdex_provider_directory_endpoint_all_at_once#1.1 | https://api-MPHC-prd.safhir.io/v1/api/providerdirectory/cms-hpms-manifest/H1365 |
+| cms_provider_directory_machine_readable_format_endpoint | https://martinspoint.org/data/2027/H1365/index-H1365.json |
+| davinci_pdex_provider_directory_endpoint#1.1 | https://records.martinspoint.org/prov-api |
 
 **Plans (4):**
 
@@ -34,8 +34,8 @@
 
 | Key | Value |
 |-----|-------|
-| davinci_pdex_provider_directory_endpoint#1.1 | https://api-MPHC-prd.safhir.io/v1/api/provider-directory |
-| davinci_pdex_provider_directory_endpoint_all_at_once#1.1 | https://api-MPHC-prd.safhir.io/v1/api/providerdirectory/cms-hpms-manifest/H5591 |
+| cms_provider_directory_machine_readable_format_endpoint | https://martinspoint.org/data/2027/H5591/index-H5591.json |
+| davinci_pdex_provider_directory_endpoint#1.1 | https://records.martinspoint.org/prov-api |
 
 **Plans (7):**
 

@@ -8,17 +8,17 @@
 
 - [humana_benefit_plan_of_illinois_inc_1bb307a6-c023-59af-9a93-1b5ede7f0542.well_known_payer.json](../../payer_index_files/medicare_advantage/humana_benefit_plan_of_illinois_inc/humana_benefit_plan_of_illinois_inc_1bb307a6-c023-59af-9a93-1b5ede7f0542.well_known_payer.json)
 
-## Plan Groups (1 group, 55 plans total)
+## Plan Groups (3 groups, 55 plans total)
 
-### Plan Group 1 of 1
+### Plan Group 1 of 3
 
 **Endpoints:**
 
 | Key | Value |
 |-----|-------|
-| davinci_pdex_provider_directory_endpoint_all_at_once#1.1 | https://fhir.humana.com/api |
+| davinci_pdex_provider_directory_endpoint_all_at_once#1.1 | https://provider.humana.com/mpf-directory/2027/H1468/index.json |
 
-**Plans (55):**
+**Plans (8):**
 
 | Plan ID | Plan Name |
 |---------|-----------|
@@ -30,7 +30,33 @@
 | H1468-803 | Humana Medicare Employer (HMO) |
 | H1468-805 | Humana Medicare Employer (HMO) |
 | H1468-806 | Humana Medicare Employer (HMO) |
+
+### Plan Group 2 of 3
+
+**Endpoints:**
+
+| Key | Value |
+|-----|-------|
+| davinci_pdex_provider_directory_endpoint_all_at_once#1.1 | https://provider.humana.com/mpf-directory/2027/H4329/index.json |
+
+**Plans (1):**
+
+| Plan ID | Plan Name |
+|---------|-----------|
 | H4329-001 | Humana Dual Fully Integrated (HMO D-SNP) |
+
+### Plan Group 3 of 3
+
+**Endpoints:**
+
+| Key | Value |
+|-----|-------|
+| davinci_pdex_provider_directory_endpoint_all_at_once#1.1 | https://provider.humana.com/mpf-directory/2027/H5525/index.json |
+
+**Plans (46):**
+
+| Plan ID | Plan Name |
+|---------|-----------|
 | H5525-004 | HumanaChoice H5525-004 (PPO) |
 | H5525-005 | HumanaChoice H5525-005 (PPO) |
 | H5525-006 | HumanaChoice H5525-006 (PPO) |

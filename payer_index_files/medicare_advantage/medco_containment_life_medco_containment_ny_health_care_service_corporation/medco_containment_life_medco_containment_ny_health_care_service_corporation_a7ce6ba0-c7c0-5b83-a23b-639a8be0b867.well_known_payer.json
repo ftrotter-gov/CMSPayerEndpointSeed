@@ -9,7 +9,7 @@
       "payerLegalName": "MEDCO CONTAINMENT LIFE & MEDCO CONTAINMENT NY & HEALTH CARE SERVICE CORPORATION",
       "payer_level_string_search_matches": [
         "MEDCO CONTAINMENT LIFE & MEDCO CONTAINMENT NY & HEALTH CARE SERVICE CORPORATION",
-        "Blue Cross and Blue Shield of IL, NM, OK, TX",
+        "HealthSpring",
         "Health Care Service Corporation"
       ],
       "fpi_source_system": "https://directory.cms.gov/payer_identification_system/legal_name_hash",

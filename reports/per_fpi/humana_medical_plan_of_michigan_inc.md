@@ -8,21 +8,34 @@
 
 - [humana_medical_plan_of_michigan_inc_9b799d4a-869b-5fa5-b42f-2ff73a7b36ca.well_known_payer.json](../../payer_index_files/medicare_advantage/humana_medical_plan_of_michigan_inc/humana_medical_plan_of_michigan_inc_9b799d4a-869b-5fa5-b42f-2ff73a7b36ca.well_known_payer.json)
 
-## Plan Groups (1 group, 10 plans total)
+## Plan Groups (2 groups, 10 plans total)
 
-### Plan Group 1 of 1
+### Plan Group 1 of 2
 
 **Endpoints:**
 
 | Key | Value |
 |-----|-------|
-| davinci_pdex_provider_directory_endpoint_all_at_once#1.1 | https://fhir.humana.com/api |
+| davinci_pdex_provider_directory_endpoint_all_at_once#1.1 | https://provider.humana.com/mpf-directory/2027/H0963/index.json |
 
-**Plans (10):**
+**Plans (1):**
 
 | Plan ID | Plan Name |
 |---------|-----------|
 | H0963-001 | Humana Dual Integrated (HMO D-SNP) |
+
+### Plan Group 2 of 2
+
+**Endpoints:**
+
+| Key | Value |
+|-----|-------|
+| davinci_pdex_provider_directory_endpoint_all_at_once#1.1 | https://provider.humana.com/mpf-directory/2027/H8908/index.json |
+
+**Plans (9):**
+
+| Plan ID | Plan Name |
+|---------|-----------|
 | H8908-001 | Humana Gold Plus H8908-001 (HMO-POS) |
 | H8908-004 | Humana Gold Plus H8908-004 (HMO-POS) |
 | H8908-005 | Humana Gold Plus SNP-DE H8908-005 (HMO D-SNP) |

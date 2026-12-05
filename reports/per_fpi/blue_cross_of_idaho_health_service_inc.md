@@ -16,7 +16,7 @@
 
 | Key | Value |
 |-----|-------|
-| cms_provider_directory_machine_readable_format_endpoint | https://hkferwd394.execute-api.us-west-2.amazonaws.com/stage/mpf-export/H1302/2027/index.json |
+| cms_provider_directory_machine_readable_format_endpoint | https://l191iqv84j.execute-api.us-west-2.amazonaws.com/prod/mpf-export/H1302/2027/index.json |
 | davinci_pdex_provider_directory_endpoint#1.1 | https://hkferwd394.execute-api.us-west-2.amazonaws.com/stage/mpf-export/H1302/2027/index.json |
 
 **Plans (4):**
@@ -34,7 +34,7 @@
 
 | Key | Value |
 |-----|-------|
-| cms_provider_directory_machine_readable_format_endpoint | https://hkferwd394.execute-api.us-west-2.amazonaws.com/stage/mpf-export/H1350/2027/index.json |
+| cms_provider_directory_machine_readable_format_endpoint | https://l191iqv84j.execute-api.us-west-2.amazonaws.com/prod/mpf-export/H1350/2027/index.json |
 | davinci_pdex_provider_directory_endpoint#1.1 | https://hkferwd394.execute-api.us-west-2.amazonaws.com/stage/mpf-export/H1350/2027/index.json |
 
 **Plans (12):**

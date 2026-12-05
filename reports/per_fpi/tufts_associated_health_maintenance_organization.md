@@ -16,8 +16,7 @@
 
 | Key | Value |
 |-----|-------|
-| davinci_pdex_provider_directory_endpoint#1.1 | https://api-thp-prd.safhir.io/v1/api/provider-directory/cms-hpms-manifest/thp-h2256-nnn |
-| davinci_pdex_provider_directory_endpoint_all_at_once#1.1 | https://cms-uat.healthsparq.com/mpf/v1/H2256/2026/H2256-2026-index.json |
+| cms_provider_directory_machine_readable_format_endpoint | https://cms.healthsparq.com/mpf/v1/H2256/2027/H2256-2027-index.json |
 
 **Plans (18):**
 
@@ -48,8 +47,7 @@
 
 | Key | Value |
 |-----|-------|
-| davinci_pdex_provider_directory_endpoint#1.1 | https://api-thp-prd.safhir.io/v1/api/provider-directory/cms-hpms-manifest/thp-h8330-nnn |
-| davinci_pdex_provider_directory_endpoint_all_at_once#1.1 | https://cms-uat.healthsparq.com/mpf/v1/H8330/2026/H8330-2026-index.json |
+| cms_provider_directory_machine_readable_format_endpoint | https://cms.healthsparq.com/mpf/v1/H8330/2027/H8330-2027-index.json |
 
 **Plans (2):**
 
@@ -64,8 +62,7 @@
 
 | Key | Value |
 |-----|-------|
-| davinci_pdex_provider_directory_endpoint#1.1 | https://api-thp-prd.safhir.io/v1/api/provider-directory/cms-hpms-manifest/thp-h9907-nnn |
-| davinci_pdex_provider_directory_endpoint_all_at_once#1.1 | https://cms-uat.healthsparq.com/mpf/v1/H9907/2026/H9907-2026-index.json |
+| cms_provider_directory_machine_readable_format_endpoint | https://cms.healthsparq.com/mpf/v1/H9907/2027/H9907-2027-index.json |
 
 **Plans (5):**
 

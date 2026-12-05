@@ -16,7 +16,7 @@
 
 | Key | Value |
 |-----|-------|
-| cms_provider_directory_machine_readable_format_endpoint | https://abilishealth.com/interoperability-information/ |
+| cms_provider_directory_machine_readable_format_endpoint | https://abilishealth.com/H2400_MPF_Directory.json |
 | davinci_pdex_provider_directory_endpoint#1.1 | https://sapfhir.prod.healthaxis.net/api/fhir/practitioner |
 
 **Plans (2):**

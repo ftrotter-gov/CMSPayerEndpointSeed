@@ -17,7 +17,7 @@
 | Key | Value |
 |-----|-------|
 | davinci_pdex_provider_directory_endpoint#1.1 | https://us120.fhir.edifecsfedcloud.com/ccah/fhir/pd/R4/ |
-| davinci_pdex_provider_directory_endpoint_all_at_once#1.1 | https://thealliance.health/H5692-2026/index.json |
+| davinci_pdex_provider_directory_endpoint_all_at_once#1.1 | https://uat120.fhir.edifecsfedcloud.com/ccah_cms/cms-report/H5692/index.json |
 
 **Plans (1):**
 

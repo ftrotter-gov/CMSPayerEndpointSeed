@@ -16,8 +16,8 @@
 
 | Key | Value |
 |-----|-------|
-| cms_provider_directory_machine_readable_format_endpoint | https://www.verdahptx.com/wp-content/uploads/2026/07/H5163_index_updated.json |
 | davinci_pdex_provider_directory_endpoint#1.1 | https://verdahptx.com/fhir-provider-api-2026/ |
+| davinci_pdex_provider_directory_endpoint_all_at_once#1.1 | https://directory-vrh.nexillo.com/H5163/fhir_index.json |
 
 **Plans (4):**
 

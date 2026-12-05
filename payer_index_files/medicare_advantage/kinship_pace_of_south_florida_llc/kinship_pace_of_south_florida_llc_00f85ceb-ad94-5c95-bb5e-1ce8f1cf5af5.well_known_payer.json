@@ -1,0 +1,46 @@
+{
+  "copied_from_url": null,
+  "resourceType": "http://hl7.org/fhir/us/fast-ndh/StructureDefinition/NDHPayerWellknownDefinition",
+  "identifier": [
+    {
+      "system": "https://directory.cms.gov/payer_identification_system/fpi",
+      "value": "00f85ceb-ad94-5c95-bb5e-1ce8f1cf5af5",
+      "is_fpi": true,
+      "payerLegalName": "KINSHIP PACE OF SOUTH FLORIDA, LLC",
+      "payer_level_string_search_matches": [
+        "KINSHIP PACE OF SOUTH FLORIDA, LLC",
+        "CitiPACE Holding Company, LLC"
+      ],
+      "fpi_source_system": "https://directory.cms.gov/payer_identification_system/legal_name_hash",
+      "fpi_source_value": "KINSHIP PACE OF SOUTH FLORIDA, LLC"
+    },
+    {
+      "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id",
+      "value": "H5384",
+      "is_fpi": false,
+      "parent_fpi": "00f85ceb-ad94-5c95-bb5e-1ce8f1cf5af5"
+    }
+  ],
+  "plan_groups": [
+    {
+      "plan_identifiers": [
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H5384-001",
+          "parent_fpi": "00f85ceb-ad94-5c95-bb5e-1ce8f1cf5af5",
+          "f_plan_id": "b4871e6e-bb0a-4fe4-a67c-dab91e8765eb",
+          "plan_name": "Kinship PACE of South Florida (PACE)"
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H5384-002",
+          "parent_fpi": "00f85ceb-ad94-5c95-bb5e-1ce8f1cf5af5",
+          "f_plan_id": "e042400b-ac51-46c0-be4b-bfdc2f2eb11f",
+          "plan_name": "Kinship PACE of South Florida (PACE)"
+        }
+      ],
+      "plan_endpoints": {}
+    }
+  ],
+  "is_seeded": true
+}

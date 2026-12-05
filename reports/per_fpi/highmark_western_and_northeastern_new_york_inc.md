@@ -8,9 +8,9 @@
 
 - [highmark_western_and_northeastern_new_york_inc_968ce0f6-dad2-5f3a-831c-cab1913dd3fe.well_known_payer.json](../../payer_index_files/medicare_advantage/highmark_western_and_northeastern_new_york_inc/highmark_western_and_northeastern_new_york_inc_968ce0f6-dad2-5f3a-831c-cab1913dd3fe.well_known_payer.json)
 
-## Plan Groups (2 groups, 20 plans total)
+## Plan Groups (3 groups, 20 plans total)
 
-### Plan Group 1 of 2
+### Plan Group 1 of 3
 
 **Endpoints:** _(none specified)_
 
@@ -21,16 +21,16 @@
 | S1140-801 | Group PDP (PDP) |
 | S1140-802 | Group PDP Enhanced (PDP) |
 
-### Plan Group 2 of 2
+### Plan Group 2 of 3
 
 **Endpoints:**
 
 | Key | Value |
 |-----|-------|
 | davinci_pdex_provider_directory_endpoint#1.1 | https://apicmsqa.hmhs.com/cms/fhir/v4/providers/HMNY/Practitioner |
-| davinci_pdex_provider_directory_endpoint_all_at_once#1.1 | https://mrfdata.hmhs.com/files/smilecdr/inbound/HMNY_Provider_Directory_Index.json |
+| davinci_pdex_provider_directory_endpoint_all_at_once#1.1 | https://mrfdata.hmhs.com/files/smilecdr/inbound/HMNY-H3384-Provider_Directory_Index.json |
 
-**Plans (18):**
+**Plans (11):**
 
 | Plan ID | Plan Name |
 |---------|-----------|
@@ -45,6 +45,20 @@
 | H3384-811 | HMOPOS Group (MA-PD) Calendar Year (HMO-POS) |
 | H3384-812 | HMOPOS Group MA Only Calendar Year (HMO-POS) |
 | H3384-813 | HMO Group  (MA-PD) ASO Calendar Year (HMO) |
+
+### Plan Group 3 of 3
+
+**Endpoints:**
+
+| Key | Value |
+|-----|-------|
+| davinci_pdex_provider_directory_endpoint#1.1 | https://apicmsqa.hmhs.com/cms/fhir/v4/providers/HMNY/Practitioner |
+| davinci_pdex_provider_directory_endpoint_all_at_once#1.1 | https://mrfdata.hmhs.com/files/smilecdr/inbound/HMNY-H5526-Provider_Directory_Index.json |
+
+**Plans (7):**
+
+| Plan ID | Plan Name |
+|---------|-----------|
 | H5526-004 | Forever Blue 751 (PPO) |
 | H5526-016 | Forever Blue Value (PPO) |
 | H5526-018 | Forever Blue 770 (PPO) |

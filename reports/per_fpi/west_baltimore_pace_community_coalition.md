@@ -18,6 +18,6 @@
 
 | Plan ID | Plan Name |
 |---------|-----------|
-| H3740-001 | Edebridge PACE of West Baltimore-Dual Eligible (PACE) |
-| H3740-002 | Edenbridge PACE of West Baltimore- Medicare Only (PACE) |
+| H3740-001 | PACE of West Baltimore-Dual Eligible (PACE) |
+| H3740-002 | PACE of West Baltimore- Medicare Only (PACE) |
 

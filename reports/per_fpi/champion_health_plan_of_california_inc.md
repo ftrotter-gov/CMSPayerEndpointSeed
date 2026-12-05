@@ -16,7 +16,8 @@
 
 | Key | Value |
 |-----|-------|
-| davinci_pdex_provider_directory_endpoint_all_at_once#1.1 | https://dtbvgvfrj0.execute-api.us-east-1.amazonaws.com/prod/fhir-directory/CA/r4/metadata |
+| davinci_pdex_provider_directory_endpoint#1.1 | https://fhir.championhmo.com/CA/r4 |
+| davinci_pdex_provider_directory_endpoint_all_at_once#1.1 | https://fhir.championhmo.com/CA/index.json |
 
 **Plans (7):**
 

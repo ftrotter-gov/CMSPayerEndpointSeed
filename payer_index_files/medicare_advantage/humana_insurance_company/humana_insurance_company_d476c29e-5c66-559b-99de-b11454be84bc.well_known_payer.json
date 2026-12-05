@@ -1914,7 +1914,14 @@
           "parent_fpi": "d476c29e-5c66-559b-99de-b11454be84bc",
           "f_plan_id": "dc795f59-a576-4a47-b494-84046e5da797",
           "plan_name": "Humana Medicare Employer (PPO)"
-        },
+        }
+      ],
+      "plan_endpoints": {
+        "davinci_pdex_provider_directory_endpoint_all_at_once#1.1": "https://provider.humana.com/mpf-directory/2027/H5216/index.json"
+      }
+    },
+    {
+      "plan_identifiers": [
         {
           "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
           "value": "H8145-004",
@@ -1991,7 +1998,14 @@
           "parent_fpi": "d476c29e-5c66-559b-99de-b11454be84bc",
           "f_plan_id": "803510bf-5bbb-47c5-a3ea-c2cedec89b91",
           "plan_name": "Humana Gold Choice H8145-163 (PFFS)"
-        },
+        }
+      ],
+      "plan_endpoints": {
+        "davinci_pdex_provider_directory_endpoint_all_at_once#1.1": "https://provider.humana.com/mpf-directory/2027/H8145/index.json"
+      }
+    },
+    {
+      "plan_identifiers": [
         {
           "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
           "value": "R0110-001",
@@ -2222,7 +2236,14 @@
           "parent_fpi": "d476c29e-5c66-559b-99de-b11454be84bc",
           "f_plan_id": "c6c60dd9-5edb-434e-b0b2-988712a01574",
           "plan_name": "Humana Medicare Employer (Regional PPO)"
-        },
+        }
+      ],
+      "plan_endpoints": {
+        "davinci_pdex_provider_directory_endpoint_all_at_once#1.1": "https://provider.humana.com/mpf-directory/2027/R0110/index.json"
+      }
+    },
+    {
+      "plan_identifiers": [
         {
           "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
           "value": "R1532-001",
@@ -2250,7 +2271,14 @@
           "parent_fpi": "d476c29e-5c66-559b-99de-b11454be84bc",
           "f_plan_id": "b3b7ace0-ca20-4a04-b422-c78ea7b05bc8",
           "plan_name": "Humana Medicare Employer (Regional PPO)"
-        },
+        }
+      ],
+      "plan_endpoints": {
+        "davinci_pdex_provider_directory_endpoint_all_at_once#1.1": "https://provider.humana.com/mpf-directory/2027/R1532/index.json"
+      }
+    },
+    {
+      "plan_identifiers": [
         {
           "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
           "value": "R4182-001",
@@ -2285,7 +2313,14 @@
           "parent_fpi": "d476c29e-5c66-559b-99de-b11454be84bc",
           "f_plan_id": "2f16ed8f-cd5f-442f-90ca-3331da541686",
           "plan_name": "Humana Medicare Employer (Regional PPO)"
-        },
+        }
+      ],
+      "plan_endpoints": {
+        "davinci_pdex_provider_directory_endpoint_all_at_once#1.1": "https://provider.humana.com/mpf-directory/2027/R4182/index.json"
+      }
+    },
+    {
+      "plan_identifiers": [
         {
           "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
           "value": "R5361-001",
@@ -2313,7 +2348,14 @@
           "parent_fpi": "d476c29e-5c66-559b-99de-b11454be84bc",
           "f_plan_id": "b7a20bad-cce0-4474-8a5b-5a68b8b3dfbc",
           "plan_name": "Humana Medicare Employer (Regional PPO)"
-        },
+        }
+      ],
+      "plan_endpoints": {
+        "davinci_pdex_provider_directory_endpoint_all_at_once#1.1": "https://provider.humana.com/mpf-directory/2027/R5361/index.json"
+      }
+    },
+    {
+      "plan_identifiers": [
         {
           "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
           "value": "R5826-005",
@@ -2348,7 +2390,14 @@
           "parent_fpi": "d476c29e-5c66-559b-99de-b11454be84bc",
           "f_plan_id": "35993a45-65a8-46e7-9c92-e03ffe93a5d3",
           "plan_name": "Humana Medicare Employer (Regional PPO)"
-        },
+        }
+      ],
+      "plan_endpoints": {
+        "davinci_pdex_provider_directory_endpoint_all_at_once#1.1": "https://provider.humana.com/mpf-directory/2027/R5826/index.json"
+      }
+    },
+    {
+      "plan_identifiers": [
         {
           "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
           "value": "R7220-001",
@@ -2379,7 +2428,7 @@
         }
       ],
       "plan_endpoints": {
-        "davinci_pdex_provider_directory_endpoint_all_at_once#1.1": "https://fhir.humana.com/api"
+        "davinci_pdex_provider_directory_endpoint_all_at_once#1.1": "https://provider.humana.com/mpf-directory/2027/R7220/index.json"
       }
     }
   ],

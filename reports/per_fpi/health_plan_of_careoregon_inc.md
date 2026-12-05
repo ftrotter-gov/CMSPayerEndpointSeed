@@ -16,8 +16,8 @@
 
 | Key | Value |
 |-----|-------|
-| cms_provider_directory_machine_readable_format_endpoint | https://careoregonadvantage.org/members/find-a-provider |
-| davinci_pdex_provider_directory_endpoint#1.1 | https://us120.fhir.m2.edifecsfedcloud.com/cor_pd/practitionerrole |
+| cms_provider_directory_machine_readable_format_endpoint | https://us120.fhir.m2.edifecsfedcloud.com/cor_cms/cms-report/H5859/index.json |
+| davinci_pdex_provider_directory_endpoint#1.1 | https://uat120.fhir.m2.edifecsfedcloud.com/cor_cms/cms-report/H5859/index.json |
 
 **Plans (1):**
 

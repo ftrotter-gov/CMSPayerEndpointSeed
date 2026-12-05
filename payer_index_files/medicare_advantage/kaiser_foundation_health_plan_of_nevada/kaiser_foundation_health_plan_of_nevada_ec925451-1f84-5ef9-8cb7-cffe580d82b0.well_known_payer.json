@@ -1,0 +1,92 @@
+{
+  "copied_from_url": null,
+  "resourceType": "http://hl7.org/fhir/us/fast-ndh/StructureDefinition/NDHPayerWellknownDefinition",
+  "identifier": [
+    {
+      "system": "https://directory.cms.gov/payer_identification_system/fpi",
+      "value": "ec925451-1f84-5ef9-8cb7-cffe580d82b0",
+      "is_fpi": true,
+      "payerLegalName": "KAISER FOUNDATION HEALTH PLAN OF NEVADA",
+      "payer_level_string_search_matches": [
+        "KAISER FOUNDATION HEALTH PLAN OF NEVADA",
+        "Kaiser Permanente",
+        "Kaiser Foundation Health Plan, Inc."
+      ],
+      "fpi_source_system": "https://directory.cms.gov/payer_identification_system/legal_name_hash",
+      "fpi_source_value": "KAISER FOUNDATION HEALTH PLAN OF NEVADA"
+    },
+    {
+      "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id",
+      "value": "H2960",
+      "is_fpi": false,
+      "parent_fpi": "ec925451-1f84-5ef9-8cb7-cffe580d82b0"
+    }
+  ],
+  "plan_groups": [
+    {
+      "plan_identifiers": [
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H2960-009",
+          "parent_fpi": "ec925451-1f84-5ef9-8cb7-cffe580d82b0",
+          "f_plan_id": "027ecc43-1c45-4248-b2a2-ac13a221cdeb",
+          "plan_name": "Senior Care Plus Patriot Plan (HMO)"
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H2960-012",
+          "parent_fpi": "ec925451-1f84-5ef9-8cb7-cffe580d82b0",
+          "f_plan_id": "dc320cb2-e221-4f4c-ac1b-de52c75dd0a6",
+          "plan_name": "Senior Care Plus Essential plan (HMO)"
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H2960-018",
+          "parent_fpi": "ec925451-1f84-5ef9-8cb7-cffe580d82b0",
+          "f_plan_id": "3adeb018-844e-49d5-8e1b-08187eca5034",
+          "plan_name": "Senior Care Plus Select Plan (HMO)"
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H2960-019",
+          "parent_fpi": "ec925451-1f84-5ef9-8cb7-cffe580d82b0",
+          "f_plan_id": "dc243b38-337f-4360-809c-3a7b21091671",
+          "plan_name": "Senior Care Plus Complete Plan (HMO)"
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H2960-023",
+          "parent_fpi": "ec925451-1f84-5ef9-8cb7-cffe580d82b0",
+          "f_plan_id": "769102e6-03fc-404a-81cf-ff6bb4a6e3b6",
+          "plan_name": "Renown Preferred Plan by Senior Care Plus (HMO)"
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H2960-024",
+          "parent_fpi": "ec925451-1f84-5ef9-8cb7-cffe580d82b0",
+          "f_plan_id": "603a33d7-5b2c-4acc-b7c2-38e4f834d129",
+          "plan_name": "Senior Care Plus Extensive Duals Plan (HMO D-SNP)"
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H2960-026",
+          "parent_fpi": "ec925451-1f84-5ef9-8cb7-cffe580d82b0",
+          "f_plan_id": "f5ead38d-0800-4a15-8b3a-58ad49d7c22e",
+          "plan_name": "Senior Care Plus Enriched Duals Plan (HMO D-SNP)"
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H2960-803",
+          "parent_fpi": "ec925451-1f84-5ef9-8cb7-cffe580d82b0",
+          "f_plan_id": "c2aa56c2-f18b-4560-8105-36c8537822b2",
+          "plan_name": "Senior Care Plus: Value Group Plan (HMO)"
+        }
+      ],
+      "plan_endpoints": {
+        "davinci_pdex_provider_directory_endpoint#1.1": "https://apps.hometownhealth.com/Services/_V3.0/ProviderDirectory/gql",
+        "davinci_pdex_provider_directory_endpoint_all_at_once#1.1": "https://renown-provider-fhir-api-v1-p2pznb.scqos5-1.usa-w1.cloudhub.io/api/providers/fhir-search"
+      }
+    }
+  ],
+  "is_seeded": true
+}

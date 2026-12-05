@@ -8,42 +8,28 @@
 
 - [network_health_insurance_corporation_3509d768-fa7e-59b0-92fb-8423bd348369.well_known_payer.json](../../payer_index_files/medicare_advantage/network_health_insurance_corporation/network_health_insurance_corporation_3509d768-fa7e-59b0-92fb-8423bd348369.well_known_payer.json)
 
-## Plan Groups (3 groups, 17 plans total)
+## Plan Groups (2 groups, 17 plans total)
 
-### Plan Group 1 of 3
+### Plan Group 1 of 2
 
 **Endpoints:** _(none specified)_
 
-**Plans (3):**
-
-| Plan ID | Plan Name |
-|---------|-----------|
-| H5644-801 | Network Health Medicare Employer (HMO) |
-| H5644-802 | Network Health Medicare Employer CY Pharmacy (HMO) |
-| H5644-803 | Network Health Medicare Employer Pharmacy (HMO) |
-
-### Plan Group 2 of 3
-
-**Endpoints:**
-
-| Key | Value |
-|-----|-------|
-| cms_provider_directory_machine_readable_format_endpoint | https://data.networkhealth.com/plan-finder-mrf/h1181.json |
-| davinci_pdex_provider_directory_endpoint#1.1 | https://data.networkhealth.com/plan-finder/H1181_index.json |
-
-**Plans (1):**
+**Plans (4):**
 
 | Plan ID | Plan Name |
 |---------|-----------|
 | H1181-001 | Network Health Prime (MSA) |
+| H5644-801 | Network Health Medicare Employer (HMO) |
+| H5644-802 | Network Health Medicare Employer CY Pharmacy (HMO) |
+| H5644-803 | Network Health Medicare Employer Pharmacy (HMO) |
 
-### Plan Group 3 of 3
+### Plan Group 2 of 2
 
 **Endpoints:**
 
 | Key | Value |
 |-----|-------|
-| cms_provider_directory_machine_readable_format_endpoint | https://data.networkhealth.com/plan-finder-mrf/h5215.json |
+| cms_provider_directory_machine_readable_format_endpoint | https://data.networkhealth.com/plan-finder-mrf/mrf_index_h5215.json |
 | davinci_pdex_provider_directory_endpoint#1.1 | https://data.networkhealth.com/plan-finder/h5215_index.json |
 
 **Plans (13):**

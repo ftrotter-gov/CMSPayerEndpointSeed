@@ -132,7 +132,15 @@
           "parent_fpi": "968ce0f6-dad2-5f3a-831c-cab1913dd3fe",
           "f_plan_id": "6e05c68c-b4b8-4749-9957-c5c1518e6dcd",
           "plan_name": "HMO Group  (MA-PD) ASO Calendar Year (HMO)"
-        },
+        }
+      ],
+      "plan_endpoints": {
+        "davinci_pdex_provider_directory_endpoint#1.1": "https://apicmsqa.hmhs.com/cms/fhir/v4/providers/HMNY/Practitioner",
+        "davinci_pdex_provider_directory_endpoint_all_at_once#1.1": "https://mrfdata.hmhs.com/files/smilecdr/inbound/HMNY-H3384-Provider_Directory_Index.json"
+      }
+    },
+    {
+      "plan_identifiers": [
         {
           "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
           "value": "H5526-004",
@@ -185,7 +193,7 @@
       ],
       "plan_endpoints": {
         "davinci_pdex_provider_directory_endpoint#1.1": "https://apicmsqa.hmhs.com/cms/fhir/v4/providers/HMNY/Practitioner",
-        "davinci_pdex_provider_directory_endpoint_all_at_once#1.1": "https://mrfdata.hmhs.com/files/smilecdr/inbound/HMNY_Provider_Directory_Index.json"
+        "davinci_pdex_provider_directory_endpoint_all_at_once#1.1": "https://mrfdata.hmhs.com/files/smilecdr/inbound/HMNY-H5526-Provider_Directory_Index.json"
       }
     }
   ],

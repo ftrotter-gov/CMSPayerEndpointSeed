@@ -34,7 +34,7 @@
         }
       ],
       "plan_endpoints": {
-        "cms_provider_directory_machine_readable_format_endpoint": "https://assets.azblue.com/asset/f2b933df-487b-483e-82fe-e698a903d135/H5587-index-1.json"
+        "cms_provider_directory_machine_readable_format_endpoint": "https://edge.sitecorecloud.io/bluecross-6f8ea2ea/media/json/h5587/5587_index.json"
       }
     }
   ],

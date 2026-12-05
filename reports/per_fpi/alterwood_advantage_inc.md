@@ -17,7 +17,7 @@
 | Key | Value |
 |-----|-------|
 | davinci_pdex_provider_directory_endpoint#1.1 | https://api-atwd-prd.safhir.io/v1/api/provider-directory |
-| davinci_pdex_provider_directory_endpoint_all_at_once#1.1 | https://api-atwd-prd.safhir.io/v1/api/provider-directory/cms-hpms-manifest/ATWD-H9306 |
+| davinci_pdex_provider_directory_endpoint_all_at_once#1.1 | https://api-atwd-prd.safhir.io/v1/api/manifests/ATWD/H9306/2027/manifest.json |
 
 **Plans (6):**
 

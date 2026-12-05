@@ -17,7 +17,7 @@
 | Key | Value |
 |-----|-------|
 | davinci_pdex_provider_directory_endpoint#1.1 | https://api.communitycarefhir.com/r4/public-prod-ma/ |
-| davinci_pdex_provider_directory_endpoint_all_at_once#1.1 | https://gateway.1up.health/v1/ccok/r4/public-prod-ma/mpf/H377-CY2027/index.json |
+| davinci_pdex_provider_directory_endpoint_all_at_once#1.1 | https://gateway.1up.health/v1/ccok/r4/public-prod-ma/mpf/H3755-CY2027/index.json |
 
 **Plans (7):**
 

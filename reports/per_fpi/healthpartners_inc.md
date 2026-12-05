@@ -8,9 +8,9 @@
 
 - [healthpartners_inc_01d07022-750c-5513-bbde-7d8e365d786b.well_known_payer.json](../../payer_index_files/medicare_advantage/healthpartners_inc/healthpartners_inc_01d07022-750c-5513-bbde-7d8e365d786b.well_known_payer.json)
 
-## Plan Groups (2 groups, 19 plans total)
+## Plan Groups (3 groups, 19 plans total)
 
-### Plan Group 1 of 2
+### Plan Group 1 of 3
 
 **Endpoints:** _(none specified)_
 
@@ -28,20 +28,34 @@
 | S1822-803 | HealthPartners EGWP PDP CY (PDP) |
 | S1822-804 | HealthPartners EGWP II PDP CY (PDP) |
 
-### Plan Group 2 of 2
+### Plan Group 2 of 3
 
 **Endpoints:**
 
 | Key | Value |
 |-----|-------|
 | davinci_pdex_provider_directory_endpoint#1.1 | https://api-developerportal.healthpartners.com/interop/external/fhir |
-| davinci_pdex_provider_directory_endpoint_all_at_once#1.1 | https://www.healthpartners.com/cms/provider-directory |
+| davinci_pdex_provider_directory_endpoint_all_at_once#1.1 | https://www.healthpartners.com/cms/provider-directory/2027h2422/index.json |
 
-**Plans (10):**
+**Plans (1):**
 
 | Plan ID | Plan Name |
 |---------|-----------|
 | H2422-002 | HealthPartners Minnesota Senior Health Options (HMO D-SNP) |
+
+### Plan Group 3 of 3
+
+**Endpoints:**
+
+| Key | Value |
+|-----|-------|
+| davinci_pdex_provider_directory_endpoint#1.1 | https://api-developerportal.healthpartners.com/interop/external/fhir |
+| davinci_pdex_provider_directory_endpoint_all_at_once#1.1 | https://www.healthpartners.com/cms/provider-directory/2027h4882/index.json |
+
+**Plans (9):**
+
+| Plan ID | Plan Name |
+|---------|-----------|
 | H4882-003 | HealthPartners Journey Steady (PPO) |
 | H4882-009 | HealthPartners Journey Pace (PPO) |
 | H4882-011 | HealthPartners Journey Stride (PPO) |

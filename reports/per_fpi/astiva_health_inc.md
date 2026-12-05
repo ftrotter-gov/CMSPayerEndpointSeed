@@ -16,8 +16,8 @@
 
 | Key | Value |
 |-----|-------|
-| davinci_pdex_provider_directory_endpoint#1.1 | https://afs.astivahealth.com/fhir |
-| davinci_pdex_provider_directory_endpoint_all_at_once#1.1 | https://afs.astivahealth.com/fhirjson/MPF-Provider-Directory/H1993/2027/index.json |
+| davinci_pdex_provider_directory_endpoint#1.1 | https://apiprovider.astivahealth.com/fhir/r4 |
+| davinci_pdex_provider_directory_endpoint_all_at_once#1.1 | https://apiprovider.astivahealth.com/mpf/H1993/2027/index.json |
 
 **Plans (7):**
 

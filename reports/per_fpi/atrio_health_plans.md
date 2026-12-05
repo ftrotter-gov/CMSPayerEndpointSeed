@@ -26,7 +26,7 @@
 
 | Key | Value |
 |-----|-------|
-| cms_provider_directory_machine_readable_format_endpoint | https://animas-static.azureedge.net/mpf/ATRIO/2026/H3814/index.json |
+| cms_provider_directory_machine_readable_format_endpoint | https://animas-static.azureedge.net/mpf/ATRIO_HP/2027/H3814/index.json |
 | davinci_pdex_provider_directory_endpoint#1.1 | https://client-api.providerlenz.com/api/publicAPI/LoadFHIRDirectoryProviders/ATRIO |
 
 **Plans (2):**
@@ -42,7 +42,7 @@
 
 | Key | Value |
 |-----|-------|
-| cms_provider_directory_machine_readable_format_endpoint | https://animas-static.azureedge.net/mpf/ATRIO/2026/H6743/index.json |
+| cms_provider_directory_machine_readable_format_endpoint | https://animas-static.azureedge.net/mpf/ATRIO_HP/2027/H6743/index.json |
 | davinci_pdex_provider_directory_endpoint#1.1 | https://client-api.providerlenz.com/api/publicAPI/LoadFHIRDirectoryProviders/ATRIO |
 
 **Plans (13):**
@@ -69,7 +69,7 @@
 
 | Key | Value |
 |-----|-------|
-| cms_provider_directory_machine_readable_format_endpoint | https://animas-static.azureedge.net/mpf/ATRIO/2026/H7006/index.json |
+| cms_provider_directory_machine_readable_format_endpoint | https://animas-static.azureedge.net/mpf/ATRIO_HP/2027/H7006/index.json |
 | davinci_pdex_provider_directory_endpoint#1.1 | https://client-api.providerlenz.com/api/publicAPI/LoadFHIRDirectoryProviders/ATRIO |
 
 **Plans (4):**

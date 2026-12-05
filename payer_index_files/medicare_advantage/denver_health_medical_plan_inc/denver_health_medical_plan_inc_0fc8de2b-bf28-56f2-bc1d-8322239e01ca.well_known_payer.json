@@ -41,7 +41,7 @@
         }
       ],
       "plan_endpoints": {
-        "cms_provider_directory_machine_readable_format_endpoint": "https://www.denverhealthmedicalplan.org/transparency-coverage/files/DHMP_Index_File_09_09_2026.json",
+        "cms_provider_directory_machine_readable_format_endpoint": "https://www.denverhealthmedicalplan.org/transparency-coverage/files/DHMP_Index_File_10_23_2026.json",
         "davinci_pdex_provider_directory_endpoint#1.1": "https://www.denverhealthmedicalplan.org/transparency-coverage-co"
       }
     }

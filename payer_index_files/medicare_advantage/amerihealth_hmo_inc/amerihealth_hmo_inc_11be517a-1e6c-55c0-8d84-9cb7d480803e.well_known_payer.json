@@ -25,7 +25,7 @@
       "plan_identifiers": [],
       "plan_endpoints": {
         "davinci_pdex_provider_directory_endpoint#1.1": "https://eapics.amerihealth.com/provider/v1/fhir",
-        "davinci_pdex_provider_directory_endpoint_all_at_once#1.1": "https://eapics.qa.amerihealth.com/api/mpf/AH/2027/H6407/index.json"
+        "davinci_pdex_provider_directory_endpoint_all_at_once#1.1": "https://eapics.amerihealth.com/api/mpf/AH/2027/H6407/index.json"
       }
     }
   ],

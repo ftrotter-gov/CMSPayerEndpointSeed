@@ -116,7 +116,15 @@
           "parent_fpi": "01d07022-750c-5513-bbde-7d8e365d786b",
           "f_plan_id": "ae55ea5b-92a1-4d00-8a57-dd5952d01152",
           "plan_name": "HealthPartners Minnesota Senior Health Options (HMO D-SNP)"
-        },
+        }
+      ],
+      "plan_endpoints": {
+        "davinci_pdex_provider_directory_endpoint#1.1": "https://api-developerportal.healthpartners.com/interop/external/fhir",
+        "davinci_pdex_provider_directory_endpoint_all_at_once#1.1": "https://www.healthpartners.com/cms/provider-directory/2027h2422/index.json"
+      }
+    },
+    {
+      "plan_identifiers": [
         {
           "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
           "value": "H4882-003",
@@ -183,7 +191,7 @@
       ],
       "plan_endpoints": {
         "davinci_pdex_provider_directory_endpoint#1.1": "https://api-developerportal.healthpartners.com/interop/external/fhir",
-        "davinci_pdex_provider_directory_endpoint_all_at_once#1.1": "https://www.healthpartners.com/cms/provider-directory"
+        "davinci_pdex_provider_directory_endpoint_all_at_once#1.1": "https://www.healthpartners.com/cms/provider-directory/2027h4882/index.json"
       }
     }
   ],

@@ -23,7 +23,9 @@
   "plan_groups": [
     {
       "plan_identifiers": [],
-      "plan_endpoints": {}
+      "plan_endpoints": {
+        "davinci_pdex_provider_directory_endpoint_all_at_once#1.1": "https://provider.humana.com/mpf-directory/2027/H3767/index.json"
+      }
     }
   ],
   "is_seeded": true

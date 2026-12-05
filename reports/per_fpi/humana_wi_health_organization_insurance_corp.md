@@ -8,17 +8,17 @@
 
 - [humana_wi_health_organization_insurance_corp_ff3610bd-c40f-5560-a648-96351050f884.well_known_payer.json](../../payer_index_files/medicare_advantage/humana_wi_health_organization_insurance_corp/humana_wi_health_organization_insurance_corp_ff3610bd-c40f-5560-a648-96351050f884.well_known_payer.json)
 
-## Plan Groups (1 group, 59 plans total)
+## Plan Groups (2 groups, 59 plans total)
 
-### Plan Group 1 of 1
+### Plan Group 1 of 2
 
 **Endpoints:**
 
 | Key | Value |
 |-----|-------|
-| davinci_pdex_provider_directory_endpoint_all_at_once#1.1 | https://fhir.humana.com/api |
+| davinci_pdex_provider_directory_endpoint_all_at_once#1.1 | https://provider.humana.com/mpf-directory/2027/H2875/index.json |
 
-**Plans (59):**
+**Plans (6):**
 
 | Plan ID | Plan Name |
 |---------|-----------|
@@ -28,6 +28,19 @@
 | H2875-004 | Humana Gold Plus SNP-DE H2875-004 (HMO D-SNP) |
 | H2875-005 | Humana Dual Select H2875-005 (HMO D-SNP) |
 | H2875-006 | Humana Dual Select H2875-006 (HMO-POS D-SNP) |
+
+### Plan Group 2 of 2
+
+**Endpoints:**
+
+| Key | Value |
+|-----|-------|
+| davinci_pdex_provider_directory_endpoint_all_at_once#1.1 | https://provider.humana.com/mpf-directory/2027/H6622/index.json |
+
+**Plans (53):**
+
+| Plan ID | Plan Name |
+|---------|-----------|
 | H6622-001 | Humana Gold Plus H6622-001 (HMO) |
 | H6622-004 | Humana Gold Plus H6622-004 (HMO) |
 | H6622-007 | Humana Gold Plus H6622-007 (HMO) |

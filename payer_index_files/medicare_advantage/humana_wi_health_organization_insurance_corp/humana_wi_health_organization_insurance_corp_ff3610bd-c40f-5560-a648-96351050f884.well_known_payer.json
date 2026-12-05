@@ -72,7 +72,14 @@
           "parent_fpi": "ff3610bd-c40f-5560-a648-96351050f884",
           "f_plan_id": "56930f84-7c39-403d-acc2-1bb29fc40501",
           "plan_name": "Humana Dual Select H2875-006 (HMO-POS D-SNP)"
-        },
+        }
+      ],
+      "plan_endpoints": {
+        "davinci_pdex_provider_directory_endpoint_all_at_once#1.1": "https://provider.humana.com/mpf-directory/2027/H2875/index.json"
+      }
+    },
+    {
+      "plan_identifiers": [
         {
           "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
           "value": "H6622-001",
@@ -446,7 +453,7 @@
         }
       ],
       "plan_endpoints": {
-        "davinci_pdex_provider_directory_endpoint_all_at_once#1.1": "https://fhir.humana.com/api"
+        "davinci_pdex_provider_directory_endpoint_all_at_once#1.1": "https://provider.humana.com/mpf-directory/2027/H6622/index.json"
       }
     }
   ],

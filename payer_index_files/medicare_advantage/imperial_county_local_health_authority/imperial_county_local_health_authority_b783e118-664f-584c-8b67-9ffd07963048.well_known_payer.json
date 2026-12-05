@@ -33,8 +33,8 @@
         }
       ],
       "plan_endpoints": {
-        "cms_provider_directory_machine_readable_format_endpoint": "https://advantageplus.chpiv.org/Advantage%20Plus%20Brochures/Provider%20Directory/Provider%20Directory%20JSON.zip",
-        "davinci_pdex_provider_directory_endpoint#1.1": "https://api-chpiv-prd.safhir.io/v1/api/provider-directory/"
+        "davinci_pdex_provider_directory_endpoint#1.1": "https://api-chpiv-prd.safhir.io/v1/api/provider-directory/",
+        "davinci_pdex_provider_directory_endpoint_all_at_once#1.1": "https://cmsproviderdirectory.chgsd.com/H1671/2027/index.json"
       }
     }
   ],

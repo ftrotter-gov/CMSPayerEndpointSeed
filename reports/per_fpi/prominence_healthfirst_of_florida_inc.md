@@ -16,7 +16,7 @@
 
 | Key | Value |
 |-----|-------|
-| davinci_pdex_provider_directory_endpoint_all_at_once#1.1 | https://prominencemedicare.com/get-care/find-a-doctor/provider-and-pharmacy-directories/ |
+| cms_provider_directory_machine_readable_format_endpoint | https://uhsfilebrowser.eskycity.net/ac/prominencehealthplan/Provider/H7239_index.json |
 
 **Plans (5):**
 

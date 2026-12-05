@@ -16,7 +16,7 @@
 
 | Key | Value |
 |-----|-------|
-| cms_provider_directory_machine_readable_format_endpoint | https://elderplan.providerlenz.com/ |
+| cms_provider_directory_machine_readable_format_endpoint | https://animas-static.azureedge.net/mpf/ELDERPLAN/2027/H3347/index.json |
 | davinci_pdex_provider_directory_endpoint#1.1 | https://providerlenz.com/client-api-documentation?apikey=193E1470-5CB7-408F-8E07-F06C7C87FCFE |
 
 **Plans (6):**

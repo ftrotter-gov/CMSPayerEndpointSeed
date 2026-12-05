@@ -39,6 +39,13 @@
       "plan_identifiers": [
         {
           "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H1181-001",
+          "parent_fpi": "3509d768-fa7e-59b0-92fb-8423bd348369",
+          "f_plan_id": "6e80a58e-6cc0-498e-84ba-b9961a2520f4",
+          "plan_name": "Network Health Prime (MSA)"
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
           "value": "H5644-801",
           "parent_fpi": "3509d768-fa7e-59b0-92fb-8423bd348369",
           "f_plan_id": "32244fe2-16af-407c-887d-0c8d13b3cd5a",
@@ -60,21 +67,6 @@
         }
       ],
       "plan_endpoints": {}
-    },
-    {
-      "plan_identifiers": [
-        {
-          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
-          "value": "H1181-001",
-          "parent_fpi": "3509d768-fa7e-59b0-92fb-8423bd348369",
-          "f_plan_id": "6e80a58e-6cc0-498e-84ba-b9961a2520f4",
-          "plan_name": "Network Health Prime (MSA)"
-        }
-      ],
-      "plan_endpoints": {
-        "cms_provider_directory_machine_readable_format_endpoint": "https://data.networkhealth.com/plan-finder-mrf/h1181.json",
-        "davinci_pdex_provider_directory_endpoint#1.1": "https://data.networkhealth.com/plan-finder/H1181_index.json"
-      }
     },
     {
       "plan_identifiers": [
@@ -171,7 +163,7 @@
         }
       ],
       "plan_endpoints": {
-        "cms_provider_directory_machine_readable_format_endpoint": "https://data.networkhealth.com/plan-finder-mrf/h5215.json",
+        "cms_provider_directory_machine_readable_format_endpoint": "https://data.networkhealth.com/plan-finder-mrf/mrf_index_h5215.json",
         "davinci_pdex_provider_directory_endpoint#1.1": "https://data.networkhealth.com/plan-finder/h5215_index.json"
       }
     }

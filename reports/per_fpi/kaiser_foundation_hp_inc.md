@@ -8,18 +8,55 @@
 
 - [kaiser_foundation_hp_inc_d7da1a2a-9065-52b7-81ed-784d34a852a0.well_known_payer.json](../../payer_index_files/medicare_advantage/kaiser_foundation_hp_inc/kaiser_foundation_hp_inc_d7da1a2a-9065-52b7-81ed-784d34a852a0.well_known_payer.json)
 
-## Plan Groups (3 groups, 65 plans total)
+## Plan Groups (4 groups, 65 plans total)
 
-### Plan Group 1 of 3
+### Plan Group 1 of 4
 
 **Endpoints:**
 
 | Key | Value |
 |-----|-------|
-| cms_provider_directory_machine_readable_format_endpoint | https://healthy.kaiserpermanente.org/content/dam/kporg/data/ca/index-mpf.json |
+| cms_provider_directory_machine_readable_format_endpoint | https://healthy.kaiserpermanente.org/content/dam/kporg/data/hi/index-hi-dsnp.json |
 | davinci_pdex_provider_directory_endpoint#1.1 | https://kpx-service-bus.kp.org/service/hp/mhpo/healthplanproviderv1rc |
 
-**Plans (56):**
+**Plans (2):**
+
+| Plan ID | Plan Name |
+|---------|-----------|
+| H2704-015 | Kaiser Permanente Dual Complete Oahu (HMO D-SNP) |
+| H2704-016 | Kaiser Permanente Dual Complete Maui (HMO D-SNP) |
+
+### Plan Group 2 of 4
+
+**Endpoints:**
+
+| Key | Value |
+|-----|-------|
+| cms_provider_directory_machine_readable_format_endpoint | https://healthy.kaiserpermanente.org/content/dam/kporg/data/hi/index-hi-medicare.json |
+| davinci_pdex_provider_directory_endpoint#1.1 | https://kpx-service-bus.kp.org/service/hp/mhpo/healthplanproviderv1rc |
+
+**Plans (7):**
+
+| Plan ID | Plan Name |
+|---------|-----------|
+| H1230-001 | Kaiser Permanente Senior Advantage Enhanced (HMO) |
+| H1230-003 | Kaiser Permanente Senior Advantage Basic (HMO) |
+| H1230-013 | Kaiser Permanente Senior Advantage Maui (HMO) |
+| H1230-014 | Kaiser Permanente Senior Advantage Hawaii Island (HMO) |
+| H1230-801 | Kaiser Permanente Employer Group MA only (HMO) |
+| H1230-803 | Kaiser Permanente Employer Group MA-PD (HMO) |
+| H1230-804 | Kaiser Permanente Employer Group MA-PD Part B (HMO) |
+
+### Plan Group 3 of 4
+
+**Endpoints:**
+
+| Key | Value |
+|-----|-------|
+| cms_provider_directory_machine_readable_format_endpoint | https://healthy.kaiserpermanente.org/content/dam/kporg/data/ncal/index-ca-medicare.json |
+| davinci_pdex_provider_directory_endpoint#1.1 | https://kpx-service-bus.kp.org/service/hp/mhpo/healthplanproviderv1rc |
+
+**Plans (39):**
 
 | Plan ID | Plan Name |
 |---------|-----------|
@@ -62,6 +99,20 @@
 | H0524-806 | Kaiser Permanente Senior Advantage (HMO) |
 | H0524-807 | Kaiser Permanente Senior Advantage (HMO) |
 | H0524-808 | Kaiser Permanente Senior Advantage (HMO) |
+
+### Plan Group 4 of 4
+
+**Endpoints:**
+
+| Key | Value |
+|-----|-------|
+| cms_provider_directory_machine_readable_format_endpoint | https://healthy.kaiserpermanente.org/content/dam/kporg/data/scal/index-ca-dsnp.json |
+| davinci_pdex_provider_directory_endpoint#1.1 | https://kpx-service-bus.kp.org/service/hp/mhpo/healthplanproviderv1rc |
+
+**Plans (17):**
+
+| Plan ID | Plan Name |
+|---------|-----------|
 | H8794-001 | Kaiser Permanente Dual Complete South P1 (HMO D-SNP) |
 | H8794-002 | Kaiser Permanente Dual Complete North P2 (HMO D-SNP) |
 | H8794-006 | Kaiser Permanente Dual Complete South P6 (HMO D-SNP) |
@@ -79,41 +130,4 @@
 | H8794-023 | Kaiser Permanente Dual Complete North P23 (HMO D-SNP) |
 | H8794-024 | Kaiser Permanente Dual Complete North P24 (HMO D-SNP) |
 | H8794-025 | Kaiser Permanente Dual Complete North P25 (HMO D-SNP) |
-
-### Plan Group 2 of 3
-
-**Endpoints:**
-
-| Key | Value |
-|-----|-------|
-| cms_provider_directory_machine_readable_format_endpoint | https://healthy.kaiserpermanente.org/content/dam/kporg/data/hi/index-mpf.json |
-| davinci_pdex_provider_directory_endpoint#1.1 | https://kpx-service-bus.kp.org/service/hp/mhpo/healthplanproviderv1rc |
-
-**Plans (7):**
-
-| Plan ID | Plan Name |
-|---------|-----------|
-| H1230-001 | Kaiser Permanente Senior Advantage Enhanced (HMO) |
-| H1230-003 | Kaiser Permanente Senior Advantage Basic (HMO) |
-| H1230-013 | Kaiser Permanente Senior Advantage Maui (HMO) |
-| H1230-014 | Kaiser Permanente Senior Advantage Hawaii Island (HMO) |
-| H1230-801 | Kaiser Permanente Employer Group MA only (HMO) |
-| H1230-803 | Kaiser Permanente Employer Group MA-PD (HMO) |
-| H1230-804 | Kaiser Permanente Employer Group MA-PD Part B (HMO) |
-
-### Plan Group 3 of 3
-
-**Endpoints:**
-
-| Key | Value |
-|-----|-------|
-| cms_provider_directory_machine_readable_format_endpoint | https://healthy.kaiserpermanente.org/content/dam/kporg/data/hi/mpf-d-snp.json |
-| davinci_pdex_provider_directory_endpoint#1.1 | https://kpx-service-bus.kp.org/service/hp/mhpo/healthplanproviderv1rc |
-
-**Plans (2):**
-
-| Plan ID | Plan Name |
-|---------|-----------|
-| H2704-015 | Kaiser Permanente Dual Complete Oahu (HMO D-SNP) |
-| H2704-016 | Kaiser Permanente Dual Complete Maui (HMO D-SNP) |
 
