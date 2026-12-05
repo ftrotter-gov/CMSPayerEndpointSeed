@@ -1,0 +1,330 @@
+{
+  "copied_from_url": null,
+  "resourceType": "http://hl7.org/fhir/us/fast-ndh/StructureDefinition/NDHPayerWellknownDefinition",
+  "line_of_business": "medicare_advantage",
+  "identifier": [
+    {
+      "system": "https://directory.cms.gov/payer_identification_system/fpi",
+      "value": "efc7017f-b4ae-5799-b23e-efe1b811c774",
+      "is_fpi": true,
+      "payerLegalName": "PHYSICIANS HEALTH CHOICE OF TEXAS, LLC",
+      "payerContactWebsite": "PLACEHOLDER-PENDING-CONFIRMATION",
+      "payer_level_string_search_matches": [
+        "PHYSICIANS HEALTH CHOICE OF TEXAS, LLC",
+        "UnitedHealthcare"
+      ],
+      "fpi_source_system": "https://directory.cms.gov/payer_identification_system/ein",
+      "fpi_source_value": "04-3677255"
+    },
+    {
+      "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id",
+      "value": "H4527",
+      "is_fpi": false,
+      "parent_fpi": "efc7017f-b4ae-5799-b23e-efe1b811c774",
+      "notes": "Medicare Advantage/Part D contract held by this payer. Crosswalk identifier only.",
+      "expiration": "current"
+    }
+  ],
+  "index_endpoints": {
+    "davinci_pdex_provider_directory_endpoint#1.1": "https://flex.optum.com/fhirpublic/R4/",
+    "carin_bluebutton_endpoint#2.0": "https://flex.optum.com/fhir/R4/",
+    "davinci_pdex_payer_endpoint#2.1": "https://flex.optum.com/fhir/R4/",
+    "davinci_pdex_provider_endpoint#1.1": "https://apigw.optum.com/oihub/fhirprovideraccess/v1/R4/{payerId}/{lob}/",
+    "davinci_crd_hook_endpoint#1.1": "https://apigw.optum.com/oihub/fhirpriorauth/v1/cdsHooksServer/{payerId}/{lob}/api/cds-services",
+    "davinci_dtr_qpackage_endpoint#1.2": "https://apigw.optum.com/oihub/fhirpriorauth/v1/fhirpa/R4/{payerId}/{lob}/",
+    "davinci_pas_submission_endpoint#1.2": "https://apigw.optum.com/oihub/fhirpriorauth/v1/fhirpa/R4/{payerId}/{lob}/",
+    "ndh_meta_fhir_signup_url": [
+      "https://flex.optum.com/portal/homepage",
+      "https://marketplace.optum.com/products/optum-real-for-medical/optum-real-apis-for-medical-providers"
+    ],
+    "ndh_meta_documentation_url": [
+      "https://www.uhc.com/legal/interoperability-apis",
+      "https://developer.optum.com/optumreal-medical/reference/overview-interoperability"
+    ]
+  },
+  "index_endpoints_sandbox": {
+    "davinci_pdex_provider_directory_endpoint#1.1": "https://flex.optum.com/fhir/sandbox/R4/",
+    "carin_bluebutton_endpoint#2.0": "https://flex.optum.com/fhir/sandbox/R4/",
+    "davinci_pdex_payer_endpoint#2.1": "PLACEHOLDER-PENDING-CONFIRMATION",
+    "davinci_pdex_provider_endpoint#1.1": "https://sandbox-apigw.optum.com/oihub/fhirprovideraccess/v1/R4/{payerId}/{lob}/",
+    "davinci_crd_hook_endpoint#1.1": "https://sandbox-apigw.optum.com/oihub/fhirpriorauth/v1/cdsHooksServer/{payerId}/{lob}/api/cds-services",
+    "davinci_dtr_qpackage_endpoint#1.2": "https://sandbox-apigw.optum.com/oihub/fhirpriorauth/v1/fhirpa/R4/{payerId}/{lob}/",
+    "davinci_pas_submission_endpoint#1.2": "https://sandbox-apigw.optum.com/oihub/fhirpriorauth/v1/fhirpa/R4/{payerId}/{lob}/"
+  },
+  "plan_groups": [
+    {
+      "plan_identifiers": [
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H4527-1-0",
+          "parent_fpi": "efc7017f-b4ae-5799-b23e-efe1b811c774",
+          "f_plan_id": "2b8ec5d0-e456-4f8c-81bd-8c9422926df8",
+          "plan_name": "AARP Medicare Advantage Essentials from UHC TX-11 (HMO-POS)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "AARP Medicare Advantage Essentials from UHC TX-11 (HMO-POS)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H4527-13-0",
+          "parent_fpi": "efc7017f-b4ae-5799-b23e-efe1b811c774",
+          "f_plan_id": "bcd19b72-23c4-43ab-adbd-8ff3ec053b04",
+          "plan_name": "AARP Medicare Advantage Essentials from UHC TX-14 (HMO-POS)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "AARP Medicare Advantage Essentials from UHC TX-14 (HMO-POS)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H4527-2-0",
+          "parent_fpi": "efc7017f-b4ae-5799-b23e-efe1b811c774",
+          "f_plan_id": "f1e28bcb-93b6-4d52-8ae2-55091c45acde",
+          "plan_name": "AARP Medicare Advantage Essentials from UHC TX-12 (HMO-POS)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "AARP Medicare Advantage Essentials from UHC TX-12 (HMO-POS)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H4527-24-0",
+          "parent_fpi": "efc7017f-b4ae-5799-b23e-efe1b811c774",
+          "f_plan_id": "9d95c28e-997c-4d19-b4cc-852bd425733a",
+          "plan_name": "AARP Medicare Advantage Patriot No Rx TX-MA01 (HMO-POS)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "AARP Medicare Advantage Patriot No Rx TX-MA01 (HMO-POS)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H4527-3-0",
+          "parent_fpi": "efc7017f-b4ae-5799-b23e-efe1b811c774",
+          "f_plan_id": "9f48bd0f-74d4-492e-865d-50c0d1b26dea",
+          "plan_name": "UHC Dual Advantage TX-V2 (HMO-POS D-SNP)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "UHC Dual Advantage TX-V2 (HMO-POS D-SNP)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H4527-37-0",
+          "parent_fpi": "efc7017f-b4ae-5799-b23e-efe1b811c774",
+          "f_plan_id": "e72b1917-8ec1-4c70-a120-42b523dfc022",
+          "plan_name": "AARP Medicare Advantage from UHC TX-0015 (HMO-POS)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "AARP Medicare Advantage from UHC TX-0015 (HMO-POS)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H4527-39-0",
+          "parent_fpi": "efc7017f-b4ae-5799-b23e-efe1b811c774",
+          "f_plan_id": "47837108-a795-4ab1-90a6-4d2d9fdf52ba",
+          "plan_name": "UHC Complete Care TX-16 (HMO-POS C-SNP)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "UHC Complete Care TX-16 (HMO-POS C-SNP)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H4527-40-0",
+          "parent_fpi": "efc7017f-b4ae-5799-b23e-efe1b811c774",
+          "f_plan_id": "7246e392-74e9-4d95-ae22-5e55a59cd4b9",
+          "plan_name": "UHC Complete Care TX-17 (HMO-POS C-SNP)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "UHC Complete Care TX-17 (HMO-POS C-SNP)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H4527-41-0",
+          "parent_fpi": "efc7017f-b4ae-5799-b23e-efe1b811c774",
+          "f_plan_id": "cdf0d2ad-e2cb-441b-ad87-2850578d4ebb",
+          "plan_name": "UHC Complete Care TX-18 (HMO-POS C-SNP)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "UHC Complete Care TX-18 (HMO-POS C-SNP)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H4527-42-0",
+          "parent_fpi": "efc7017f-b4ae-5799-b23e-efe1b811c774",
+          "f_plan_id": "9a482a6a-1655-4155-b7c6-2c0ab35f4992",
+          "plan_name": "UHC Complete Care TX-19 (HMO-POS C-SNP)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "UHC Complete Care TX-19 (HMO-POS C-SNP)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H4527-45-0",
+          "parent_fpi": "efc7017f-b4ae-5799-b23e-efe1b811c774",
+          "f_plan_id": "932bf960-0ee8-471c-b3f5-45bbf3a8168d",
+          "plan_name": "AARP Medicare Advantage from UHC TX-0020 (HMO-POS)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "AARP Medicare Advantage from UHC TX-0020 (HMO-POS)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H4527-48-0",
+          "parent_fpi": "efc7017f-b4ae-5799-b23e-efe1b811c774",
+          "f_plan_id": "de47cf40-f47c-4597-a1e9-f43ac5b094ac",
+          "plan_name": "AARP Medicare Advantage Giveback from UHC TX-35 (HMO-POS)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "AARP Medicare Advantage Giveback from UHC TX-35 (HMO-POS)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H4527-5-0",
+          "parent_fpi": "efc7017f-b4ae-5799-b23e-efe1b811c774",
+          "f_plan_id": "ff9d49fe-fd9f-40b5-8703-9a2c360fb7eb",
+          "plan_name": "AARP Medicare Advantage from UHC TX-0013 (HMO-POS)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "AARP Medicare Advantage from UHC TX-0013 (HMO-POS)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H4527-51-0",
+          "parent_fpi": "efc7017f-b4ae-5799-b23e-efe1b811c774",
+          "f_plan_id": "a6a44ec0-ceab-4061-a704-fb8369df62d3",
+          "plan_name": "AARP Medicare Advantage Giveback from UHC TX-38 (HMO-POS)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "AARP Medicare Advantage Giveback from UHC TX-38 (HMO-POS)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H4527-52-0",
+          "parent_fpi": "efc7017f-b4ae-5799-b23e-efe1b811c774",
+          "f_plan_id": "ea85b711-f792-421d-bb48-d791dfb12633",
+          "plan_name": "AARP Medicare Advantage from UHC TX-46 (HMO-POS)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "AARP Medicare Advantage from UHC TX-46 (HMO-POS)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H4527-53-0",
+          "parent_fpi": "efc7017f-b4ae-5799-b23e-efe1b811c774",
+          "f_plan_id": "58f3965a-cda9-4125-aeff-e52271411b1d",
+          "plan_name": "AARP Medicare Advantage CareFlex from UHC TX-47 (HMO-POS)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "AARP Medicare Advantage CareFlex from UHC TX-47 (HMO-POS)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H4527-55-0",
+          "parent_fpi": "efc7017f-b4ae-5799-b23e-efe1b811c774",
+          "f_plan_id": "dc7a9e4a-97a4-4658-8708-e6dd40022b7f",
+          "plan_name": "AARP Medicare Advantage Extras from UHC TX-50 (HMO-POS)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "AARP Medicare Advantage Extras from UHC TX-50 (HMO-POS)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H4527-56-0",
+          "parent_fpi": "efc7017f-b4ae-5799-b23e-efe1b811c774",
+          "f_plan_id": "3f181ee4-e39c-48a9-b169-926405af8137",
+          "plan_name": "AARP Medicare Advantage Extras from UHC TX-52 (HMO-POS)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "AARP Medicare Advantage Extras from UHC TX-52 (HMO-POS)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H4527-57-0",
+          "parent_fpi": "efc7017f-b4ae-5799-b23e-efe1b811c774",
+          "f_plan_id": "e37bcf99-0245-4ee5-af24-885c7a3a9a2c",
+          "plan_name": "UHC Dual Complete TX-Q2 (HMO-POS D-SNP)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "UHC Dual Complete TX-Q2 (HMO-POS D-SNP)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H4527-58-0",
+          "parent_fpi": "efc7017f-b4ae-5799-b23e-efe1b811c774",
+          "f_plan_id": "d1ab7f4d-0603-4612-baab-780ade8b0e5e",
+          "plan_name": "AARP Medicare Advantage from UHC TX-51 (HMO-POS)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "AARP Medicare Advantage from UHC TX-51 (HMO-POS)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H4527-59-0",
+          "parent_fpi": "efc7017f-b4ae-5799-b23e-efe1b811c774",
+          "f_plan_id": "144e8dbd-1e9d-4c62-bcdc-aa7d29e05cea",
+          "plan_name": "AARP Medicare Advantage Extras from UHC TX-53 (HMO-POS)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "AARP Medicare Advantage Extras from UHC TX-53 (HMO-POS)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H4527-60-1",
+          "parent_fpi": "efc7017f-b4ae-5799-b23e-efe1b811c774",
+          "f_plan_id": "b4290d38-bd7f-4a7f-b32d-206be05b4f5c",
+          "plan_name": "UHC Dual Complete TX-S4 (HMO-POS D-SNP)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "UHC Dual Complete TX-S4 (HMO-POS D-SNP)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H4527-60-2",
+          "parent_fpi": "efc7017f-b4ae-5799-b23e-efe1b811c774",
+          "f_plan_id": "69f441c8-7f48-499d-afe4-3cfc3ba478e6",
+          "plan_name": "UHC Dual Complete TX-S4 (HMO-POS D-SNP)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "UHC Dual Complete TX-S4 (HMO-POS D-SNP)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H4527-61-0",
+          "parent_fpi": "efc7017f-b4ae-5799-b23e-efe1b811c774",
+          "f_plan_id": "17007f83-8d20-46d4-acff-b3238217f6c9",
+          "plan_name": "UHC Complete Care Support TX-2A (HMO-POS C-SNP)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "UHC Complete Care Support TX-2A (HMO-POS C-SNP)"
+          ]
+        }
+      ],
+      "plan_group_string_search_match": [
+        "PHYSICIANS HEALTH CHOICE OF TEXAS, LLC",
+        "UnitedHealthcare"
+      ],
+      "plan_endpoints": {}
+    }
+  ],
+  "is_seeded": false
+}

@@ -1,0 +1,1123 @@
+{
+  "copied_from_url": null,
+  "resourceType": "http://hl7.org/fhir/us/fast-ndh/StructureDefinition/NDHPayerWellknownDefinition",
+  "line_of_business": "medicare_advantage",
+  "identifier": [
+    {
+      "system": "https://directory.cms.gov/payer_identification_system/fpi",
+      "value": "d28831a2-bdf3-5dfd-9f36-7fe36ec7dcca",
+      "is_fpi": true,
+      "payerLegalName": "UNITEDHEALTHCARE INSURANCE COMPANY",
+      "payerContactWebsite": "PLACEHOLDER-PENDING-CONFIRMATION",
+      "payer_level_string_search_matches": [
+        "UNITEDHEALTHCARE INS. CO. & UHC INS. CO. OF NY",
+        "UNITEDHEALTHCARE INSURANCE COMPANY",
+        "UnitedHealthcare"
+      ],
+      "fpi_source_system": "https://directory.cms.gov/payer_identification_system/ein",
+      "fpi_source_value": "36-2739571"
+    },
+    {
+      "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id",
+      "value": "H0294",
+      "is_fpi": false,
+      "parent_fpi": "d28831a2-bdf3-5dfd-9f36-7fe36ec7dcca",
+      "notes": "Medicare Advantage/Part D contract held by this payer. Crosswalk identifier only.",
+      "expiration": "current"
+    },
+    {
+      "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id",
+      "value": "H2385",
+      "is_fpi": false,
+      "parent_fpi": "d28831a2-bdf3-5dfd-9f36-7fe36ec7dcca",
+      "notes": "Medicare Advantage/Part D contract held by this payer. Crosswalk identifier only.",
+      "expiration": "current"
+    },
+    {
+      "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id",
+      "value": "H6824",
+      "is_fpi": false,
+      "parent_fpi": "d28831a2-bdf3-5dfd-9f36-7fe36ec7dcca",
+      "notes": "Medicare Advantage/Part D contract held by this payer. Crosswalk identifier only.",
+      "expiration": "current"
+    },
+    {
+      "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id",
+      "value": "S5820",
+      "is_fpi": false,
+      "parent_fpi": "d28831a2-bdf3-5dfd-9f36-7fe36ec7dcca",
+      "notes": "Medicare Advantage/Part D contract held by this payer. Crosswalk identifier only.",
+      "expiration": "current"
+    },
+    {
+      "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id",
+      "value": "S5921",
+      "is_fpi": false,
+      "parent_fpi": "d28831a2-bdf3-5dfd-9f36-7fe36ec7dcca",
+      "notes": "Medicare Advantage/Part D contract held by this payer. Crosswalk identifier only.",
+      "expiration": "current"
+    }
+  ],
+  "index_endpoints": {
+    "davinci_pdex_provider_directory_endpoint#1.1": "https://flex.optum.com/fhirpublic/R4/",
+    "carin_bluebutton_endpoint#2.0": "https://flex.optum.com/fhir/R4/",
+    "davinci_pdex_payer_endpoint#2.1": "https://flex.optum.com/fhir/R4/",
+    "davinci_pdex_provider_endpoint#1.1": "https://apigw.optum.com/oihub/fhirprovideraccess/v1/R4/{payerId}/{lob}/",
+    "davinci_crd_hook_endpoint#1.1": "https://apigw.optum.com/oihub/fhirpriorauth/v1/cdsHooksServer/{payerId}/{lob}/api/cds-services",
+    "davinci_dtr_qpackage_endpoint#1.2": "https://apigw.optum.com/oihub/fhirpriorauth/v1/fhirpa/R4/{payerId}/{lob}/",
+    "davinci_pas_submission_endpoint#1.2": "https://apigw.optum.com/oihub/fhirpriorauth/v1/fhirpa/R4/{payerId}/{lob}/",
+    "ndh_meta_fhir_signup_url": [
+      "https://flex.optum.com/portal/homepage",
+      "https://marketplace.optum.com/products/optum-real-for-medical/optum-real-apis-for-medical-providers"
+    ],
+    "ndh_meta_documentation_url": [
+      "https://www.uhc.com/legal/interoperability-apis",
+      "https://developer.optum.com/optumreal-medical/reference/overview-interoperability"
+    ]
+  },
+  "index_endpoints_sandbox": {
+    "davinci_pdex_provider_directory_endpoint#1.1": "https://flex.optum.com/fhir/sandbox/R4/",
+    "carin_bluebutton_endpoint#2.0": "https://flex.optum.com/fhir/sandbox/R4/",
+    "davinci_pdex_payer_endpoint#2.1": "PLACEHOLDER-PENDING-CONFIRMATION",
+    "davinci_pdex_provider_endpoint#1.1": "https://sandbox-apigw.optum.com/oihub/fhirprovideraccess/v1/R4/{payerId}/{lob}/",
+    "davinci_crd_hook_endpoint#1.1": "https://sandbox-apigw.optum.com/oihub/fhirpriorauth/v1/cdsHooksServer/{payerId}/{lob}/api/cds-services",
+    "davinci_dtr_qpackage_endpoint#1.2": "https://sandbox-apigw.optum.com/oihub/fhirpriorauth/v1/fhirpa/R4/{payerId}/{lob}/",
+    "davinci_pas_submission_endpoint#1.2": "https://sandbox-apigw.optum.com/oihub/fhirpriorauth/v1/fhirpa/R4/{payerId}/{lob}/"
+  },
+  "plan_groups": [
+    {
+      "plan_identifiers": [
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H0294-14-0",
+          "parent_fpi": "d28831a2-bdf3-5dfd-9f36-7fe36ec7dcca",
+          "f_plan_id": "72ca1995-fff6-48e5-9cc4-08fe1cf718fb",
+          "plan_name": "AARP Medicare Advantage Patriot No Rx WI-MA01 (PPO)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "AARP Medicare Advantage Patriot No Rx WI-MA01 (PPO)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H0294-15-0",
+          "parent_fpi": "d28831a2-bdf3-5dfd-9f36-7fe36ec7dcca",
+          "f_plan_id": "a6bf52a7-0d65-4749-b92f-d16dae32ec3f",
+          "plan_name": "AARP Medicare Advantage from UHC WI-6 (PPO)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "AARP Medicare Advantage from UHC WI-6 (PPO)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H0294-17-0",
+          "parent_fpi": "d28831a2-bdf3-5dfd-9f36-7fe36ec7dcca",
+          "f_plan_id": "c3cae682-5857-4a63-bb15-13fd823d1225",
+          "plan_name": "AARP Medicare Advantage from UHC MI-0001 (PPO)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "AARP Medicare Advantage from UHC MI-0001 (PPO)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H0294-18-0",
+          "parent_fpi": "d28831a2-bdf3-5dfd-9f36-7fe36ec7dcca",
+          "f_plan_id": "7fcb06b9-d6c5-4f8c-9439-c0e0067318d8",
+          "plan_name": "AARP Medicare Advantage from UHC MI-0002 (PPO)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "AARP Medicare Advantage from UHC MI-0002 (PPO)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H0294-2-0",
+          "parent_fpi": "d28831a2-bdf3-5dfd-9f36-7fe36ec7dcca",
+          "f_plan_id": "62b82c5b-9113-441a-89a7-6bc454136b00",
+          "plan_name": "UHC Complete Care WI-1 (PPO C-SNP)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "UHC Complete Care WI-1 (PPO C-SNP)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H0294-22-0",
+          "parent_fpi": "d28831a2-bdf3-5dfd-9f36-7fe36ec7dcca",
+          "f_plan_id": "c3928a70-d008-4f04-89be-646b659f750a",
+          "plan_name": "AARP Medicare Advantage Patriot No Rx MI-MA01 (PPO)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "AARP Medicare Advantage Patriot No Rx MI-MA01 (PPO)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H0294-27-0",
+          "parent_fpi": "d28831a2-bdf3-5dfd-9f36-7fe36ec7dcca",
+          "f_plan_id": "d1565644-df01-492a-b8c7-d9ac1cdf163e",
+          "plan_name": "UHC Dual Advantage WI-V2 (PPO D-SNP)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "UHC Dual Advantage WI-V2 (PPO D-SNP)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H0294-32-0",
+          "parent_fpi": "d28831a2-bdf3-5dfd-9f36-7fe36ec7dcca",
+          "f_plan_id": "b1f51dbc-ad10-408c-a678-1ae3d1a6e787",
+          "plan_name": "AARP Medicare Advantage from UHC CA-0024 (PPO)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "AARP Medicare Advantage from UHC CA-0024 (PPO)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H0294-4-0",
+          "parent_fpi": "d28831a2-bdf3-5dfd-9f36-7fe36ec7dcca",
+          "f_plan_id": "ed580ede-f68a-47df-8008-7cae894149f0",
+          "plan_name": "AARP Medicare Advantage from UHC WI-0002 (PPO)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "AARP Medicare Advantage from UHC WI-0002 (PPO)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H0294-48-0",
+          "parent_fpi": "d28831a2-bdf3-5dfd-9f36-7fe36ec7dcca",
+          "f_plan_id": "8af81e91-e49a-487a-a94f-ef9d52b856d8",
+          "plan_name": "UHC Complete Care Support MI-3 (PPO C-SNP)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "UHC Complete Care Support MI-3 (PPO C-SNP)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H0294-50-0",
+          "parent_fpi": "d28831a2-bdf3-5dfd-9f36-7fe36ec7dcca",
+          "f_plan_id": "b76c9c04-eb04-4e60-87b5-e74cc4a89138",
+          "plan_name": "UHC Dual Complete NM-Q1 (PPO D-SNP)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "UHC Dual Complete NM-Q1 (PPO D-SNP)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H0294-51-0",
+          "parent_fpi": "d28831a2-bdf3-5dfd-9f36-7fe36ec7dcca",
+          "f_plan_id": "40ae020c-72c0-4a4d-9755-aef87a5aff3f",
+          "plan_name": "UHC Dual Advantage NM-V1 (PPO D-SNP)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "UHC Dual Advantage NM-V1 (PPO D-SNP)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H0294-52-1",
+          "parent_fpi": "d28831a2-bdf3-5dfd-9f36-7fe36ec7dcca",
+          "f_plan_id": "1e73b2fc-5ed9-43f3-8ac4-107a31dd52ff",
+          "plan_name": "UHC Dual Complete NM-S2 (PPO D-SNP)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "UHC Dual Complete NM-S2 (PPO D-SNP)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H0294-52-2",
+          "parent_fpi": "d28831a2-bdf3-5dfd-9f36-7fe36ec7dcca",
+          "f_plan_id": "5c243e32-61c3-4217-a6b8-e94d34ef7a45",
+          "plan_name": "UHC Dual Complete NM-S2 (PPO D-SNP)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "UHC Dual Complete NM-S2 (PPO D-SNP)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H2385-1-0",
+          "parent_fpi": "d28831a2-bdf3-5dfd-9f36-7fe36ec7dcca",
+          "f_plan_id": "9c6c7f86-8e13-49b6-976f-aa3233840771",
+          "plan_name": "UHC Dual Complete IN-S002 (PPO D-SNP)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "UHC Dual Complete IN-S002 (PPO D-SNP)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H2385-2-0",
+          "parent_fpi": "d28831a2-bdf3-5dfd-9f36-7fe36ec7dcca",
+          "f_plan_id": "2168e73c-a67e-4de9-acce-95e77db93223",
+          "plan_name": "UHC Dual Complete IN-Q1 (PPO D-SNP)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "UHC Dual Complete IN-Q1 (PPO D-SNP)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H2385-3-0",
+          "parent_fpi": "d28831a2-bdf3-5dfd-9f36-7fe36ec7dcca",
+          "f_plan_id": "26d3ec28-b2d2-49c5-89ea-35490fe21504",
+          "plan_name": "UHC PathWays Dual Care IN-Y1 (PPO D-SNP)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "UHC PathWays Dual Care IN-Y1 (PPO D-SNP)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H2385-4-0",
+          "parent_fpi": "d28831a2-bdf3-5dfd-9f36-7fe36ec7dcca",
+          "f_plan_id": "ab15950b-4751-4f44-81c4-15e6d402ec44",
+          "plan_name": "UHC PathWays Dual Care IN-YL (PPO D-SNP)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "UHC PathWays Dual Care IN-YL (PPO D-SNP)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H6824-2-0",
+          "parent_fpi": "d28831a2-bdf3-5dfd-9f36-7fe36ec7dcca",
+          "f_plan_id": "6d92d04b-68c4-4b4d-873a-7e6c2a3555a5",
+          "plan_name": "UHC Dual Complete HI-Y1 (PPO D-SNP)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "UHC Dual Complete HI-Y1 (PPO D-SNP)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H6824-3-0",
+          "parent_fpi": "d28831a2-bdf3-5dfd-9f36-7fe36ec7dcca",
+          "f_plan_id": "4d963d83-75e6-41b3-9faa-699e565b07a8",
+          "plan_name": "UHC Dual Complete HI-YL (PPO D-SNP)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "UHC Dual Complete HI-YL (PPO D-SNP)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "S5820-34-0",
+          "parent_fpi": "d28831a2-bdf3-5dfd-9f36-7fe36ec7dcca",
+          "f_plan_id": "2c45b8dc-1f8a-43fa-aae0-72b22cbf0277",
+          "plan_name": "AARP Medicare Rx Preferred from UHC (PDP)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "AARP Medicare Rx Preferred from UHC (PDP)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "S5820-35-0",
+          "parent_fpi": "d28831a2-bdf3-5dfd-9f36-7fe36ec7dcca",
+          "f_plan_id": "76abb384-3da9-48cf-8e3a-b38a69bd0776",
+          "plan_name": "AARP Medicare Rx Preferred from UHC (PDP)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "AARP Medicare Rx Preferred from UHC (PDP)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "S5820-36-0",
+          "parent_fpi": "d28831a2-bdf3-5dfd-9f36-7fe36ec7dcca",
+          "f_plan_id": "1c7010c1-5741-4352-923b-81484480498e",
+          "plan_name": "AARP Medicare Rx Preferred from UHC (PDP)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "AARP Medicare Rx Preferred from UHC (PDP)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "S5820-37-0",
+          "parent_fpi": "d28831a2-bdf3-5dfd-9f36-7fe36ec7dcca",
+          "f_plan_id": "44f41666-01bb-4a6c-8967-f164dba8884c",
+          "plan_name": "AARP Medicare Rx Preferred from UHC (PDP)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "AARP Medicare Rx Preferred from UHC (PDP)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "S5820-38-0",
+          "parent_fpi": "d28831a2-bdf3-5dfd-9f36-7fe36ec7dcca",
+          "f_plan_id": "f8655680-d575-4914-aad7-1f4a29427100",
+          "plan_name": "AARP Medicare Rx Preferred from UHC (PDP)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "AARP Medicare Rx Preferred from UHC (PDP)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "S5921-348-0",
+          "parent_fpi": "d28831a2-bdf3-5dfd-9f36-7fe36ec7dcca",
+          "f_plan_id": "951f75b0-cc56-4115-a26c-66a48bb94693",
+          "plan_name": "AARP Medicare Rx Saver from UHC (PDP)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "AARP Medicare Rx Saver from UHC (PDP)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "S5921-349-0",
+          "parent_fpi": "d28831a2-bdf3-5dfd-9f36-7fe36ec7dcca",
+          "f_plan_id": "dcb1eef3-622e-493a-bac3-f5c521d70a69",
+          "plan_name": "AARP Medicare Rx Saver from UHC (PDP)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "AARP Medicare Rx Saver from UHC (PDP)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "S5921-350-0",
+          "parent_fpi": "d28831a2-bdf3-5dfd-9f36-7fe36ec7dcca",
+          "f_plan_id": "a54b1f70-c849-4ce9-b2b1-56b39ad0474f",
+          "plan_name": "AARP Medicare Rx Saver from UHC (PDP)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "AARP Medicare Rx Saver from UHC (PDP)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "S5921-351-0",
+          "parent_fpi": "d28831a2-bdf3-5dfd-9f36-7fe36ec7dcca",
+          "f_plan_id": "9767bc51-02f2-4bf6-9b9d-f553bb5ec097",
+          "plan_name": "AARP Medicare Rx Saver from UHC (PDP)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "AARP Medicare Rx Saver from UHC (PDP)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "S5921-352-0",
+          "parent_fpi": "d28831a2-bdf3-5dfd-9f36-7fe36ec7dcca",
+          "f_plan_id": "84e1591c-9eb6-4059-b6a6-9da38811f421",
+          "plan_name": "AARP Medicare Rx Saver from UHC (PDP)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "AARP Medicare Rx Saver from UHC (PDP)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "S5921-353-0",
+          "parent_fpi": "d28831a2-bdf3-5dfd-9f36-7fe36ec7dcca",
+          "f_plan_id": "c05d296a-b67c-45a6-aaee-6f4146424c97",
+          "plan_name": "AARP Medicare Rx Saver from UHC (PDP)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "AARP Medicare Rx Saver from UHC (PDP)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "S5921-354-0",
+          "parent_fpi": "d28831a2-bdf3-5dfd-9f36-7fe36ec7dcca",
+          "f_plan_id": "988b96b3-7a0b-4fb9-8ee5-05da3b573fbc",
+          "plan_name": "AARP Medicare Rx Saver from UHC (PDP)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "AARP Medicare Rx Saver from UHC (PDP)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "S5921-355-0",
+          "parent_fpi": "d28831a2-bdf3-5dfd-9f36-7fe36ec7dcca",
+          "f_plan_id": "127337e5-7a4a-4ff4-bd43-b8df3cb19fef",
+          "plan_name": "AARP Medicare Rx Saver from UHC (PDP)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "AARP Medicare Rx Saver from UHC (PDP)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "S5921-356-0",
+          "parent_fpi": "d28831a2-bdf3-5dfd-9f36-7fe36ec7dcca",
+          "f_plan_id": "0476840b-42d4-40dd-ae39-e557aed6401b",
+          "plan_name": "AARP Medicare Rx Saver from UHC (PDP)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "AARP Medicare Rx Saver from UHC (PDP)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "S5921-357-0",
+          "parent_fpi": "d28831a2-bdf3-5dfd-9f36-7fe36ec7dcca",
+          "f_plan_id": "3701555a-437e-4409-b250-d127640c9c78",
+          "plan_name": "AARP Medicare Rx Saver from UHC (PDP)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "AARP Medicare Rx Saver from UHC (PDP)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "S5921-358-0",
+          "parent_fpi": "d28831a2-bdf3-5dfd-9f36-7fe36ec7dcca",
+          "f_plan_id": "7a27c844-4c6a-415b-a0c2-243a2190956b",
+          "plan_name": "AARP Medicare Rx Saver from UHC (PDP)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "AARP Medicare Rx Saver from UHC (PDP)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "S5921-359-0",
+          "parent_fpi": "d28831a2-bdf3-5dfd-9f36-7fe36ec7dcca",
+          "f_plan_id": "a557b091-6836-46ac-8e48-68ee47151c4b",
+          "plan_name": "AARP Medicare Rx Saver from UHC (PDP)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "AARP Medicare Rx Saver from UHC (PDP)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "S5921-360-0",
+          "parent_fpi": "d28831a2-bdf3-5dfd-9f36-7fe36ec7dcca",
+          "f_plan_id": "106242a4-5aec-4d23-8b7f-99d8d03bbf5d",
+          "plan_name": "AARP Medicare Rx Saver from UHC (PDP)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "AARP Medicare Rx Saver from UHC (PDP)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "S5921-361-0",
+          "parent_fpi": "d28831a2-bdf3-5dfd-9f36-7fe36ec7dcca",
+          "f_plan_id": "8f2541ef-e764-41e4-b07f-31ae7bb915eb",
+          "plan_name": "AARP Medicare Rx Saver from UHC (PDP)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "AARP Medicare Rx Saver from UHC (PDP)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "S5921-362-0",
+          "parent_fpi": "d28831a2-bdf3-5dfd-9f36-7fe36ec7dcca",
+          "f_plan_id": "d6feb956-2490-45e0-83e7-c4ed30e4dc1c",
+          "plan_name": "AARP Medicare Rx Saver from UHC (PDP)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "AARP Medicare Rx Saver from UHC (PDP)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "S5921-363-0",
+          "parent_fpi": "d28831a2-bdf3-5dfd-9f36-7fe36ec7dcca",
+          "f_plan_id": "b484379a-7d92-4194-bc8e-34875ec3e635",
+          "plan_name": "AARP Medicare Rx Saver from UHC (PDP)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "AARP Medicare Rx Saver from UHC (PDP)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "S5921-364-0",
+          "parent_fpi": "d28831a2-bdf3-5dfd-9f36-7fe36ec7dcca",
+          "f_plan_id": "96282e76-e8d0-44c7-8028-ecf63ab21b71",
+          "plan_name": "AARP Medicare Rx Saver from UHC (PDP)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "AARP Medicare Rx Saver from UHC (PDP)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "S5921-365-0",
+          "parent_fpi": "d28831a2-bdf3-5dfd-9f36-7fe36ec7dcca",
+          "f_plan_id": "0dd4607e-2b81-4e5a-b121-cd1b851df3cf",
+          "plan_name": "AARP Medicare Rx Saver from UHC (PDP)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "AARP Medicare Rx Saver from UHC (PDP)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "S5921-366-0",
+          "parent_fpi": "d28831a2-bdf3-5dfd-9f36-7fe36ec7dcca",
+          "f_plan_id": "95ed39c0-f37f-4613-808b-ae843f0359d0",
+          "plan_name": "AARP Medicare Rx Saver from UHC (PDP)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "AARP Medicare Rx Saver from UHC (PDP)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "S5921-367-0",
+          "parent_fpi": "d28831a2-bdf3-5dfd-9f36-7fe36ec7dcca",
+          "f_plan_id": "dc94dfd0-1090-47c7-b8e2-783b15d38cbc",
+          "plan_name": "AARP Medicare Rx Saver from UHC (PDP)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "AARP Medicare Rx Saver from UHC (PDP)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "S5921-368-0",
+          "parent_fpi": "d28831a2-bdf3-5dfd-9f36-7fe36ec7dcca",
+          "f_plan_id": "f87f0686-f045-460e-a0f7-42ee132f7755",
+          "plan_name": "AARP Medicare Rx Saver from UHC (PDP)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "AARP Medicare Rx Saver from UHC (PDP)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "S5921-369-0",
+          "parent_fpi": "d28831a2-bdf3-5dfd-9f36-7fe36ec7dcca",
+          "f_plan_id": "5cde68ae-329a-430e-9be4-0325ce5a381b",
+          "plan_name": "AARP Medicare Rx Saver from UHC (PDP)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "AARP Medicare Rx Saver from UHC (PDP)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "S5921-370-0",
+          "parent_fpi": "d28831a2-bdf3-5dfd-9f36-7fe36ec7dcca",
+          "f_plan_id": "2c88b6ca-618e-41b4-848f-ec4b48d6a020",
+          "plan_name": "AARP Medicare Rx Saver from UHC (PDP)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "AARP Medicare Rx Saver from UHC (PDP)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "S5921-371-0",
+          "parent_fpi": "d28831a2-bdf3-5dfd-9f36-7fe36ec7dcca",
+          "f_plan_id": "9b085653-c470-492a-83bd-3f2857c2e8f0",
+          "plan_name": "AARP Medicare Rx Saver from UHC (PDP)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "AARP Medicare Rx Saver from UHC (PDP)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "S5921-372-0",
+          "parent_fpi": "d28831a2-bdf3-5dfd-9f36-7fe36ec7dcca",
+          "f_plan_id": "57a11965-826a-4d70-b564-3c29f0853f4e",
+          "plan_name": "AARP Medicare Rx Saver from UHC (PDP)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "AARP Medicare Rx Saver from UHC (PDP)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "S5921-373-0",
+          "parent_fpi": "d28831a2-bdf3-5dfd-9f36-7fe36ec7dcca",
+          "f_plan_id": "c1abb0df-d29e-4a89-9d8a-ce9d84943213",
+          "plan_name": "AARP Medicare Rx Saver from UHC (PDP)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "AARP Medicare Rx Saver from UHC (PDP)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "S5921-374-0",
+          "parent_fpi": "d28831a2-bdf3-5dfd-9f36-7fe36ec7dcca",
+          "f_plan_id": "4af474eb-3964-4e76-84bf-4e781426ffc7",
+          "plan_name": "AARP Medicare Rx Saver from UHC (PDP)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "AARP Medicare Rx Saver from UHC (PDP)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "S5921-375-0",
+          "parent_fpi": "d28831a2-bdf3-5dfd-9f36-7fe36ec7dcca",
+          "f_plan_id": "9d933aaa-784c-472c-8182-48d80fba3a66",
+          "plan_name": "AARP Medicare Rx Saver from UHC (PDP)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "AARP Medicare Rx Saver from UHC (PDP)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "S5921-376-0",
+          "parent_fpi": "d28831a2-bdf3-5dfd-9f36-7fe36ec7dcca",
+          "f_plan_id": "ac9aeac0-670b-4ef1-96d4-ae9517e15e5f",
+          "plan_name": "AARP Medicare Rx Saver from UHC (PDP)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "AARP Medicare Rx Saver from UHC (PDP)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "S5921-377-0",
+          "parent_fpi": "d28831a2-bdf3-5dfd-9f36-7fe36ec7dcca",
+          "f_plan_id": "a24fda92-bc79-4185-bfde-7d1b51217b6c",
+          "plan_name": "AARP Medicare Rx Saver from UHC (PDP)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "AARP Medicare Rx Saver from UHC (PDP)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "S5921-378-0",
+          "parent_fpi": "d28831a2-bdf3-5dfd-9f36-7fe36ec7dcca",
+          "f_plan_id": "a0291e9e-857f-4792-ad39-c3a9df4546c6",
+          "plan_name": "AARP Medicare Rx Saver from UHC (PDP)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "AARP Medicare Rx Saver from UHC (PDP)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "S5921-379-0",
+          "parent_fpi": "d28831a2-bdf3-5dfd-9f36-7fe36ec7dcca",
+          "f_plan_id": "4d5bddbf-e693-4f9d-91a7-932ff2a4c305",
+          "plan_name": "AARP Medicare Rx Saver from UHC (PDP)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "AARP Medicare Rx Saver from UHC (PDP)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "S5921-380-0",
+          "parent_fpi": "d28831a2-bdf3-5dfd-9f36-7fe36ec7dcca",
+          "f_plan_id": "dd17b36c-a188-4973-825d-30142c313935",
+          "plan_name": "AARP Medicare Rx Saver from UHC (PDP)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "AARP Medicare Rx Saver from UHC (PDP)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "S5921-381-0",
+          "parent_fpi": "d28831a2-bdf3-5dfd-9f36-7fe36ec7dcca",
+          "f_plan_id": "b9a8834d-3203-42ad-9d73-966d37d51d50",
+          "plan_name": "AARP Medicare Rx Saver from UHC (PDP)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "AARP Medicare Rx Saver from UHC (PDP)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "S5921-382-0",
+          "parent_fpi": "d28831a2-bdf3-5dfd-9f36-7fe36ec7dcca",
+          "f_plan_id": "6cb6b2f3-8334-4e4f-85d4-13b6292d8841",
+          "plan_name": "AARP Medicare Rx Preferred from UHC (PDP)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "AARP Medicare Rx Preferred from UHC (PDP)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "S5921-383-0",
+          "parent_fpi": "d28831a2-bdf3-5dfd-9f36-7fe36ec7dcca",
+          "f_plan_id": "090bbc06-d2a1-4ce9-8edc-1401ae30ae0b",
+          "plan_name": "AARP Medicare Rx Preferred from UHC (PDP)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "AARP Medicare Rx Preferred from UHC (PDP)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "S5921-384-0",
+          "parent_fpi": "d28831a2-bdf3-5dfd-9f36-7fe36ec7dcca",
+          "f_plan_id": "3532aa33-6437-44b6-aad2-990d3577b830",
+          "plan_name": "AARP Medicare Rx Preferred from UHC (PDP)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "AARP Medicare Rx Preferred from UHC (PDP)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "S5921-385-0",
+          "parent_fpi": "d28831a2-bdf3-5dfd-9f36-7fe36ec7dcca",
+          "f_plan_id": "6aacfb06-ac0c-43b7-91b4-342353722540",
+          "plan_name": "AARP Medicare Rx Preferred from UHC (PDP)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "AARP Medicare Rx Preferred from UHC (PDP)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "S5921-386-0",
+          "parent_fpi": "d28831a2-bdf3-5dfd-9f36-7fe36ec7dcca",
+          "f_plan_id": "4b87d250-2b16-460e-878d-d5e651c93823",
+          "plan_name": "AARP Medicare Rx Preferred from UHC (PDP)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "AARP Medicare Rx Preferred from UHC (PDP)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "S5921-387-0",
+          "parent_fpi": "d28831a2-bdf3-5dfd-9f36-7fe36ec7dcca",
+          "f_plan_id": "2e3dffc1-ca7c-487b-85b7-2982876b41b3",
+          "plan_name": "AARP Medicare Rx Preferred from UHC (PDP)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "AARP Medicare Rx Preferred from UHC (PDP)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "S5921-388-0",
+          "parent_fpi": "d28831a2-bdf3-5dfd-9f36-7fe36ec7dcca",
+          "f_plan_id": "5345cc7f-3cb5-4bca-ba5f-7e5f6ae59cbf",
+          "plan_name": "AARP Medicare Rx Preferred from UHC (PDP)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "AARP Medicare Rx Preferred from UHC (PDP)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "S5921-389-0",
+          "parent_fpi": "d28831a2-bdf3-5dfd-9f36-7fe36ec7dcca",
+          "f_plan_id": "a4d4877f-9fda-4fac-b2e8-ec16e53ba5c1",
+          "plan_name": "AARP Medicare Rx Preferred from UHC (PDP)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "AARP Medicare Rx Preferred from UHC (PDP)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "S5921-390-0",
+          "parent_fpi": "d28831a2-bdf3-5dfd-9f36-7fe36ec7dcca",
+          "f_plan_id": "a00628f9-aa44-421c-ae76-4d8a89533821",
+          "plan_name": "AARP Medicare Rx Preferred from UHC (PDP)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "AARP Medicare Rx Preferred from UHC (PDP)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "S5921-391-0",
+          "parent_fpi": "d28831a2-bdf3-5dfd-9f36-7fe36ec7dcca",
+          "f_plan_id": "bbe2d9ff-c45c-495b-898f-2994a18c0dd7",
+          "plan_name": "AARP Medicare Rx Preferred from UHC (PDP)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "AARP Medicare Rx Preferred from UHC (PDP)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "S5921-392-0",
+          "parent_fpi": "d28831a2-bdf3-5dfd-9f36-7fe36ec7dcca",
+          "f_plan_id": "c4213730-048e-46bc-9518-9f899979468c",
+          "plan_name": "AARP Medicare Rx Preferred from UHC (PDP)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "AARP Medicare Rx Preferred from UHC (PDP)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "S5921-393-0",
+          "parent_fpi": "d28831a2-bdf3-5dfd-9f36-7fe36ec7dcca",
+          "f_plan_id": "f7553c8f-6645-4574-9c64-e24cdfac5dcc",
+          "plan_name": "AARP Medicare Rx Preferred from UHC (PDP)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "AARP Medicare Rx Preferred from UHC (PDP)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "S5921-394-0",
+          "parent_fpi": "d28831a2-bdf3-5dfd-9f36-7fe36ec7dcca",
+          "f_plan_id": "7aefafcb-e7f6-4d4e-b026-1b9a1c74d938",
+          "plan_name": "AARP Medicare Rx Preferred from UHC (PDP)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "AARP Medicare Rx Preferred from UHC (PDP)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "S5921-395-0",
+          "parent_fpi": "d28831a2-bdf3-5dfd-9f36-7fe36ec7dcca",
+          "f_plan_id": "dd37b4b5-630d-4cc8-8849-62b97a5cb733",
+          "plan_name": "AARP Medicare Rx Preferred from UHC (PDP)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "AARP Medicare Rx Preferred from UHC (PDP)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "S5921-396-0",
+          "parent_fpi": "d28831a2-bdf3-5dfd-9f36-7fe36ec7dcca",
+          "f_plan_id": "c958f43f-24b2-42b1-951b-28afa00d0998",
+          "plan_name": "AARP Medicare Rx Preferred from UHC (PDP)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "AARP Medicare Rx Preferred from UHC (PDP)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "S5921-397-0",
+          "parent_fpi": "d28831a2-bdf3-5dfd-9f36-7fe36ec7dcca",
+          "f_plan_id": "87606057-54aa-4c34-b204-bdabe6adb12e",
+          "plan_name": "AARP Medicare Rx Preferred from UHC (PDP)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "AARP Medicare Rx Preferred from UHC (PDP)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "S5921-398-0",
+          "parent_fpi": "d28831a2-bdf3-5dfd-9f36-7fe36ec7dcca",
+          "f_plan_id": "599f4483-f66e-40bc-9a4c-2abaf614653d",
+          "plan_name": "AARP Medicare Rx Preferred from UHC (PDP)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "AARP Medicare Rx Preferred from UHC (PDP)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "S5921-399-0",
+          "parent_fpi": "d28831a2-bdf3-5dfd-9f36-7fe36ec7dcca",
+          "f_plan_id": "96444cdd-a580-49e5-b74e-4e5f98dc0092",
+          "plan_name": "AARP Medicare Rx Preferred from UHC (PDP)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "AARP Medicare Rx Preferred from UHC (PDP)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "S5921-400-0",
+          "parent_fpi": "d28831a2-bdf3-5dfd-9f36-7fe36ec7dcca",
+          "f_plan_id": "21211c45-5331-449b-b5f6-46e52f7cf15a",
+          "plan_name": "AARP Medicare Rx Preferred from UHC (PDP)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "AARP Medicare Rx Preferred from UHC (PDP)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "S5921-401-0",
+          "parent_fpi": "d28831a2-bdf3-5dfd-9f36-7fe36ec7dcca",
+          "f_plan_id": "1887c9e8-1642-423c-9fdd-1e869c5d2c5b",
+          "plan_name": "AARP Medicare Rx Preferred from UHC (PDP)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "AARP Medicare Rx Preferred from UHC (PDP)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "S5921-402-0",
+          "parent_fpi": "d28831a2-bdf3-5dfd-9f36-7fe36ec7dcca",
+          "f_plan_id": "c2a7fe84-180c-44a7-8c36-b320698c5134",
+          "plan_name": "AARP Medicare Rx Preferred from UHC (PDP)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "AARP Medicare Rx Preferred from UHC (PDP)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "S5921-403-0",
+          "parent_fpi": "d28831a2-bdf3-5dfd-9f36-7fe36ec7dcca",
+          "f_plan_id": "e59c505e-97d8-4919-8240-3c66ec592855",
+          "plan_name": "AARP Medicare Rx Preferred from UHC (PDP)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "AARP Medicare Rx Preferred from UHC (PDP)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "S5921-404-0",
+          "parent_fpi": "d28831a2-bdf3-5dfd-9f36-7fe36ec7dcca",
+          "f_plan_id": "50a7221e-28b4-4386-ac2e-2faa9b34bee3",
+          "plan_name": "AARP Medicare Rx Preferred from UHC (PDP)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "AARP Medicare Rx Preferred from UHC (PDP)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "S5921-405-0",
+          "parent_fpi": "d28831a2-bdf3-5dfd-9f36-7fe36ec7dcca",
+          "f_plan_id": "1357a6c3-2395-4bd7-806f-e7d9d6c9015a",
+          "plan_name": "AARP Medicare Rx Preferred from UHC (PDP)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "AARP Medicare Rx Preferred from UHC (PDP)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "S5921-406-0",
+          "parent_fpi": "d28831a2-bdf3-5dfd-9f36-7fe36ec7dcca",
+          "f_plan_id": "7b4535e2-d1f8-4a1e-a357-4826270da09b",
+          "plan_name": "AARP Medicare Rx Preferred from UHC (PDP)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "AARP Medicare Rx Preferred from UHC (PDP)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "S5921-407-0",
+          "parent_fpi": "d28831a2-bdf3-5dfd-9f36-7fe36ec7dcca",
+          "f_plan_id": "0fdc3543-925e-417e-988b-f99551abb345",
+          "plan_name": "AARP Medicare Rx Preferred from UHC (PDP)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "AARP Medicare Rx Preferred from UHC (PDP)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "S5921-408-0",
+          "parent_fpi": "d28831a2-bdf3-5dfd-9f36-7fe36ec7dcca",
+          "f_plan_id": "e221bdb4-ae88-400e-a3e6-3448019af4b0",
+          "plan_name": "AARP Medicare Rx Preferred from UHC (PDP)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "AARP Medicare Rx Preferred from UHC (PDP)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "S5921-409-0",
+          "parent_fpi": "d28831a2-bdf3-5dfd-9f36-7fe36ec7dcca",
+          "f_plan_id": "17a8a858-2aaf-4668-bae3-f4194b54c17a",
+          "plan_name": "AARP Medicare Rx Preferred from UHC (PDP)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "AARP Medicare Rx Preferred from UHC (PDP)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "S5921-410-0",
+          "parent_fpi": "d28831a2-bdf3-5dfd-9f36-7fe36ec7dcca",
+          "f_plan_id": "763af696-a524-4943-9dfa-4e8ebe9a18b7",
+          "plan_name": "AARP Medicare Rx Preferred from UHC (PDP)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "AARP Medicare Rx Preferred from UHC (PDP)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "S5921-411-0",
+          "parent_fpi": "d28831a2-bdf3-5dfd-9f36-7fe36ec7dcca",
+          "f_plan_id": "69d7c9f2-7bb2-4f01-9e29-e13410e0eed8",
+          "plan_name": "AARP Medicare Rx Preferred from UHC (PDP)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "AARP Medicare Rx Preferred from UHC (PDP)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "S5921-412-0",
+          "parent_fpi": "d28831a2-bdf3-5dfd-9f36-7fe36ec7dcca",
+          "f_plan_id": "373706c3-2050-428d-90cd-b3c2a98ca76a",
+          "plan_name": "AARP Medicare Rx Preferred from UHC (PDP)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "AARP Medicare Rx Preferred from UHC (PDP)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "S5921-413-0",
+          "parent_fpi": "d28831a2-bdf3-5dfd-9f36-7fe36ec7dcca",
+          "f_plan_id": "e66f386b-599e-4ab1-a283-1c65c6c37ccb",
+          "plan_name": "AARP Medicare Rx Preferred from UHC (PDP)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "AARP Medicare Rx Preferred from UHC (PDP)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "S5921-414-0",
+          "parent_fpi": "d28831a2-bdf3-5dfd-9f36-7fe36ec7dcca",
+          "f_plan_id": "dc7aaf5c-c616-478b-ab9b-c41a2fbc502d",
+          "plan_name": "AARP Medicare Rx Preferred from UHC (PDP)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "AARP Medicare Rx Preferred from UHC (PDP)"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "S5921-415-0",
+          "parent_fpi": "d28831a2-bdf3-5dfd-9f36-7fe36ec7dcca",
+          "f_plan_id": "c1430af0-573b-4bdd-b601-137ab021619e",
+          "plan_name": "AARP Medicare Rx Preferred from UHC (PDP)",
+          "plan_website": "PLACEHOLDER-PENDING-CONFIRMATION",
+          "plan_level_string_search_matches": [
+            "AARP Medicare Rx Preferred from UHC (PDP)"
+          ]
+        }
+      ],
+      "plan_group_string_search_match": [
+        "UNITEDHEALTHCARE INS. CO. & UHC INS. CO. OF NY",
+        "UNITEDHEALTHCARE INSURANCE COMPANY",
+        "UnitedHealthcare"
+      ],
+      "plan_endpoints": {}
+    }
+  ],
+  "is_seeded": false
+}
