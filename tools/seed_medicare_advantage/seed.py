@@ -85,7 +85,6 @@ import json
 import os
 import re
 import sys
-import uuid
 
 # Locate the source data and output directories relative to this script's location.
 SCRIPT_DIR = os.path.dirname(os.path.abspath(__file__))
@@ -139,6 +138,10 @@ TOOLS_DIR = os.path.join(REPO_ROOT, "tools")
 if TOOLS_DIR not in sys.path:
     sys.path.insert(0, TOOLS_DIR)
 from FPI_maker_cli import generate_fpi, normalize_legal_name  # noqa: E402
+from f_plan_id_ledger import (  # noqa: E402
+    load_published_f_plan_ids,
+    resolve_f_plan_id,
+)
 
 # System URI strings used in the identifier and plan_identifiers blocks.
 # These correspond to entries in https://github.com/ftrotter-gov/FederatedPayerIdentifier/blob/main/reference_data/current_payer_identification_systems.json.
@@ -663,11 +666,16 @@ def build_well_known_json(normalized_name, canonical_name, contract_entries,
                 "value": plan["contract_plan_id"],
                 # parent_fpi links this plan to the owning FPI (validation rule 5 & 6).
                 "parent_fpi": fpi,
-                # f_plan_id is a UUIDv4 unique to this plan entry.  It is minted
-                # once and then reused on later runs (see load_existing_f_plan_ids)
-                # so that re-seeding does not churn every published plan entry.
-                "f_plan_id": existing_f_plan_ids.get(
-                    plan["contract_plan_id"], str(uuid.uuid4())
+                # f_plan_id is a random UUIDv4 unique to this plan entry.  Per the
+                # well-known spec it is "randomly generated (not derived from any
+                # plan attribute)"; it is minted once per plan value and then
+                # carried forward (never regenerated) on every later run, so that
+                # re-seeding, FPI re-anchoring and curated replaces do not churn
+                # published plan ids.  existing_f_plan_ids is the tree-wide ledger
+                # keyed by the plan value (the CMS contract-plan id); see
+                # f_plan_id_ledger.py.
+                "f_plan_id": resolve_f_plan_id(
+                    plan["contract_plan_id"], existing_f_plan_ids
                 ),
             }
             if plan["plan_name"]:
@@ -759,33 +767,12 @@ def collect_extra_fields(existing_doc, seed_doc):
     return extras
 
 
-def load_existing_f_plan_ids(*, output_dir: str) -> dict:
-    """Return a mapping of plan identifier value -> f_plan_id already on disk for this payer.
-
-    f_plan_id is a random UUIDv4 with no derivable source, so regenerating it on
-    every run would rewrite every plan entry in every file and bury real changes
-    in churn.  Downstream consumers may also have stored these values.  The seed
-    therefore reuses any f_plan_id it has already published for a given plan and
-    mints a new one only for plans it has not seen before.
-    """
-    existing = {}
-    if not os.path.isdir(output_dir):
-        return existing
-    for existing_name in sorted(os.listdir(output_dir)):
-        if not existing_name.endswith(".well_known_payer.json"):
-            continue
-        try:
-            with open(os.path.join(output_dir, existing_name), encoding="utf-8") as existing_file:
-                existing_doc = json.load(existing_file)
-        except (json.JSONDecodeError, OSError):
-            continue
-        for group in existing_doc.get("plan_groups", []):
-            for plan_entry in group.get("plan_identifiers", []):
-                value = plan_entry.get("value")
-                f_plan_id = plan_entry.get("f_plan_id")
-                if value and f_plan_id:
-                    existing.setdefault(value, f_plan_id)
-    return existing
+# f_plan_id reuse now lives in the shared, tree-wide ledger (f_plan_id_ledger.py).
+# The former per-payer load_existing_f_plan_ids() scanned only a single payer
+# directory, so it could not carry an id forward when a payer was re-anchored to a
+# new FPI (which moves the file to a new FPI-named path / payer dir) -- the exact
+# gap that churned the UnitedHealth Group plans.  load_published_f_plan_ids()
+# scans the whole output tree instead.
 
 
 def published_contract_ids(*, output_base_dir=None) -> set:
@@ -1042,6 +1029,12 @@ def main(argv=None):
     payers_no_plans = 0
     files_without_endpoint = 0
 
+    # Load the durable f_plan_id ledger ONCE across the whole output tree, before
+    # the payer loop.  Keyed by plan value (CMS contract-plan id), it carries a
+    # plan's published id forward even if the payer has since been re-anchored to a
+    # new FPI (new dir/filename).  f_plan_id is never regenerated for a known plan.
+    published_f_plan_ids = load_published_f_plan_ids(base_dir=output_base_dir)
+
     for normalized_name, group in sorted(name_groups.items()):
         canonical_name = group["canonical_name"]
         contract_entries = group["contracts"]
@@ -1055,15 +1048,10 @@ def main(argv=None):
         if total_plans_available == 0:
             payers_no_plans += 1
 
-        # Reuse f_plan_id values already published for this payer so that
-        # re-running the seed does not churn every existing plan entry.
-        payer_dir = os.path.join(output_base_dir, safe_name(canonical_name))
-        existing_f_plan_ids = load_existing_f_plan_ids(output_dir=payer_dir)
-
         doc, fpi, plan_count = build_well_known_json(
             normalized_name, canonical_name, contract_entries,
             search_matches=group["search_matches"],
-            existing_f_plan_ids=existing_f_plan_ids,
+            existing_f_plan_ids=published_f_plan_ids,
         )
         filepath, skipped = write_output_file(
             doc, canonical_name, fpi,
