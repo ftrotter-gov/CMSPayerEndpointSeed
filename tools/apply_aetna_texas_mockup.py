@@ -31,7 +31,6 @@ import json
 import os
 import re
 import sys
-import uuid
 
 SCRIPT_DIR = os.path.dirname(os.path.abspath(__file__))
 REPO_ROOT = os.path.abspath(os.path.join(SCRIPT_DIR, ".."))
@@ -39,6 +38,10 @@ if SCRIPT_DIR not in sys.path:
     sys.path.insert(0, SCRIPT_DIR)
 
 from FPI_maker_cli import generate_fpi  # noqa: E402
+from f_plan_id_ledger import (  # noqa: E402
+    backfill_f_plan_ids,
+    load_published_f_plan_ids,
+)
 
 BASE_DIR = os.path.join("payer_index_files", "medicare_advantage")
 CSV_PATH = os.path.join("mockup_data", "aetna_texas_payer_identifiers.csv")
@@ -239,12 +242,13 @@ class AetnaTexasMockupMigration:
 
     @staticmethod
     def _graft_endpoints_into_plan_groups(plan_groups, new_fpi):
-        """Replace plan_endpoints with the full Aetna set; ensure parent_fpi and f_plan_id
-        are set on every plan identifier (new multi-FPI format requirements).
+        """Replace plan_endpoints with the full Aetna set; repoint parent_fpi on every
+        plan identifier to the curated FPI (new multi-FPI format requirement).
 
-        The seed already sets parent_fpi and f_plan_id on plan identifiers, but:
-          - parent_fpi must now reference new_fpi (the curated FPI), not the old seed FPI.
-          - f_plan_id is preserved from the seed output (a fresh random UUIDv4 per plan).
+        f_plan_id is left untouched here: the seed output already carries each
+        plan's durable id, and backfill_f_plan_ids() runs on the assembled doc
+        afterwards to carry forward published ids by plan value from the tree-wide
+        ledger (and mint only for genuinely new plans).  Do NOT regenerate ids here.
         """
         enriched = []
         for pg in plan_groups:
@@ -254,9 +258,6 @@ class AetnaTexasMockupMigration:
             for plan_id in pg.get("plan_identifiers", []):
                 updated = dict(plan_id)
                 updated["parent_fpi"] = new_fpi
-                # Ensure f_plan_id exists (seed sets it; preserve it if already present).
-                if "f_plan_id" not in updated:
-                    updated["f_plan_id"] = str(uuid.uuid4())
                 updated_plan_ids.append(updated)
             new_pg["plan_identifiers"] = updated_plan_ids
             new_pg["plan_endpoints"] = dict(AETNA_PLAN_ENDPOINTS)
@@ -284,7 +285,7 @@ class AetnaTexasMockupMigration:
         return None
 
     @staticmethod
-    def _migrate_entity(*, entity_name, entity, csv_rows):
+    def _migrate_entity(*, entity_name, entity, csv_rows, f_plan_id_ledger):
         """Write the new curated well-known file and replace the seed file with a stub."""
         new_fpi = generate_fpi(
             system_id=entity["fpi_source_system_id"],
@@ -331,6 +332,13 @@ class AetnaTexasMockupMigration:
             "is_seeded": False,
         }
 
+        # Curated-record safeguard: this re-anchor changes the FPI (and the
+        # filename), so carry each plan's already-published f_plan_id forward by
+        # plan value from the tree-wide ledger.  Without this, a re-anchor mints
+        # fresh ids and churns every downstream reference -- exactly what happened
+        # to the UnitedHealth Group plans.  Only genuinely new plan values mint one.
+        carried, minted = backfill_f_plan_ids(new_doc, ledger=f_plan_id_ledger)
+
         with open(new_path, "w", encoding="utf-8") as f:
             json.dump(new_doc, f, indent=2)
             f.write("\n")
@@ -347,17 +355,24 @@ class AetnaTexasMockupMigration:
         print(f"  new  -> {new_path}")
         print(f"         ({len(identifiers)} identifiers, {len(plan_groups)} plan_group(s), "
               f"{n_plans} plan(s), FPI {new_fpi})")
+        print(f"         f_plan_id: {carried} carried forward, {minted} newly minted")
 
     @staticmethod
     def run():
         """Run the full migration for all four Aetna entities."""
         os.chdir(REPO_ROOT)
         entity_csv_rows = AetnaTexasMockupMigration._load_csv_rows_by_entity(csv_path=CSV_PATH)
+        # Snapshot the durable f_plan_id ledger from the whole tree BEFORE migrating:
+        # each entity's seed file is replaced with a stub as it is processed, so the
+        # ledger must be built up front to carry published plan ids across the
+        # re-anchor.  Keyed by plan value, invariant to the FPI/filename change.
+        f_plan_id_ledger = load_published_f_plan_ids(base_dir=BASE_DIR)
         for entity_name, entity in ENTITIES.items():
             AetnaTexasMockupMigration._migrate_entity(
                 entity_name=entity_name,
                 entity=entity,
                 csv_rows=entity_csv_rows[entity_name],
+                f_plan_id_ledger=f_plan_id_ledger,
             )
 
 
