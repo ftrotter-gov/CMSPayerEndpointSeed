@@ -7,12 +7,9 @@ additional design proposals and their assets.
 
 ## Contents
 
-* [NPD Endpoint Feedback API](npd-how-did-it-go-api.md) — design proposal for
-  reporting the outcome of an attempted interoperability exchange back to the
-  National Provider and Payer Directory. Either participant reports
-  independently; reports record observations without establishing fault.
-  * `NPD_Query_Flow.png` — flow diagram used by that document, showing
-    discovery, the attempted exchange, and the independent reports.
+* [NPD Endpoint Feedback API](npd-how-did-it-go-api.md) — moved to the
+  [NPD_EndpointFeedbackAPI repository](https://github.com/ftrotter-gov/NPD_EndpointFeedbackAPI).
+  The file here is only a pointer to that repository.
 
 See the [repository README](../README.md) for this repository's contents. The
 root-level specification documents — including

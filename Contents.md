@@ -41,6 +41,9 @@ What lives where in this repository.
   documents.
 * [`RunSeed.md`](RunSeed.md) — how to run the tests, regenerate the seed files,
   and regenerate the reports.
-* [`docs/`](docs) — supporting design documents, including the
-  [NPD Endpoint Feedback API](docs/npd-how-did-it-go-api.md) proposal.
+* [`docs/`](docs) — supporting design documents. The NPD Endpoint Feedback API
+  proposal has moved to the
+  [NPD_EndpointFeedbackAPI repository](https://github.com/ftrotter-gov/NPD_EndpointFeedbackAPI);
+  [`docs/npd-how-did-it-go-api.md`](docs/npd-how-did-it-go-api.md) is now just a
+  pointer there.
 * [`COMMUNITY.md`](COMMUNITY.md) — project members and their roles.
