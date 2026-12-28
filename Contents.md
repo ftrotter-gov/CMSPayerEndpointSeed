@@ -33,6 +33,9 @@ What lives where in this repository.
 
 ## Documentation
 
+* [Reconciling payer submissions](docs/PayerReconciliation.md) — the Blue Cross
+  of Idaho pilot, the transition from seeding to payer maintenance, and open
+  work on crosswalks, endpoint routing and multi-payer reports.
 * [`DataCorrections.md`](DataCorrections.md) — how to request a correction to
   the payer data in this repository. The submission links there are currently
   under test.

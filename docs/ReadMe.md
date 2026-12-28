@@ -1,12 +1,14 @@
 Directory for documentation
 ===================
 
-Supporting documentation for the Federated Payer Identifier prototype. The
-core specification documents live at the repository root; this directory holds
-additional design proposals and their assets.
+This directory documents how the seed repository applies the Federated
+Payer Identifier specification.
 
 ## Contents
 
+* [Reconciling Medicare Advantage plans with payer submissions](PayerReconciliation.md)
+  records the decisions, open work and local review checklist for the
+  Blue Cross of Idaho pilot.
 * [NPD Endpoint Feedback API](npd-how-did-it-go-api.md) — moved to the
   [NPD_EndpointFeedbackAPI repository](https://github.com/ftrotter-gov/NPD_EndpointFeedbackAPI).
   The file here is only a pointer to that repository.

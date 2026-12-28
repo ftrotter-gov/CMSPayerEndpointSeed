@@ -123,7 +123,12 @@ it is generated output, so it does not live in `source_data/`.
 
 ## What the seed will not overwrite
 
-The seed protects curated work in three ways, and `go.py` reports all three:
+When a payer or its representative takes over maintenance, seeding ends
+for that payer. Use later CMS data for comparison and review. The
+[reconciliation plan](docs/PayerReconciliation.md) describes the first
+handoff and the remaining safeguards.
+
+The seed protects curated work in three ways.
 
 1. **A payer directory containing any curated file is skipped entirely.** A
    file counts as curated when its `is_seeded` is anything other than exactly
@@ -139,11 +144,15 @@ The seed protects curated work in three ways, and `go.py` reports all three:
 Nothing is ever deleted. Contracts that disappear from the source data are
 reported as orphans and their files stay on disk.
 
-All three protections are keyed on the payer directory name, which comes from
-the `Organization Name`. If a payer is renamed upstream it gets a new FPI, a
-new directory, and fresh `f_plan_id` values, and the curated file in the old
-directory stops protecting it. That is why `go.py` treats a vanished curated
-payer as an error.
+The first two protections depend on the directory derived from
+`Organization Name`. A rename can create a new directory and temporary
+FPI, leaving the previous curated directory outside those checks. That
+is why `go.py` treats a vanished curated payer as an error.
+
+The [plan ID ledger](tools/f_plan_id_ledger.py) searches the output tree
+by plan value across directories. It can carry an existing UUID through
+a payer rename. Its first-match rule cannot resolve a repeated plan value
+with different UUIDs. Review those cases before applying a crosswalk.
 
 ## Reviewing the results
 
