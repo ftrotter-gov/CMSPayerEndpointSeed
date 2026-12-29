@@ -11,8 +11,8 @@ The prior authorization link there currently opens Provider Access. Use the
 | Patient access | [Patient Access and Provider Directory](https://www.uhc.com/legal/interoperability-apis/patient-access-api) | Keep United's submitted CARIN Blue Button base. |
 | Provider directory | [Public access](https://www.uhc.com/legal/interoperability-apis/patient-access-api#:~:text=https%3A%2F%2Fflex.optum.com%2Ffhirpublic%2FR4%2F) | Keep the public Plan-Net address and the submitted sandbox address. |
 | Exchange with another payer | [UHC payer-to-payer endpoints](https://www.uhc.com/legal/interoperability-apis/payer-to-payer-api#:~:text=UHC%20payer%2Dto%2Dpayer%20endpoints) | Advertise single-member and bulk exchange separately at the same FHIR base. |
-| Provider Access | [Base URL and step 2](https://developer.optum.com/apis/optumreal-medical/real-provider-access/guides/real-provider-access-technical-reference#step1a-token-generation-and-base-url-info) and [member match](https://developer.optum.com/apis/optumreal-medical/real-provider-access/reference/post-oihub-fhirprovideraccess-v1-r4-payerid-lob-group-provider-member-match) | Hold until the plan, payer ID and second path value are confirmed. |
-| Prior authorization | [Base URLs and path parameters](https://developer.optum.com/apis/optumreal-medical/real-prior-authorization/guides/real-prior-authorization-technical-reference#base-urls-and-path-params), [forms](https://developer.optum.com/apis/optumreal-medical/real-prior-authorization/reference/post-oihub-fhirpriorauth-v1-fhirpa-r4-payerid-lob-questionnaire-questionnaire-package) and [submission](https://developer.optum.com/apis/optumreal-medical/real-prior-authorization/reference/post-oihub-fhirpriorauth-v1-fhirpa-r4-payerid-lob-claim-submit) | Hold until the payer confirms the applicable plan and path values. |
+| Provider Access | [Base URL and step 2](https://developer.optum.com/apis/optumreal-medical/real-provider-access/guides/real-provider-access-technical-reference#step1a-token-generation-and-base-url-info) and [member match](https://developer.optum.com/apis/optumreal-medical/real-provider-access/reference/post-oihub-fhirprovideraccess-v1-r4-payerid-lob-group-provider-member-match) | Generate an address for each Provider Access ID. Keep plan assignment separate. |
+| Prior authorization | [Base URLs and path parameters](https://developer.optum.com/apis/optumreal-medical/real-prior-authorization/guides/real-prior-authorization-technical-reference#base-urls-and-path-params), [forms](https://developer.optum.com/apis/optumreal-medical/real-prior-authorization/reference/post-oihub-fhirpriorauth-v1-fhirpa-r4-payerid-lob-questionnaire-questionnaire-package) and [submission](https://developer.optum.com/apis/optumreal-medical/real-prior-authorization/reference/post-oihub-fhirpriorauth-v1-fhirpa-r4-payerid-lob-claim-submit) | Generate DTR and PAS addresses by payer ID. Show proposed routes for the matched Florida plans. |
 
 ### What the payer ID means
 
@@ -24,14 +24,31 @@ establish the value of `lob`.
 
 The [Provider Access specification](https://developer.optum.com/api/spec/optumreal-medical/real-provider-access/download)
 and [Prior Authorization specification](https://developer.optum.com/api/spec/optumreal-medical/real-prior-authorization/download)
-require both path values. Neither documents a payer-ID-only route. Removing
-the second value would change the published path. These drafts omit those
-services until United supplies a concrete base address for the plan that
-works without a service category in the URL.
+require both path values. In this physical health exercise, substitute the
+payer ID and lowercase `ph` in the URL. Keep the submitted
+[service key and version](https://github.com/ftrotter-gov/FederatedPayerIdentifier/blob/main/FederatedPayerIdentifierSpecification.md#82-key-grammar)
+unchanged. For example, the production entries for ID `87726` are
 
-The [well-known key grammar](https://github.com/ftrotter-gov/FederatedPayerIdentifier/blob/main/FederatedPayerIdentifierSpecification.md#82-key-grammar)
-keeps the protocol version and optional profile distinct. The drafts use
-the existing keys without an extra service suffix.
+```json
+{
+  "davinci_pdex_provider_endpoint#1.1": "https://apigw.optum.com/oihub/fhirprovideraccess/v1/R4/87726/ph/",
+  "davinci_dtr_qpackage_endpoint#1.2": "https://apigw.optum.com/oihub/fhirpriorauth/v1/fhirpa/R4/87726/ph/",
+  "davinci_pas_submission_endpoint#1.2": "https://apigw.optum.com/oihub/fhirpriorauth/v1/fhirpa/R4/87726/ph/"
+}
+```
+
+The generator writes one JSON fragment per ID under
+`working_data/United/by_payer_id/`. Each fragment includes production and
+sandbox values for the worksheet where the ID appears. The Provider Access
+example retains United's original key for comparison. See the
+[current PDex catalog mapping](https://github.com/ftrotter-gov/npd_endpoint_types/blob/main/PayerEndpointMigration.md#which-code-to-use)
+for the distinction between individual and bulk access.
+
+These examples assume physical health routing. The ID list alone cannot
+determine which plans use a particular address. The local drafts show
+how a proposed match works for the 12 Florida plans with overlapping IDs.
+Review those assignments with United before using them. Other plans keep
+their shared services without inheriting a guessed payer ID.
 
 ### Shared addresses
 
@@ -75,8 +92,9 @@ plan group. Keep one file per payer for this review.
   the submission. The remaining four are `H1045-064-000`, `H5420-006-000`,
   `H5420-015-000` and `H5420-016-000`. The guides associate claims IDs
   `65088` and `78857` with the respective groups. Their presence in the
-  prior authorization ID list is a lead for verification. It grants no
-  additional FHIR capabilities to those plans.
+  prior authorization ID list is a lead for verification. The generator
+  keeps these proposed addresses in separate plan groups so the other
+  plans on the same contract do not inherit them.
 
 ## Rebuild the local review
 

@@ -105,6 +105,55 @@ def concrete(url):
             not re.search(r"[\s{}\[\]<>]|PLACEHOLDER|PENDING", unquote(url), re.I))
 
 
+PROVIDER = "davinci_pdex_provider_endpoint#1.1"
+DTR = "davinci_dtr_qpackage_endpoint#1.2"
+PAS = "davinci_pas_submission_endpoint#1.2"
+ENVIRONMENTS = {
+    "index_endpoints": "apigw.optum.com",
+    "index_endpoints_sandbox": "sandbox-apigw.optum.com",
+}
+
+
+def reviewed_bases(template_doc, rows):
+    """Substitute only in submitted FHIR URLs, preserving the full keys and versions."""
+    results = {}
+    for row in rows:
+        payer_id = row["payer_id"]
+        if not re.fullmatch(r"[A-Za-z0-9]+", payer_id):
+            raise ValueError(f"Unexpected payer ID {payer_id!r}")
+        keys = (PROVIDER,) if row["section"] == "Provider Access" else (DTR, PAS)
+        entry = results.setdefault(payer_id, {})
+        for scope, host in ENVIRONMENTS.items():
+            urls = entry.setdefault(scope, {})
+            for key in keys:
+                template = template_doc[scope][key]
+                url = template.replace("{payerId}", payer_id).replace("{lob}", "ph")
+                path = "fhirprovideraccess/v1" if key == PROVIDER else "fhirpriorauth/v1/fhirpa"
+                if url != f"https://{host}/oihub/{path}/R4/{payer_id}/ph/":
+                    raise ValueError(f"Review the submitted {scope} URL for {key}")
+                urls[key] = url
+    return results
+
+
+def group_proposals(groups, matches, bases):
+    """For the private exercise only, isolate exact Florida plan matches from other plans."""
+    for group in groups:
+        by_payer = {}
+        for plan in group["plan_identifiers"]:
+            match = matches.get(canonical_plan(plan["value"]))
+            payer_id = match["claims_payer_id"] if match else None
+            by_payer.setdefault(payer_id, []).append(plan)
+        for payer_id, members in by_payer.items():
+            candidate = dict(group, plan_identifiers=members)
+            if payer_id:
+                for scope in ENVIRONMENTS:
+                    urls = bases[payer_id][scope]
+                    candidate[scope.replace("index_", "plan_")] = {
+                        key: urls[key] for key in (DTR, PAS)
+                    }
+            yield candidate
+
+
 def build_endpoints(doc):
     # Limit the conversion to the reviewed United submission. Do not infer
     # payer-specific routes from a shared brand or a claims payer ID.
@@ -113,8 +162,7 @@ def build_endpoints(doc):
     if prod[P2P] != FLEX:
         raise ValueError("Payer exchange address has changed")
     shared = ("davinci_pdex_provider_directory_endpoint#1.1", "carin_bluebutton_endpoint#2.0")
-    deferred = {"davinci_pdex_provider_endpoint#1.1", "davinci_crd_hook_endpoint#1.1",
-                "davinci_dtr_qpackage_endpoint#1.2", "davinci_pas_submission_endpoint#1.2"}
+    deferred = {PROVIDER, "davinci_crd_hook_endpoint#1.1", DTR, PAS}
     for source, base in ((prod, FLEX), (test, SANDBOX)):
         metadata = {"ndh_meta_fhir_signup_url", "ndh_meta_documentation_url"} if source is prod else set()
         if set(source) != set(shared) | {P2P} | deferred | metadata:
@@ -155,6 +203,11 @@ def build():
     routes = list(routing_ids())
     if len(routes) != 94 or len({r["payer_id"] for r in routes}) != 87:
         raise ValueError("Check workbook routing identifiers and leading zeros")
+    # All 22 submissions currently share these templates. Use one source for
+    # the independent per-ID examples and check each file before grouping plans.
+    (reference,) = (MA / "unitedhealthcare_insurance_company").glob("*.well_known_payer.json")
+    template_doc = json.loads(reference.read_text())
+    bases = reviewed_bases(template_doc, routes)
     markets = mlr_markets()
     with (HERE / "company_sources.csv").open() as f:
         sources = {row["fpi"]: row for row in csv.DictReader(f)}
@@ -187,6 +240,10 @@ def build():
             raise ValueError(f"Review additional payer identifiers in {path}")
         if master["payerContactWebsite"] == PENDING:
             master["payerContactWebsite"] = CONTACT
+        for scope in ENVIRONMENTS:
+            for key in (PROVIDER, DTR, PAS):
+                if doc[scope][key] != template_doc[scope][key]:
+                    raise ValueError(f"Independent routing in {path} needs review")
         build_endpoints(doc)
         before = len(plans)
         for group in doc["plan_groups"]:
@@ -209,7 +266,8 @@ def build():
                                   plan_name=plan["plan_name"], f_plan_id=plan["f_plan_id"],
                                   payer=info["payer"], fpi=fpi, ein=ein,
                                   claims_payer_id_2026=match.get("claims_payer_id", ""),
-                                  optum_fhir_route="unconfirmed"))
+                                  optum_fhir_route="DTR and PAS proposal only" if match else "unconfirmed"))
+        doc["plan_groups"] = list(group_proposals(doc["plan_groups"], claims, bases))
         states = markets.get(ein.replace("-", ""), {})
         payers.append(dict(payer=info["payer"], fpi=fpi, ein=ein, submitted_line=doc["line_of_business"],
                            contracts=" ".join(sorted(contracts)), plans=len(plans) - before,
@@ -230,6 +288,10 @@ def build():
             or len({c for p in payers for c in p["contracts"].split()}) != 60
             or claims.keys() - seen_claims != guide_only):
         raise ValueError("Source population changed. Review the United submission before rebuilding.")
+    examples = REVIEW / "by_payer_id"
+    examples.mkdir(exist_ok=True)
+    for payer_id, pair in bases.items():
+        (examples / f"{payer_id}.json").write_text(json.dumps(pair, indent=2) + "\n")
     for filename, content in files.items():
         (REVIEW / filename).write_text(content)
     for key, row in claims.items():
@@ -248,10 +310,12 @@ def build():
         "Use [the plan inventory](plan_inventory.csv) for all 925 plans. "
         "The [Florida crosswalk](florida_claims.csv) shows 12 exact claims matches "
         "and four guide-only IDs. A claims match does not establish a FHIR route.\n\n"
-        "The [payer IDs](fhir_payer_ids.csv) retain each worksheet's spelling. "
-        "The review includes only the physical health rows from Optum's service categories. "
-        "Provider Access and prior authorization require a second path value. "
-        "These drafts omit them until United documents a base without a service category. "
+        "The [87726 example](by_payer_id/87726.json) shows both environments. "
+        "The [examples by ID](by_payer_id/) use the [workbook IDs](fhir_payer_ids.csv) "
+        "and substitute lowercase `ph` only in the URL. These are proposals. "
+        "No United-wide payer ID is assumed. Only the 12 matched Florida plans "
+        "have proposed DTR and PAS bases in their plan groups. Confirm routing "
+        "with United before publishing these drafts. "
         "[Read the URL evidence](../../raw_data_sources/optum/README.md).\n"
     )
     print(f"{len(files)} EIN-based payers, {len(ids)} plans, {len(seen_claims)} Florida claims matches")
