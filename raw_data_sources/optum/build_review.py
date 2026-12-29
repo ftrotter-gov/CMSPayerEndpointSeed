@@ -8,6 +8,7 @@ from pathlib import Path
 import re
 import sys
 from urllib.parse import unquote, urlsplit
+from uuid import UUID
 from xml.etree import ElementTree as ET
 import zipfile
 
@@ -26,6 +27,17 @@ FLEX = "https://flex.optum.com/fhir/R4/"
 SANDBOX = "https://test.flex-nonprod.optum.com/fhir/R4/"
 P2P = "davinci_pdex_payer_endpoint#2.1"
 CONTACT = "https://www.uhc.com/contact-us"
+CLAIMS_LIST = (
+    "https://www.uhcprovider.com/content/dam/provider/docs/public/resources/edi/"
+    "Payer-List-UHC-Affiliates-Strategic-Alliances.pdf"
+)
+OPTUM_LINKS = {
+    "ndh_meta_fhir_signup_url": (
+        "https://marketplace.optum.com/products/optum-real-for-medical/"
+        "optum-real-apis-for-medical-providers"
+    ),
+    "ndh_meta_documentation_url": "https://www.uhc.com/legal/interoperability-apis",
+}
 PENDING = "PLACEHOLDER-PENDING-CONFIRMATION"
 
 
@@ -135,23 +147,82 @@ def reviewed_bases(template_doc, rows):
     return results
 
 
-def group_proposals(groups, matches, bases):
-    """For the private exercise only, isolate exact Florida plan matches from other plans."""
-    for group in groups:
-        by_payer = {}
+def group_proposals(doc, matches, bases):
+    """Limit each proposed route to the exact submitted plans in the evidence."""
+    master = doc["identifier"][0]
+    fpi = master["value"]
+    doc["identifier"].insert(1, dict(system=SYSTEM + "ein", value=master["fpi_source_value"],
+                                     is_fpi=False, parent_fpi=fpi))
+    by_payer = {}
+    for group in doc["plan_groups"]:
+        # The original groups repeat the FPI's own search terms. Keep them
+        # only on the FPI (PG-080). Stop if new plan-specific terms appear.
+        if set(group.get("plan_group_string_search_match", [])) - set(master["payer_level_string_search_matches"]):
+            raise ValueError(f"Review additional group search terms for {fpi}")
         for plan in group["plan_identifiers"]:
             match = matches.get(canonical_plan(plan["value"]))
             payer_id = match["claims_payer_id"] if match else None
             by_payer.setdefault(payer_id, []).append(plan)
-        for payer_id, members in by_payer.items():
-            candidate = dict(group, plan_identifiers=members)
+
+    doc["unlisted_plan_endpoint_keys"] = []
+    doc["unlisted_plan_endpoint_keys_sandbox"] = []
+    doc["plan_groups"] = []
+    for payer_id, members in sorted(by_payer.items(), key=lambda item: item[0] is None):
+        group = dict(plan_endpoints={})
+        if payer_id:
+            doc["identifier"].append(dict(
+                system=SYSTEM + "x12_payer_id", value=payer_id, is_fpi=False, parent_fpi=fpi,
+                notes="Claims ID for the matched plans. The FHIR routes are proposals for review.",
+                lookup_url=CLAIMS_LIST,
+            ))
+            for scope in ENVIRONMENTS:
+                group[scope.replace("index_", "plan_")] = bases[payer_id][scope].copy()
+            group["plan_endpoints"].update(OPTUM_LINKS)
+        group["plan_identifiers"] = members
+        doc["plan_groups"].append(group)
+
+
+def check_index(doc, matches, bases):
+    """Check identity, grouping and effective URLs for this submission before writing."""
+    master, *crosswalk = doc["identifier"]
+    fpi = master["value"]
+    if (doc["resourceType"] != "http://hl7.org/fhir/us/fast-ndh/StructureDefinition/NDHPayerWellknownDefinition"
+            or doc["copied_from_url"] is not None or master["system"] != SYSTEM + "fpi"
+            or master["is_fpi"] is not True or not concrete(master["payerContactWebsite"])
+            or not master["payer_level_string_search_matches"] or not doc["plan_groups"]):
+        raise ValueError(f"Check the payer index for {fpi}")
+    for entry in crosswalk:
+        if (entry["is_fpi"] is not False or entry["parent_fpi"] != fpi
+                or not entry["value"] or entry["system"] not in {
+                    SYSTEM + "cms_contract_id", SYSTEM + "ein", SYSTEM + "x12_payer_id"
+                }):
+            raise ValueError(f"Invalid crosswalk for {fpi}")
+
+    production_sets = set()
+    expected_ids = set()
+    for group in doc["plan_groups"]:
+        production = doc["index_endpoints"] | group["plan_endpoints"]
+        signature = tuple(sorted(production.items()))
+        if not group["plan_identifiers"] or signature in production_sets:
+            raise ValueError(f"Empty or duplicate production group in {fpi}")
+        production_sets.add(signature)
+        for plan in group["plan_identifiers"]:
+            if (plan["system"] != SYSTEM + "cms_contract_id/plan/plan_id"
+                    or not plan["plan_name"].strip() or plan["parent_fpi"] != fpi
+                    or str(UUID(plan["f_plan_id"], version=4)) != plan["f_plan_id"]):
+                raise ValueError(f"Check plan identity in {fpi}")
+            evidence = matches.get(canonical_plan(plan["value"]))
+            payer_id = evidence["claims_payer_id"] if evidence else None
             if payer_id:
-                for scope in ENVIRONMENTS:
-                    urls = bases[payer_id][scope]
-                    candidate[scope.replace("index_", "plan_")] = {
-                        key: urls[key] for key in (DTR, PAS)
-                    }
-            yield candidate
+                expected_ids.add(payer_id)
+            for scope in ENVIRONMENTS:
+                effective = doc[scope] | group.get(scope.replace("index_", "plan_"), {})
+                actual = {k: v for k, v in effective.items() if k in (DTR, PAS, PROVIDER)}
+                expected = bases[payer_id][scope] if payer_id else {}
+                if actual != expected or not all(concrete(url) for url in effective.values()):
+                    raise ValueError(f"Unexpected {scope} route for {plan['value']}")
+    if expected_ids != {i["value"] for i in crosswalk if i["system"] == SYSTEM + "x12_payer_id"}:
+        raise ValueError(f"Check claims crosswalk for {fpi}")
 
 
 def build_endpoints(doc):
@@ -176,7 +247,10 @@ def build_endpoints(doc):
             endpoints[f"davinci_pdex_payer_to_payer_{flow}_endpoint#2.1"] = base
         if source is prod:
             # The original submission has two sets of developer links. Use
-            # only the pair for the Flex services retained in these drafts.
+            # the Flex links for shared services and Optum links on matched groups.
+            for key, link in OPTUM_LINKS.items():
+                if link not in source[key]:
+                    raise ValueError(f"Missing source link {link}")
             for key, link in (("ndh_meta_fhir_signup_url", "https://flex.optum.com/portal/homepage"),
                               ("ndh_meta_documentation_url", "https://www.uhc.com/legal/interoperability-apis")):
                 if link not in source[key]:
@@ -198,6 +272,45 @@ def canonical_plan(value):
     return f"{contract}-{int(pbp):03}-{int(segment):03}"
 
 
+def write_review_guide(payers, plans, bases):
+    """Keep the full files easy to find while tracking every unresolved ID."""
+    filenames = {row["fpi"]: row["review_file"] for row in payers}
+    routes = []
+    links = []
+    for payer_id, pair in sorted(bases.items()):
+        matches = [p for p in plans if p["claims_payer_id"] == payer_id]
+        files = sorted({filenames[p["fpi"]] for p in matches})
+        services = " + ".join(label for key, label in (
+            (PROVIDER, "Provider Access"), (DTR, "DTR"), (PAS, "PAS")
+        ) if key in pair["index_endpoints"])
+        routes.append(dict(payer_id=payer_id, services=services,
+                           status="proposed" if matches else "needs plan match",
+                           cms_plans=" ".join(sorted(p["cms_plan"] for p in matches)),
+                           review_files=" ".join(files)))
+        for filename in files:
+            count = sum(filenames[p["fpi"]] == filename for p in matches)
+            links.append(f"| `{payer_id}` | {count} | {services} | [Full payer index]({filename}) |")
+    write_csv(REVIEW / "route_review.csv", routes)
+    (REVIEW / "README.md").write_text(
+        "# United payer indexes for review\n\n"
+        "These are working drafts. The [payer list](payer_markets.csv) identifies all "
+        "22 full Medicare indexes by EIN and FPI. The [plan inventory](plan_inventory.csv) "
+        "retains all 925 submitted plans.\n\n"
+        "## Proposed plan groups\n\n"
+        "Open a full index below. The first plan group contains the proposed URLs. "
+        "Other groups inherit only the shared services. Neither environment has "
+        "default keys for unlisted plans.\n\n"
+        "| Claims ID | Matched plans | Proposed services | Working file |\n"
+        "| --- | ---: | --- | --- |\n" + "\n".join(links) + "\n\n"
+        "The [claims evidence](plan_evidence.csv) links to guides and sample cards. "
+        "Confirm the FHIR routing and plan coverage with United before publication.\n\n"
+        "## Remaining work\n\n"
+        "The [route review](route_review.csv) tracks all 87 IDs, including those that "
+        "still need a payer and plan match. Files in [by_payer_id](by_payer_id/) "
+        "are intermediate URL fragments only. [Read the source notes](../../raw_data_sources/optum/README.md).\n"
+    )
+
+
 def build():
     REVIEW.mkdir(parents=True, exist_ok=True)
     routes = list(routing_ids())
@@ -211,14 +324,19 @@ def build():
     markets = mlr_markets()
     with (HERE / "company_sources.csv").open() as f:
         sources = {row["fpi"]: row for row in csv.DictReader(f)}
-    with (HERE / "florida_claims.csv").open() as f:
-        claims = {row["cms_plan"]: row for row in csv.DictReader(f)}
+    claims = {}
+    for name in ("florida_claims.csv", "sample_cards.csv"):
+        with (HERE / name).open() as f:
+            for row in csv.DictReader(f):
+                if row["cms_plan"] in claims:
+                    raise ValueError(f"Review duplicate evidence for {row['cms_plan']}")
+                claims[row["cms_plan"]] = row
     # An exact overlap is useful for review, never sufficient to assign an API.
     auth_ids = {r["payer_id"] for r in routes if r["section"] == "UnitedHealthcare"}
     if not {r["claims_payer_id"] for r in claims.values()} <= auth_ids:
-        raise ValueError("Florida identifiers no longer overlap the prior authorization list")
+        raise ValueError("Claims identifiers no longer overlap the prior authorization list")
     files, plans, payers, ids, seen_claims = {}, [], [], set(), set()
-    if len(claims) != 16 or len(sources) != 22:
+    if len(claims) != 19 or len(sources) != 22:
         raise ValueError("Check the payer and plan evidence lists")
     for path in sorted(MA.glob("*/*.well_known_payer.json")):
         doc = json.loads(path.read_text())
@@ -260,14 +378,16 @@ def build():
                 match = claims.get(cms, {})
                 if match:
                     if cms in seen_claims or match["fpi"] != fpi:
-                        raise ValueError(f"Unexpected Florida assignment {cms}")
+                        raise ValueError(f"Unexpected claims assignment {cms}")
                     seen_claims.add(cms)
                 plans.append(dict(cms_plan=cms, submitted_value=plan["value"],
                                   plan_name=plan["plan_name"], f_plan_id=plan["f_plan_id"],
                                   payer=info["payer"], fpi=fpi, ein=ein,
-                                  claims_payer_id_2026=match.get("claims_payer_id", ""),
-                                  optum_fhir_route="DTR and PAS proposal only" if match else "unconfirmed"))
-        doc["plan_groups"] = list(group_proposals(doc["plan_groups"], claims, bases))
+                                  claims_payer_id=match.get("claims_payer_id", ""),
+                                  evidence_year=match.get("guide_year", ""),
+                                  optum_fhir_route="proposed" if match else "unconfirmed"))
+        group_proposals(doc, claims, bases)
+        check_index(doc, claims, bases)
         states = markets.get(ein.replace("-", ""), {})
         payers.append(dict(payer=info["payer"], fpi=fpi, ein=ein, submitted_line=doc["line_of_business"],
                            contracts=" ".join(sorted(contracts)), plans=len(plans) - before,
@@ -296,29 +416,16 @@ def build():
         (REVIEW / filename).write_text(content)
     for key, row in claims.items():
         row["in_submission"] = "yes" if key in seen_claims else "no"
-    write_csv(REVIEW / "florida_claims.csv", list(claims.values()))
+    write_csv(REVIEW / "plan_evidence.csv", list(claims.values()))
+    write_csv(REVIEW / "florida_claims.csv", [row for row in claims.values()
+                                             if row["claims_payer_id"] in {"65088", "78857"}])
     write_csv(REVIEW / "plan_inventory.csv", sorted(plans, key=lambda row: row["cms_plan"]))
     write_csv(HERE / "payer_markets.csv", payers)
     write_csv(HERE / "fhir_payer_ids.csv", routes)
     write_csv(REVIEW / "payer_markets.csv", payers)
     write_csv(REVIEW / "fhir_payer_ids.csv", routes)
-    (REVIEW / "README.md").write_text(
-        "# United FHIR review\n\n"
-        "Open [the payer list](payer_markets.csv) to find each file by legal name or FPI. "
-        "All 22 files retain the submitted Medicare scope and EIN-based identities. "
-        "These drafts contain concrete FHIR addresses only.\n\n"
-        "Use [the plan inventory](plan_inventory.csv) for all 925 plans. "
-        "The [Florida crosswalk](florida_claims.csv) shows 12 exact claims matches "
-        "and four guide-only IDs. A claims match does not establish a FHIR route.\n\n"
-        "The [87726 example](by_payer_id/87726.json) shows both environments. "
-        "The [examples by ID](by_payer_id/) use the [workbook IDs](fhir_payer_ids.csv) "
-        "and substitute lowercase `ph` only in the URL. These are proposals. "
-        "No United-wide payer ID is assumed. Only the 12 matched Florida plans "
-        "have proposed DTR and PAS bases in their plan groups. Confirm routing "
-        "with United before publishing these drafts. "
-        "[Read the URL evidence](../../raw_data_sources/optum/README.md).\n"
-    )
-    print(f"{len(files)} EIN-based payers, {len(ids)} plans, {len(seen_claims)} Florida claims matches")
+    write_review_guide(payers, plans, bases)
+    print(f"{len(files)} full payer indexes, {len(ids)} plans, {len(seen_claims)} proposed plan routes")
 
 
 if __name__ == "__main__":

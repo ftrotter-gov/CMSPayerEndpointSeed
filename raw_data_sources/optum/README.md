@@ -1,5 +1,11 @@
 # UnitedHealthcare FHIR addresses by payer and plan
 
+The generator builds 22 local drafts in the
+[well-known payer index format](https://github.com/ftrotter-gov/FederatedPayerIdentifier/blob/main/WellKnownFileFormat.md).
+Start with `working_data/United/README.md` after [rebuilding](#rebuild-the-local-review).
+It links to the full payer files with proposed routes. United still needs to
+confirm which FHIR addresses serve which plans.
+
 [UnitedHealthcare's FHIR documentation](https://www.uhc.com/legal/interoperability-apis) is the starting point.
 The prior authorization link there currently opens Provider Access. Use the
 [direct prior authorization guide](https://developer.optum.com/apis/optumreal-medical/real-prior-authorization/guides/real-prior-authorization-technical-reference#base-urls-and-path-params) for authorization.
@@ -12,7 +18,7 @@ The prior authorization link there currently opens Provider Access. Use the
 | Provider directory | [Public access](https://www.uhc.com/legal/interoperability-apis/patient-access-api#:~:text=https%3A%2F%2Fflex.optum.com%2Ffhirpublic%2FR4%2F) | Keep the public Plan-Net address and the submitted sandbox address. |
 | Exchange with another payer | [UHC payer-to-payer endpoints](https://www.uhc.com/legal/interoperability-apis/payer-to-payer-api#:~:text=UHC%20payer%2Dto%2Dpayer%20endpoints) | Advertise single-member and bulk exchange separately at the same FHIR base. |
 | Provider Access | [Base URL and step 2](https://developer.optum.com/apis/optumreal-medical/real-provider-access/guides/real-provider-access-technical-reference#step1a-token-generation-and-base-url-info) and [member match](https://developer.optum.com/apis/optumreal-medical/real-provider-access/reference/post-oihub-fhirprovideraccess-v1-r4-payerid-lob-group-provider-member-match) | Generate an address for each Provider Access ID. Keep plan assignment separate. |
-| Prior authorization | [Base URLs and path parameters](https://developer.optum.com/apis/optumreal-medical/real-prior-authorization/guides/real-prior-authorization-technical-reference#base-urls-and-path-params), [forms](https://developer.optum.com/apis/optumreal-medical/real-prior-authorization/reference/post-oihub-fhirpriorauth-v1-fhirpa-r4-payerid-lob-questionnaire-questionnaire-package) and [submission](https://developer.optum.com/apis/optumreal-medical/real-prior-authorization/reference/post-oihub-fhirpriorauth-v1-fhirpa-r4-payerid-lob-claim-submit) | Generate DTR and PAS addresses by payer ID. Show proposed routes for the matched Florida plans. |
+| Prior authorization | [Base URLs and path parameters](https://developer.optum.com/apis/optumreal-medical/real-prior-authorization/guides/real-prior-authorization-technical-reference#base-urls-and-path-params), [forms](https://developer.optum.com/apis/optumreal-medical/real-prior-authorization/reference/post-oihub-fhirpriorauth-v1-fhirpa-r4-payerid-lob-questionnaire-questionnaire-package) and [submission](https://developer.optum.com/apis/optumreal-medical/real-prior-authorization/reference/post-oihub-fhirpriorauth-v1-fhirpa-r4-payerid-lob-claim-submit) | Generate DTR and PAS addresses by payer ID. Group proposed addresses by the plans with matching ID evidence. |
 
 ### What the payer ID means
 
@@ -37,18 +43,39 @@ unchanged. For example, the production entries for ID `87726` are
 }
 ```
 
-The generator writes one JSON fragment per ID under
-`working_data/United/by_payer_id/`. Each fragment includes production and
-sandbox values for the worksheet where the ID appears. The Provider Access
-example retains United's original key for comparison. See the
+In the full UnitedHealthcare Insurance Company index, look for the first
+`plan_groups` entry. It pairs the proposed production and sandbox addresses
+with plan `H2385-3-0`. The other 92 plans inherit only the shared addresses.
+The Provider Access example retains United's submitted key for review. See the
 [current PDex catalog mapping](https://github.com/ftrotter-gov/npd_endpoint_types/blob/main/PayerEndpointMigration.md#which-code-to-use)
 for the distinction between individual and bulk access.
 
-These examples assume physical health routing. The ID list alone cannot
-determine which plans use a particular address. The local drafts show
-how a proposed match works for the 12 Florida plans with overlapping IDs.
-Review those assignments with United before using them. Other plans keep
-their shared services without inheriting a guessed payer ID.
+### Which identifiers have plan evidence?
+
+[United's medical claims list](https://www.uhcprovider.com/content/dam/provider/docs/public/resources/edi/Payer-List-UHC-Affiliates-Strategic-Alliances.pdf#page=1)
+includes all four IDs below. The generator matches the contract, plan and
+segment from a card or provider guide to the submitted plan, then verifies
+the owning FPI. The table describes proposed FHIR routes. A claims match
+alone cannot establish FHIR coverage.
+
+| Payer ID | Source | Submitted plans matched | Proposed services |
+| --- | --- | ---: | --- |
+| `87726` | [Indiana PathWays sample card, page 13](https://www.in.gov/medicaid/providers/files/IHCP-Works-2025-UHC-Nursing-Facility.pdf#page=13) | 1 | Provider Access, DTR and PAS |
+| `03432` | [Arizona sample cards, page 2](https://www.uhcprovider.com/content/dam/provider/docs/public/commplan/az/references/AZ-UHCCP-Member-ID-Card-Samples.pdf#page=2) | 2 | DTR and PAS |
+| `65088` | [Preferred Care Partners guide, page 1](https://www.mypreferredprovider.com/media/le0ffu22/y0066_pcp00081_251218_c_2026-pcp-qrg_primary.pdf#page=1) | 9 | DTR and PAS |
+| `78857` | [Preferred Care Network guide, page 1](https://www.mypreferredprovider.com/media/5kvpzppn/y0066_pcn00090_251218_c_2026-pcn-qrg_specialist.pdf#page=1) | 3 | DTR and PAS |
+
+[Sample cards](sample_cards.csv) and [Florida guides](florida_claims.csv)
+record the original evidence and normalized plan numbers. Some plan names
+have changed since the cards were printed. The index retains United's
+submitted plan names, identifiers and UUIDs. The four claims IDs use the
+generic `x12_payer_id` crosswalk because the claims list does not identify
+a specific assigning clearinghouse. Each points to the submitted EIN-based FPI.
+
+`route_review.csv` tracks all 87 displayed identifiers. The other 83 await a
+plan match. The files under `by_payer_id/` are intermediate URL fragments
+for checking the path substitutions. A new workbook ID alone does not
+establish a new legal entity, line of business or FPI.
 
 ### Shared addresses
 
@@ -63,9 +90,10 @@ The guide supplies the sandbox host for `https://test.flex-nonprod.optum.com/fhi
 
 The drafts retain the Flex developer links and use [United's general contact page](https://www.uhc.com/contact-us)
 where the submission had a missing payer website. Missing plan websites
-are omitted. Shared addresses apply only within the submitted plan scope.
-If a confirmed address varies by plan, assign it to the corresponding
-plan group. Keep one file per payer for this review.
+are omitted. The shared endpoints apply to listed plans. Proposed routes
+and the Optum signup link appear only in the relevant plan groups. Both
+unlisted plan key lists are empty. Search terms shared with the payer
+remain on the FPI.
 
 ## Identifiers and business lines
 
@@ -85,16 +113,9 @@ plan group. Keep one file per payer for this review.
   disclosures and the specific Medicaid evidence by legal name. A blank
   means no evidence in the reviewed sources. A historical filing or an
   award notice does not confirm current coverage or API routing.
-- [Florida plan evidence](florida_claims.csv) comes from page 1 of the 2026
-  [Preferred Care Partners](https://www.mypreferredprovider.com/media/le0ffu22/y0066_pcp00081_251218_c_2026-pcp-qrg_primary.pdf) and
-  [Preferred Care Network](https://www.mypreferredprovider.com/media/5kvpzppn/y0066_pcn00090_251218_c_2026-pcn-qrg_specialist.pdf) guides.
-  Of 16 distinct contract, plan and segment combinations, 12 match
-  the submission. The remaining four are `H1045-064-000`, `H5420-006-000`,
-  `H5420-015-000` and `H5420-016-000`. The guides associate claims IDs
-  `65088` and `78857` with the respective groups. Their presence in the
-  prior authorization ID list is a lead for verification. The generator
-  keeps these proposed addresses in separate plan groups so the other
-  plans on the same contract do not inherit them.
+- Four plan numbers from the Florida guides fall outside the submission.
+  They remain in the evidence table only (`H1045-064-000`, `H5420-006-000`,
+  `H5420-015-000` and `H5420-016-000`).
 
 ## Rebuild the local review
 
