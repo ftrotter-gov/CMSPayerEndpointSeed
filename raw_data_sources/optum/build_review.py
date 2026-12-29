@@ -1,5 +1,6 @@
 """Rebuild United's local review files from its EIN-based submission and public sources."""
 
+from collections import namedtuple
 import csv
 import hashlib
 import io
@@ -311,8 +312,11 @@ def write_review_guide(payers, plans, bases):
     )
 
 
-def build():
-    REVIEW.mkdir(parents=True, exist_ok=True)
+Review = namedtuple("Review", "files bases plans payers claims seen_claims routes")
+
+
+def assemble_review():
+    """Check the source population and build the conservative review in memory."""
     routes = list(routing_ids())
     if len(routes) != 94 or len({r["payer_id"] for r in routes}) != 87:
         raise ValueError("Check workbook routing identifiers and leading zeros")
@@ -408,6 +412,12 @@ def build():
             or len({c for p in payers for c in p["contracts"].split()}) != 60
             or claims.keys() - seen_claims != guide_only):
         raise ValueError("Source population changed. Review the United submission before rebuilding.")
+    return Review(files, bases, plans, payers, claims, seen_claims, routes)
+
+
+def build():
+    files, bases, plans, payers, claims, seen_claims, routes = assemble_review()
+    REVIEW.mkdir(parents=True, exist_ok=True)
     examples = REVIEW / "by_payer_id"
     examples.mkdir(exist_ok=True)
     for payer_id, pair in bases.items():
@@ -425,7 +435,7 @@ def build():
     write_csv(REVIEW / "payer_markets.csv", payers)
     write_csv(REVIEW / "fhir_payer_ids.csv", routes)
     write_review_guide(payers, plans, bases)
-    print(f"{len(files)} full payer indexes, {len(ids)} plans, {len(seen_claims)} proposed plan routes")
+    print(f"{len(files)} full payer indexes, {len(plans)} plans, {len(seen_claims)} proposed plan routes")
 
 
 if __name__ == "__main__":
