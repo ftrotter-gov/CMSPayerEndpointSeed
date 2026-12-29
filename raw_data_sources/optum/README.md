@@ -1,0 +1,112 @@
+# UnitedHealthcare FHIR addresses by payer and plan
+
+[UnitedHealthcare's FHIR documentation](https://www.uhc.com/legal/interoperability-apis) is the starting point.
+The prior authorization link there currently opens Provider Access. Use the
+[direct prior authorization guide](https://developer.optum.com/apis/optumreal-medical/real-prior-authorization/guides/real-prior-authorization-technical-reference#base-urls-and-path-params) for authorization.
+
+## Which address does a client use?
+
+| Service | Where to read the instructions | Treatment in the local review files |
+| --- | --- | --- |
+| Patient access | [Patient Access and Provider Directory](https://www.uhc.com/legal/interoperability-apis/patient-access-api) | Keep United's submitted CARIN Blue Button base. |
+| Provider directory | [Public access](https://www.uhc.com/legal/interoperability-apis/patient-access-api#:~:text=https%3A%2F%2Fflex.optum.com%2Ffhirpublic%2FR4%2F) | Keep the public Plan-Net address and the submitted sandbox address. |
+| Exchange with another payer | [UHC payer-to-payer endpoints](https://www.uhc.com/legal/interoperability-apis/payer-to-payer-api#:~:text=UHC%20payer%2Dto%2Dpayer%20endpoints) | Advertise single-member and bulk exchange separately at the same FHIR base. |
+| Provider Access | [Base URL and step 2](https://developer.optum.com/apis/optumreal-medical/real-provider-access/guides/real-provider-access-technical-reference#step1a-token-generation-and-base-url-info) and [member match](https://developer.optum.com/apis/optumreal-medical/real-provider-access/reference/post-oihub-fhirprovideraccess-v1-r4-payerid-lob-group-provider-member-match) | Hold until the plan, payer ID and second path value are confirmed. |
+| Prior authorization | [Base URLs and path parameters](https://developer.optum.com/apis/optumreal-medical/real-prior-authorization/guides/real-prior-authorization-technical-reference#base-urls-and-path-params), [forms](https://developer.optum.com/apis/optumreal-medical/real-prior-authorization/reference/post-oihub-fhirpriorauth-v1-fhirpa-r4-payerid-lob-questionnaire-questionnaire-package) and [submission](https://developer.optum.com/apis/optumreal-medical/real-prior-authorization/reference/post-oihub-fhirpriorauth-v1-fhirpa-r4-payerid-lob-claim-submit) | Hold until the payer confirms the applicable plan and path values. |
+
+### What the payer ID means
+
+Both Optum guides point to [supported payer IDs](https://developer.optum.com/guides/optumreal-medical/supported-payer-ids-by-api-capability).
+The payer ID goes in the first slot after `R4/`. The next slot is `lob`.
+The API's payer ID is distinct from the EIN, FPI and CMS contract number.
+The directory's insurance market, such as Medicare Advantage, does not
+establish the value of `lob`. Optum uses `bh` for behavioral health.
+See rows 26 and 27 in the **Real_Prior Auth API** worksheet of the
+[payer list](https://dev.documents.real-payer-np.optum.com/Optum%20Real%20Payer%20List%20by%20API.xlsx).
+
+For example, using the parameters in the published [Provider Access OpenAPI definition](https://developer.optum.com/api/spec/optumreal-medical/real-provider-access/download)
+and [Prior Authorization OpenAPI definition](https://developer.optum.com/api/spec/optumreal-medical/real-prior-authorization/download)
+gives these **sandbox operation examples**. The review files do not assign
+these examples to any plan.
+
+```text
+POST https://sandbox-apigw.optum.com/oihub/fhirprovideraccess/v1/R4/87726/bh/Group/$provider-member-match
+POST https://sandbox-apigw.optum.com/oihub/fhirpriorauth/v1/fhirpa/R4/87726/bh/Questionnaire/$questionnaire-package
+POST https://sandbox-apigw.optum.com/oihub/fhirpriorauth/v1/fhirpa/R4/87726/bh/Claim/$submit
+```
+
+For these examples, the FHIR base ends at the slash after `bh`.
+The client appends the operation. Step 2 of the Provider Access guide says
+“LOB as LOB” for UHC. Its example instead supplies `bh`. The prior
+authorization guide describes the second parameter for non-UHC payers
+without giving a UHC default. Neither source identifies the right pair
+for a particular United plan. Confirm the production and sandbox FHIR
+bases for each service and plan group with United before assigning them.
+No requests to member services are needed to review these advertisements.
+
+### Shared addresses
+
+United's [submission](https://github.com/ftrotter-gov/CMSPayerEndpointSeed/commit/2eb12d32cef60cebcbf88c3262a51c519b8a1130)
+already separates 22 payers. Each file retains its EIN-based FPI, CMS contracts,
+plan identifiers and plan UUIDs. The [payer exchange guide](https://www.uhc.com/legal/interoperability-apis/payer-to-payer-api)
+lists patient matching and patient export, plus group matching and Da Vinci
+export. The drafts split the submitted PDex 2.1 payer key into the two
+[current service keys](https://github.com/ftrotter-gov/npd_endpoint_types/blob/main/endpoint_types.json#L52-L61).
+Both use the submitted production address `https://flex.optum.com/fhir/R4/`.
+The guide supplies the sandbox host for `https://test.flex-nonprod.optum.com/fhir/R4/`.
+
+The drafts retain the Flex developer links and use [United's general contact page](https://www.uhc.com/contact-us)
+where the submission had a missing payer website. Missing plan websites
+are omitted. Shared addresses apply only within the submitted plan scope.
+If a confirmed address varies by plan, assign it to the corresponding
+plan group. Keep one file per payer for this review.
+
+## Identifiers and business lines
+
+- [FHIR payer IDs](fhir_payer_ids.csv) records the ID, label and source row
+  from the two relevant tabs of [Optum's workbook](https://dev.documents.real-payer-np.optum.com/Optum%20Real%20Payer%20List%20by%20API.xlsx), version 10.
+  The Prior Auth tab contains 15 United and 8 Optum rows. Provider Access
+  contains 77 rows. The 100 entries have 93 distinct displayed ID strings.
+  Import the ID column as text. Excel displays Oxford as `06111` on one
+  sheet and `6111` on the other. No aliases are collapsed. These rows
+  supply identifiers only.
+- [Payer markets](payer_markets.csv) lists each master FPI, EIN, submitted
+  scope, contracts and plan count. The 2024 columns list states with positive
+  annual individual, small-group or large-group member months in the
+  [CMS medical loss ratio data](https://www.cms.gov/marketplace/resources/data/medical-loss-ratio-data-systems-resources), matched by EIN.
+  [Company sources](company_sources.csv) records separate Marketplace
+  disclosures and the specific Medicaid evidence by legal name. A blank
+  means no evidence in the reviewed sources. A historical filing or an
+  award notice does not confirm current coverage or API routing.
+- [Florida plan evidence](florida_claims.csv) comes from page 1 of the 2026
+  [Preferred Care Partners](https://www.mypreferredprovider.com/media/le0ffu22/y0066_pcp00081_251218_c_2026-pcp-qrg_primary.pdf) and
+  [Preferred Care Network](https://www.mypreferredprovider.com/media/5kvpzppn/y0066_pcn00090_251218_c_2026-pcn-qrg_specialist.pdf) guides.
+  Of 16 distinct contract, plan and segment combinations, 12 match
+  the submission. The remaining four are `H1045-064-000`, `H5420-006-000`,
+  `H5420-015-000` and `H5420-016-000`. The guides associate claims IDs
+  `65088` and `78857` with the respective groups. Their presence in the
+  prior authorization ID list is a lead for verification. It grants no
+  additional FHIR capabilities to those plans.
+
+## Rebuild the local review
+
+Run from the repository root with Python 3.10 or later. The script checks
+the source file hashes before reading the data. It regenerates the two
+derived CSVs here and writes the separate JSON drafts and complete plan
+inventory under the ignored `working_data/United/` folder. It leaves
+`payer_index_files/` untouched.
+
+```bash
+mkdir -p working_data
+curl -fLsS 'https://dev.documents.real-payer-np.optum.com/Optum%20Real%20Payer%20List%20by%20API.xlsx' \
+  -o 'working_data/Optum Real Payer List by API.xlsx'
+curl -fLsS 'https://www.cms.gov/files/zip/mlr-public-use-file-2024.zip' \
+  -o working_data/cms-mlr-2024.zip
+FPI_REFERENCE_DATA_DIR="$PWD/../FederatedPayerIdentifier/reference_data" \
+  python3 raw_data_sources/optum/build_review.py
+```
+
+The command uses the adjacent [FPI reference data](https://github.com/ftrotter-gov/FederatedPayerIdentifier/tree/beb1c5b84917f09d30b9b198947f572ed2aa3ef5/reference_data).
+If the workbook changes, review its sheet order, cell formats and payer
+ID rows before updating the hash. The checks cover all 22 FPIs, 60 contracts
+and 925 submitted plans.

@@ -1,0 +1,101 @@
+sheet,section,row,payer_id,workbook_label
+Real_Prior Auth API,UnitedHealthcare,6,87726,UnitedHealthcare
+Real_Prior Auth API,UnitedHealthcare,7,25463,Surest (formerly Bind)
+Real_Prior Auth API,UnitedHealthcare,8,37602,UnitedHealthOne / Golden Rule
+Real_Prior Auth API,UnitedHealthcare,9,65088,Preferred Care Partners / FL
+Real_Prior Auth API,UnitedHealthcare,10,76342,Health Plan of Nevada / Sierra Health and Life
+Real_Prior Auth API,UnitedHealthcare,11,78857,Preferred Care Network
+Real_Prior Auth API,UnitedHealthcare,12,81400,UnitedHealthcare / All Savers Insurance
+Real_Prior Auth API,UnitedHealthcare,13,86047,"UnitedHealthcare Community Plan / NJ (formerly AmeriChoice NJ Medicaid, NJ Family Care, NJ Personal Care Plus)"
+Real_Prior Auth API,UnitedHealthcare,14,86050,UnitedHealthcare Community Plan / MO
+Real_Prior Auth API,UnitedHealthcare,15,95123,UnitedHealthcare Neighborhood Health Partnership
+Real_Prior Auth API,UnitedHealthcare,16,95378,"UnitedHealthcare Community Plan / TN (formerly AmeriChoice TN: TennCare, Secure Plus Complete)"
+Real_Prior Auth API,UnitedHealthcare,17,95467,UnitedHealthcare Community Plan / MI (formerly Great Lakes Health Plan) / UnitedHealthcare Community Plan / UT
+Real_Prior Auth API,UnitedHealthcare,18,96385,UnitedHealthcare Community Plan / KS - KanCare
+Real_Prior Auth API,UnitedHealthcare,19,06111,UnitedHealthCare / Oxford
+Real_Prior Auth API,UnitedHealthcare,20,03432,"UnitedHealthcare Community Plan / AZ, Long Term Care, Children's Rehabilitative Services (CRS)"
+Real_Prior Auth API,Optum line of business,26,99990,Optum Behavioral Health - Direct
+Real_Prior Auth API,Optum line of business,27,90000,Optum Behavioral Health - Delegated
+Real_Prior Auth API,Optum line of business,28,99991,Optum Physical Health - Direct
+Real_Prior Auth API,Optum line of business,29,90001,Optum Physical Health - Delegated
+Real_Prior Auth API,Optum line of business,30,90002,Optum Care Transitions - Delegated
+Real_Prior Auth API,Optum line of business,31,90003,Optum Radiation Oncology - Delegated
+Real_Prior Auth API,Optum line of business,32,90004,Optum Care - Delegated
+Real_Prior Auth API,Optum line of business,33,90005,"Optum Spine, Pain and Joint- Delegated"
+Real_Provider Access API,Provider Access,3,87726,UnitedHealthcare
+Real_Provider Access API,Provider Access,4,3429,UnitedHealthcare
+Real_Provider Access API,Provider Access,5,3550,UnitedHealthcare
+Real_Provider Access API,Provider Access,6,UHC,UnitedHealthcare
+Real_Provider Access API,Provider Access,7,81400,UnitedHealthcare / All Savers Insurance
+Real_Provider Access API,Provider Access,8,1941,UnitedHealthcare / All Savers Insurance
+Real_Provider Access API,Provider Access,9,7481,UnitedHealthcare / All Savers Insurance
+Real_Provider Access API,Provider Access,10,AMMEDS,UnitedHealthcare / All Savers Insurance
+Real_Provider Access API,Provider Access,11,6111,UnitedHealthcare / Oxford Health Plans
+Real_Provider Access API,Provider Access,12,6485,UnitedHealthcare / Oxford Health Plans
+Real_Provider Access API,Provider Access,13,6549,UnitedHealthcare / Oxford Health Plans
+Real_Provider Access API,Provider Access,14,OXFORD,UnitedHealthcare / Oxford Health Plans
+Real_Provider Access API,Provider Access,15,72126,UnitedHealthcare / Peoples Health
+Real_Provider Access API,Provider Access,16,PEOPLE,UnitedHealthcare / Peoples Health
+Real_Provider Access API,Provider Access,17,6889,UnitedHealthcare Community Plan
+Real_Provider Access API,Provider Access,18,6890,UnitedHealthcare Community Plan
+Real_Provider Access API,Provider Access,19,6891,UnitedHealthcare Community Plan
+Real_Provider Access API,Provider Access,20,6892,UnitedHealthcare Community Plan
+Real_Provider Access API,Provider Access,21,6893,UnitedHealthcare Community Plan
+Real_Provider Access API,Provider Access,22,6895,UnitedHealthcare Community Plan
+Real_Provider Access API,Provider Access,23,1585,UnitedHealthcare Community Plan / Arizona
+Real_Provider Access API,Provider Access,24,3432,UnitedHealthcare Community Plan / Arizona
+Real_Provider Access API,Provider Access,25,86047,UnitedHealthcare Community Plan / New Jersey Medicaid
+Real_Provider Access API,Provider Access,26,7734,UnitedHealthcare Community Plan of Iowa
+Real_Provider Access API,Provider Access,27,96385,UnitedHealthcare Community Plan of Kansas
+Real_Provider Access API,Provider Access,28,5646,UnitedHealthcare Community Plan of Kansas
+Real_Provider Access API,Provider Access,29,6283,UnitedHealthcare Community Plan of Kansas
+Real_Provider Access API,Provider Access,30,95467,UnitedHealthcare Community Plan of Michigan
+Real_Provider Access API,Provider Access,31,1886,UnitedHealthcare Community Plan of Michigan
+Real_Provider Access API,Provider Access,32,8577,UnitedHealthcare Community Plan of Michigan
+Real_Provider Access API,Provider Access,33,86050,UnitedHealthcare Community Plan of Missouri
+Real_Provider Access API,Provider Access,34,1227,UnitedHealthcare Community Plan of Missouri
+Real_Provider Access API,Provider Access,35,4527,UnitedHealthcare Community Plan of Missouri
+Real_Provider Access API,Provider Access,36,UFNEP,UnitedHealthcare Community Plan of Nebraska
+Real_Provider Access API,Provider Access,37,2806,UnitedHealthcare Community Plan of New Jersey Medicaid
+Real_Provider Access API,Provider Access,38,7510,UnitedHealthcare Community Plan of New Jersey Medicaid
+Real_Provider Access API,Provider Access,39,NYU01,UnitedHealthcare Community Plan of New York and Upstate
+Real_Provider Access API,Provider Access,40,95378,UnitedHealthcare Community Plan of Tennessee
+Real_Provider Access API,Provider Access,41,4523,UnitedHealthcare Community Plan of Tennessee
+Real_Provider Access API,Provider Access,42,6442,UnitedHealthcare Community Plan of Tennessee
+Real_Provider Access API,Provider Access,43,JDHS,UnitedHealthcare Community Plan of Tennessee
+Real_Provider Access API,Provider Access,44,TEX01,UnitedHealthcare Community Plan of Texas
+Real_Provider Access API,Provider Access,45,WID01,UnitedHealthcare Community Plan of Wisconsin
+Real_Provider Access API,Provider Access,46,25175,UnitedHealthcare Facets Pittsburgh - Community and State
+Real_Provider Access API,Provider Access,47,4567,UnitedHealthcare Medicaid
+Real_Provider Access API,Provider Access,48,87748,UnitedHealthcare New Mexico Medicaid
+Real_Provider Access API,Provider Access,49,1856,UnitedHealthcare New Mexico Medicaid
+Real_Provider Access API,Provider Access,50,2690,UnitedHealthcare New Mexico Medicaid
+Real_Provider Access API,Provider Access,51,88337,UnitedHealthcare Ohio Medicaid
+Real_Provider Access API,Provider Access,52,7074,UnitedHealthcare Ohio Medicaid
+Real_Provider Access API,Provider Access,53,9465,UnitedHealthcare Ohio Medicaid
+Real_Provider Access API,Provider Access,54,83572,UnitedHealthcare Ohio Medicaid Vision
+Real_Provider Access API,Provider Access,55,7093,UnitedHealthcare Ohio Medicaid Vision
+Real_Provider Access API,Provider Access,56,9706,UnitedHealthcare Ohio Medicaid Vision
+Real_Provider Access API,Provider Access,57,8357V,UnitedHealthcare Ohio Medicaid Vision
+Real_Provider Access API,Provider Access,58,UHSEC,UnitedHealthcare Secure Horizons Medicare Supplemental
+Real_Provider Access API,Provider Access,59,39026,UnitedHealthcare Shared Services
+Real_Provider Access API,Provider Access,60,UNHIS,UnitedHealthcare Shared Services
+Real_Provider Access API,Provider Access,61,74227,UnitedHealthcare Student Resources
+Real_Provider Access API,Provider Access,62,4593,UnitedHealthcare Student Resources
+Real_Provider Access API,Provider Access,63,6465,UnitedHealthcare Student Resources
+Real_Provider Access API,Provider Access,64,STDNT,UnitedHealthcare Student Resources
+Real_Provider Access API,Provider Access,65,773,UnitedHealthcare Vision
+Real_Provider Access API,Provider Access,66,5891,UnitedHealthcare Vision
+Real_Provider Access API,Provider Access,67,95958,UnitedHealthcare West
+Real_Provider Access API,Provider Access,68,95959,UnitedHealthcare West
+Real_Provider Access API,Provider Access,69,2740,UnitedHealthcare West - Pacificare of California
+Real_Provider Access API,Provider Access,70,2741,UnitedHealthcare West - Pacificare of Oregon
+Real_Provider Access API,Provider Access,71,5468,UnitedHealthcare West - Pacificare of Washington
+Real_Provider Access API,Provider Access,72,8956,UnitedHealthcare West / Encounters
+Real_Provider Access API,Provider Access,73,3215,JVHL UnitedHealthcare (Non-Golden Rule)
+Real_Provider Access API,Provider Access,74,4996,JVHL UnitedHealthcare (Non-Golden Rule)
+Real_Provider Access API,Provider Access,75,JVHJ5,JVHL UnitedHealthcare (Non-Golden Rule)
+Real_Provider Access API,Provider Access,76,3216,JVHL UnitedHealthcare Community Plan (GLHP)
+Real_Provider Access API,Provider Access,77,4987,JVHL UnitedHealthcare Community Plan (GLHP)
+Real_Provider Access API,Provider Access,78,JVHJR,JVHL UnitedHealthcare Community Plan (GLHP)
+Real_Provider Access API,Provider Access,79,36273,AARP Medicare Supplement Plans insured by UnitedHealthcare Insurance Company
