@@ -20,29 +20,18 @@ Both Optum guides point to [supported payer IDs](https://developer.optum.com/gui
 The payer ID goes in the first slot after `R4/`. The next slot is `lob`.
 The API's payer ID is distinct from the EIN, FPI and CMS contract number.
 The directory's insurance market, such as Medicare Advantage, does not
-establish the value of `lob`. Optum uses `bh` for behavioral health.
-See rows 26 and 27 in the **Real_Prior Auth API** worksheet of the
-[payer list](https://dev.documents.real-payer-np.optum.com/Optum%20Real%20Payer%20List%20by%20API.xlsx).
+establish the value of `lob`.
 
-For example, using the parameters in the published [Provider Access OpenAPI definition](https://developer.optum.com/api/spec/optumreal-medical/real-provider-access/download)
-and [Prior Authorization OpenAPI definition](https://developer.optum.com/api/spec/optumreal-medical/real-prior-authorization/download)
-gives these **sandbox operation examples**. The review files do not assign
-these examples to any plan.
+The [Provider Access specification](https://developer.optum.com/api/spec/optumreal-medical/real-provider-access/download)
+and [Prior Authorization specification](https://developer.optum.com/api/spec/optumreal-medical/real-prior-authorization/download)
+require both path values. Neither documents a payer-ID-only route. Removing
+the second value would change the published path. These drafts omit those
+services until United supplies a concrete base address for the plan that
+works without a service category in the URL.
 
-```text
-POST https://sandbox-apigw.optum.com/oihub/fhirprovideraccess/v1/R4/87726/bh/Group/$provider-member-match
-POST https://sandbox-apigw.optum.com/oihub/fhirpriorauth/v1/fhirpa/R4/87726/bh/Questionnaire/$questionnaire-package
-POST https://sandbox-apigw.optum.com/oihub/fhirpriorauth/v1/fhirpa/R4/87726/bh/Claim/$submit
-```
-
-For these examples, the FHIR base ends at the slash after `bh`.
-The client appends the operation. Step 2 of the Provider Access guide says
-“LOB as LOB” for UHC. Its example instead supplies `bh`. The prior
-authorization guide describes the second parameter for non-UHC payers
-without giving a UHC default. Neither source identifies the right pair
-for a particular United plan. Confirm the production and sandbox FHIR
-bases for each service and plan group with United before assigning them.
-No requests to member services are needed to review these advertisements.
+The [well-known key grammar](https://github.com/ftrotter-gov/FederatedPayerIdentifier/blob/main/FederatedPayerIdentifierSpecification.md#82-key-grammar)
+keeps the protocol version and optional profile distinct. The drafts use
+the existing keys without an extra service suffix.
 
 ### Shared addresses
 
@@ -65,8 +54,9 @@ plan group. Keep one file per payer for this review.
 
 - [FHIR payer IDs](fhir_payer_ids.csv) records the ID, label and source row
   from the two relevant tabs of [Optum's workbook](https://dev.documents.real-payer-np.optum.com/Optum%20Real%20Payer%20List%20by%20API.xlsx), version 10.
-  The Prior Auth tab contains 15 United and 8 Optum rows. Provider Access
-  contains 77 rows. The 100 entries have 93 distinct displayed ID strings.
+  This review includes the 15 United IDs and the two physical health IDs
+  from Prior Auth, plus the 77 Provider Access rows. The selected 94 rows
+  contain 87 distinct displayed ID strings.
   Import the ID column as text. Excel displays Oxford as `06111` on one
   sheet and `6111` on the other. No aliases are collapsed. These rows
   supply identifiers only.

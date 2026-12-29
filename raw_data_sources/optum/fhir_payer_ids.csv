@@ -14,14 +14,8 @@ Real_Prior Auth API,UnitedHealthcare,17,95467,UnitedHealthcare Community Plan / 
 Real_Prior Auth API,UnitedHealthcare,18,96385,UnitedHealthcare Community Plan / KS - KanCare
 Real_Prior Auth API,UnitedHealthcare,19,06111,UnitedHealthCare / Oxford
 Real_Prior Auth API,UnitedHealthcare,20,03432,"UnitedHealthcare Community Plan / AZ, Long Term Care, Children's Rehabilitative Services (CRS)"
-Real_Prior Auth API,Optum line of business,26,99990,Optum Behavioral Health - Direct
-Real_Prior Auth API,Optum line of business,27,90000,Optum Behavioral Health - Delegated
 Real_Prior Auth API,Optum line of business,28,99991,Optum Physical Health - Direct
 Real_Prior Auth API,Optum line of business,29,90001,Optum Physical Health - Delegated
-Real_Prior Auth API,Optum line of business,30,90002,Optum Care Transitions - Delegated
-Real_Prior Auth API,Optum line of business,31,90003,Optum Radiation Oncology - Delegated
-Real_Prior Auth API,Optum line of business,32,90004,Optum Care - Delegated
-Real_Prior Auth API,Optum line of business,33,90005,"Optum Spine, Pain and Joint- Delegated"
 Real_Provider Access API,Provider Access,3,87726,UnitedHealthcare
 Real_Provider Access API,Provider Access,4,3429,UnitedHealthcare
 Real_Provider Access API,Provider Access,5,3550,UnitedHealthcare

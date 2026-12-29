@@ -79,7 +79,8 @@ def routing_ids():
         sheets = xml("workbook").find("{*}sheets")
         for idx, section, start, stop in (
             (3, "UnitedHealthcare", 6, 20),
-            (3, "Optum line of business", 26, 33),
+            # Only the direct and delegated physical health IDs belong in this review.
+            (3, "Optum line of business", 28, 29),
             (4, "Provider Access", 3, 79),
         ):
             sheet = xml(f"worksheets/sheet{idx}")
@@ -135,6 +136,11 @@ def build_endpoints(doc):
                 endpoints[key] = link
         if not all(concrete(value) for value in endpoints.values()):
             raise ValueError("Unresolved service URL")
+        for key, value in endpoints.items():
+            if not key.startswith("ndh_meta_") and urlsplit(value).path not in {
+                "/fhir/R4/", "/fhir/sandbox/R4/", "/fhirpublic/R4/"
+            }:
+                raise ValueError(f"Review unexpected service path for {key}")
         source.clear()
         source.update(endpoints)
 
@@ -147,7 +153,7 @@ def canonical_plan(value):
 def build():
     REVIEW.mkdir(parents=True, exist_ok=True)
     routes = list(routing_ids())
-    if len(routes) != 100 or len({r["payer_id"] for r in routes}) != 93:
+    if len(routes) != 94 or len({r["payer_id"] for r in routes}) != 87:
         raise ValueError("Check workbook routing identifiers and leading zeros")
     markets = mlr_markets()
     with (HERE / "company_sources.csv").open() as f:
@@ -242,9 +248,10 @@ def build():
         "Use [the plan inventory](plan_inventory.csv) for all 925 plans. "
         "The [Florida crosswalk](florida_claims.csv) shows 12 exact claims matches "
         "and four guide-only IDs. A claims match does not establish a FHIR route.\n\n"
-        "The [payer IDs](fhir_payer_ids.csv) preserve each worksheet's spelling. "
-        "Provider Access and prior authorization are pending confirmation of the "
-        "payer ID and service path for each applicable plan. "
+        "The [payer IDs](fhir_payer_ids.csv) retain each worksheet's spelling. "
+        "The review includes only the physical health rows from Optum's service categories. "
+        "Provider Access and prior authorization require a second path value. "
+        "These drafts omit them until United documents a base without a service category. "
         "[Read the URL evidence](../../raw_data_sources/optum/README.md).\n"
     )
     print(f"{len(files)} EIN-based payers, {len(ids)} plans, {len(seen_claims)} Florida claims matches")
