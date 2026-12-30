@@ -16,7 +16,10 @@
 
 | Key | Value |
 |-----|-------|
-| davinci_pdex_provider_directory_endpoint#1.1 | https://api.zinghealthfhir.com/r4/public/ |
+| davinci_crd_hook_endpoint | https://gateway.1up.health/v1/1uphealth-core-prod/crd-prod/zing/default/cds-services |
+| davinci_dtr_qpackage_endpoint | https://gateway.1up.health/v1/1uphealth-core-prod/dtr-prod/zing/default/fhir |
+| davinci_pas_submission_endpoint | https://gateway.1up.health/v1/1uphealth-core-prod/pas-prod/zing/default/fhir |
+| davinci_pdex_provider_directory_endpoint#1.1 | https://api.zinghealthfhir.com/r4/public/Practitioner |
 | davinci_pdex_provider_directory_endpoint_all_at_once#1.1 | https://gateway.1up.health/v1/zing/r4/public/mpf/H4624-CY2027/index.json |
 
 **Plans (27):**
@@ -57,7 +60,10 @@
 
 | Key | Value |
 |-----|-------|
-| davinci_pdex_provider_directory_endpoint#1.1 | https://api.zinghealthfhir.com/r4/public/ |
+| davinci_crd_hook_endpoint | https://gateway.1up.health/v1/1uphealth-core-prod/crd-prod/zing/default/cds-services |
+| davinci_dtr_qpackage_endpoint | https://gateway.1up.health/v1/1uphealth-core-prod/dtr-prod/zing/default/fhir |
+| davinci_pas_submission_endpoint | https://gateway.1up.health/v1/1uphealth-core-prod/pas-prod/zing/default/fhir |
+| davinci_pdex_provider_directory_endpoint#1.1 | https://api.zinghealthfhir.com/r4/public/Practitioner |
 | davinci_pdex_provider_directory_endpoint_all_at_once#1.1 | https://gateway.1up.health/v1/zing/r4/public/mpf/H6876-CY2027/index.json |
 
 **Plans (6):**

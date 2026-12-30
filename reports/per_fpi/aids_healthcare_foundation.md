@@ -16,7 +16,8 @@
 
 | Key | Value |
 |-----|-------|
-| davinci_pdex_provider_directory_endpoint#1.1 | https://url.us.m.mimecastprotect.com/s/poWxCXDw2ruNxV8ZuDikfWDtoF?domain=api.ahffhir.com |
+| carin_bluebutton_endpoint | https://api.ahffhir.com/r4 |
+| davinci_pdex_provider_directory_endpoint | https://api.ahffhir.com/r4/public/Practitioner |
 | davinci_pdex_provider_directory_endpoint_all_at_once#1.1 | https://gateway.1up.health/v1/ahf/r4/public/mpf/H5852-CY2027/index.json |
 
 **Plans (1):**

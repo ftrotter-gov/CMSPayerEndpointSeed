@@ -12,7 +12,12 @@
 
 ### Plan Group 1 of 2
 
-**Endpoints:** _(none specified)_
+**Endpoints:**
+
+| Key | Value |
+|-----|-------|
+| carin_bluebutton_endpoint | https://api.networkhealthfhir.com/r4 |
+| davinci_pdex_provider_directory_endpoint | https://api.networkhealthfhir.com/r4/public/Practitioner |
 
 **Plans (4):**
 
@@ -29,8 +34,9 @@
 
 | Key | Value |
 |-----|-------|
+| carin_bluebutton_endpoint | https://api.networkhealthfhir.com/r4 |
 | cms_provider_directory_machine_readable_format_endpoint | https://data.networkhealth.com/plan-finder-mrf/mrf_index_h5215.json |
-| davinci_pdex_provider_directory_endpoint#1.1 | https://data.networkhealth.com/plan-finder/h5215_index.json |
+| davinci_pdex_provider_directory_endpoint | https://api.networkhealthfhir.com/r4/public/Practitioner |
 
 **Plans (13):**
 

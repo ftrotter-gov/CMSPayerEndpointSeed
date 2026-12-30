@@ -40,8 +40,11 @@
           "plan_name": "Aspirus Health Plan Elite (PPO)"
         }
       ],
-      "plan_endpoints": {}
+      "plan_endpoints": {
+        "carin_bluebutton_endpoint": "https://api.ucarefhir.com/r4",
+        "davinci_pdex_provider_directory_endpoint": "https://api.ucarefhir.com/r4/publicAspirus/Practitioner"
+      }
     }
   ],
-  "is_seeded": true
+  "is_seeded": false
 }

@@ -16,7 +16,8 @@
 
 | Key | Value |
 |-----|-------|
-| davinci_pdex_provider_directory_endpoint#1.1 | https://api.healthteamadvantagefhir.com/r4/public/Practitioner/ |
+| carin_bluebutton_endpoint | https://api.healthteamadvantagefhir.com/r4 |
+| davinci_pdex_provider_directory_endpoint#1.1 | https://api.healthteamadvantagefhir.com/r4/public/Practitioner |
 | davinci_pdex_provider_directory_endpoint_all_at_once#1.1 | https://gateway.1up.health/v1/healthteam-advantage/r4/public/mpf/H2624-CY2027/index.json |
 
 **Plans (1):**
@@ -31,7 +32,8 @@
 
 | Key | Value |
 |-----|-------|
-| davinci_pdex_provider_directory_endpoint#1.1 | https://api.healthteamadvantagefhir.com/r4/public/Practitioner/ |
+| carin_bluebutton_endpoint | https://api.healthteamadvantagefhir.com/r4 |
+| davinci_pdex_provider_directory_endpoint#1.1 | https://api.healthteamadvantagefhir.com/r4/public/Practitioner |
 | davinci_pdex_provider_directory_endpoint_all_at_once#1.1 | https://gateway.1up.health/v1/healthteam-advantage/r4/public/mpf/H9808-CY2027/index.json |
 
 **Plans (6):**

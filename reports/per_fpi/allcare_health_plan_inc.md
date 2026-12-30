@@ -16,6 +16,9 @@
 
 | Key | Value |
 |-----|-------|
+| davinci_crd_hook_endpoint | https://gateway.1up.health/v1/1uphealth-core-prod/crd-prod/allcare/default/cds-services |
+| davinci_dtr_qpackage_endpoint | https://gateway.1up.health/v1/1uphealth-core-prod/dtr-prod/allcare/default/fhir |
+| davinci_pas_submission_endpoint | https://gateway.1up.health/v1/1uphealth-core-prod/pas-prod/allcare/default/fhir |
 | davinci_pdex_provider_directory_endpoint#1.1 | https://www.allcarehealth.com/provdir/Organizations.json |
 | davinci_pdex_provider_directory_endpoint_all_at_once#1.1 | https://www.allcarehealth.com/provdir/index.json |
 

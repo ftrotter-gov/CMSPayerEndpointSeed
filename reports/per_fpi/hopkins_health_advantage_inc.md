@@ -16,8 +16,9 @@
 
 | Key | Value |
 |-----|-------|
+| carin_bluebutton_endpoint | https://api.jhhpfhir.com/r4 |
 | cms_provider_directory_machine_readable_format_endpoint | https://gateway.1up.health/v1/jhhp/r4/public-ma/mpf/H1225-CY2027/index.json |
-| davinci_pdex_provider_directory_endpoint#1.1 | https://api.jhhpfhir.com/r4/public-ma/ |
+| davinci_pdex_provider_directory_endpoint#1.1 | https://api.jhhpfhir.com/r4/public-ma/Practitioner |
 
 **Plans (3):**
 
@@ -33,8 +34,9 @@
 
 | Key | Value |
 |-----|-------|
+| carin_bluebutton_endpoint | https://api.jhhpfhir.com/r4 |
 | cms_provider_directory_machine_readable_format_endpoint | https://gateway.1up.health/v1/jhhp/r4/public-ma/mpf/H3890-CY2027/index.json |
-| davinci_pdex_provider_directory_endpoint#1.1 | https://api.jhhpfhir.com/r4/public-ma/ |
+| davinci_pdex_provider_directory_endpoint#1.1 | https://api.jhhpfhir.com/r4/public-ma/Practitioner |
 
 **Plans (4):**
 

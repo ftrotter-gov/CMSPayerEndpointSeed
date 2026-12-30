@@ -91,7 +91,15 @@
           "parent_fpi": "e4230a2d-0bcd-50cc-945a-01bda86afcea",
           "f_plan_id": "01c88e0e-366d-4b2f-83a3-c2d204591724",
           "plan_name": "Cal No Rx  - Mass General Brigham Adv Group PPO (PPO)"
-        },
+        }
+      ],
+      "plan_endpoints": {
+        "carin_bluebutton_endpoint": "https://api.mgbhealthplanfhir.com/r4",
+        "davinci_pdex_provider_directory_endpoint": "https://api.mgbhealthplanfhir.com/r4/public/Practitioner"
+      }
+    },
+    {
+      "plan_identifiers": [
         {
           "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
           "value": "S6939-801",
@@ -114,7 +122,8 @@
       ],
       "plan_endpoints": {
         "cms_provider_directory_machine_readable_format_endpoint": "https://mgbhpmpfeptprod-bbc8hyajfhgzdkay.a01.azurefd.net/cms-mpf-prod/Index/H0777_2027_index.json",
-        "davinci_pdex_provider_directory_endpoint#1.1": "https://api.allwayshealthfhir.com/r4/public_dsnp/Practitioner"
+        "carin_bluebutton_endpoint": "https://api.mgbhealthplanfhir.com/r4",
+        "davinci_pdex_provider_directory_endpoint": "https://api.mgbhealthplanfhir.com/r4/public/Practitioner"
       }
     },
     {
@@ -129,7 +138,8 @@
       ],
       "plan_endpoints": {
         "cms_provider_directory_machine_readable_format_endpoint": "https://mgbhpmpfeptprod-bbc8hyajfhgzdkay.a01.azurefd.net/cms-mpf-prod/Index/H1611_2027_index.json",
-        "davinci_pdex_provider_directory_endpoint#1.1": "https://api.allwayshealthfhir.com/r4/public_dsnp/Practitioner"
+        "carin_bluebutton_endpoint": "https://api.mgbhealthplanfhir.com/r4",
+        "davinci_pdex_provider_directory_endpoint": "https://api.mgbhealthplanfhir.com/r4/public/Practitioner"
       }
     },
     {
@@ -165,9 +175,10 @@
       ],
       "plan_endpoints": {
         "cms_provider_directory_machine_readable_format_endpoint": "https://mgbhpmpfeptprod-bbc8hyajfhgzdkay.a01.azurefd.net/cms-mpf-prod/Index/H6847_2027_index.json",
-        "davinci_pdex_provider_directory_endpoint#1.1": "https://api.allwayshealthfhir.com/r4/public_mgbhp/Practitioner"
+        "carin_bluebutton_endpoint": "https://api.mgbhealthplanfhir.com/r4",
+        "davinci_pdex_provider_directory_endpoint": "https://api.mgbhealthplanfhir.com/r4/public/Practitioner"
       }
     }
   ],
-  "is_seeded": true
+  "is_seeded": false
 }

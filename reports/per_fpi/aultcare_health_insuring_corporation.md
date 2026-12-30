@@ -16,7 +16,11 @@
 
 | Key | Value |
 |-----|-------|
-| davinci_pdex_provider_directory_endpoint#1.1 | https://achealthdataservices-providerdirectory.fhir.azurehealthcareapis.com/metadata |
+| carin_bluebutton_endpoint | https://api.aultcarefhir.com/r4 |
+| davinci_crd_hook_endpoint | https://gateway.1up.health/v1/1uphealth-core-prod/crd-prod/aultcare/default/cds-services |
+| davinci_dtr_qpackage_endpoint | https://gateway.1up.health/v1/1uphealth-core-prod/dtr-prod/aultcare/default/fhir |
+| davinci_pas_submission_endpoint | https://gateway.1up.health/v1/1uphealth-core-prod/pas-prod/aultcare/default/fhir |
+| davinci_pdex_provider_directory_endpoint | https://api.aultcarefhir.com/r4/public/Practitioner |
 | davinci_pdex_provider_directory_endpoint_all_at_once#1.1 | https://s3.us-east-1.amazonaws.com/cms.providerimport/index.json |
 
 **Plans (10):**

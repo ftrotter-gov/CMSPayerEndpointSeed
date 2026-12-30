@@ -66,7 +66,10 @@
           "plan_name": "Network Health Medicare Employer Pharmacy (HMO)"
         }
       ],
-      "plan_endpoints": {}
+      "plan_endpoints": {
+        "carin_bluebutton_endpoint": "https://api.networkhealthfhir.com/r4",
+        "davinci_pdex_provider_directory_endpoint": "https://api.networkhealthfhir.com/r4/public/Practitioner"
+      }
     },
     {
       "plan_identifiers": [
@@ -164,9 +167,10 @@
       ],
       "plan_endpoints": {
         "cms_provider_directory_machine_readable_format_endpoint": "https://data.networkhealth.com/plan-finder-mrf/mrf_index_h5215.json",
-        "davinci_pdex_provider_directory_endpoint#1.1": "https://data.networkhealth.com/plan-finder/h5215_index.json"
+        "carin_bluebutton_endpoint": "https://api.networkhealthfhir.com/r4",
+        "davinci_pdex_provider_directory_endpoint": "https://api.networkhealthfhir.com/r4/public/Practitioner"
       }
     }
   ],
-  "is_seeded": true
+  "is_seeded": false
 }

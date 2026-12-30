@@ -174,9 +174,13 @@
       ],
       "plan_endpoints": {
         "cms_provider_directory_machine_readable_format_endpoint": "https://provider.bcbst.com/cms_assets/fhir/h7917_index.json",
-        "davinci_pdex_provider_directory_endpoint#1.1": "https://api.bcbst.com/r4/providerdirectory/BCBST/metadata"
+        "carin_bluebutton_endpoint": "https://api.bcbstnfhir.com/r4",
+        "davinci_pdex_provider_directory_endpoint": "https://api.bcbstnfhir.com/r4/public/Practitioner",
+        "davinci_crd_hook_endpoint": "https://gateway.1up.health/v1/1uphealth-core-prod/crd-prod/bcbstn/default/cds-services",
+        "davinci_dtr_qpackage_endpoint": "https://gateway.1up.health/v1/1uphealth-core-prod/dtr-prod/bcbstn/default/fhir",
+        "davinci_pas_submission_endpoint": "https://gateway.1up.health/v1/1uphealth-core-prod/pas-prod/bcbstn/default/fhir"
       }
     }
   ],
-  "is_seeded": true
+  "is_seeded": false
 }

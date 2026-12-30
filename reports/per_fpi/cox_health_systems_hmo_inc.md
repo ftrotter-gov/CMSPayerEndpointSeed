@@ -16,6 +16,7 @@
 
 | Key | Value |
 |-----|-------|
+| carin_bluebutton_endpoint | https://api.coxhealthplanfhir.com/r4 |
 | davinci_pdex_provider_directory_endpoint#1.1 | https://api.coxhealthplanfhir.com/r4/publicProdMa/Practitioner |
 | davinci_pdex_provider_directory_endpoint_all_at_once#1.1 | https://gateway.1up.health/v1/cox/r4/publicProdMa/mpf/H2942-CY2027/index.json |
 

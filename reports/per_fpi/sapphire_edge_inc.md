@@ -16,7 +16,8 @@
 
 | Key | Value |
 |-----|-------|
-| davinci_pdex_provider_directory_endpoint#1.1 | https://api.bcbsnefhir.com/r4/public/ |
+| carin_bluebutton_endpoint | https://api.bcbsnefhir.com/r4 |
+| davinci_pdex_provider_directory_endpoint#1.1 | https://api.bcbsnefhir.com/r4/public/Practitioner |
 | davinci_pdex_provider_directory_endpoint_all_at_once#1.1 | https://cms.healthsparq.com/mpf/v1/H3170/2027/H3170-2027-index.json |
 
 **Plans (1):**
@@ -31,7 +32,8 @@
 
 | Key | Value |
 |-----|-------|
-| davinci_pdex_provider_directory_endpoint#1.1 | https://api.bcbsnefhir.com/r4/public/ |
+| carin_bluebutton_endpoint | https://api.bcbsnefhir.com/r4 |
+| davinci_pdex_provider_directory_endpoint#1.1 | https://api.bcbsnefhir.com/r4/public/Practitioner |
 | davinci_pdex_provider_directory_endpoint_all_at_once#1.1 | https://cms.healthsparq.com/mpf/v1/H8181/2027/H8181-2027-index.json |
 
 **Plans (7):**

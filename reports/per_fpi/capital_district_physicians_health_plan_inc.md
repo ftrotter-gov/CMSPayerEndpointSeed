@@ -16,7 +16,8 @@
 
 | Key | Value |
 |-----|-------|
-| davinci_pdex_provider_directory_endpoint#1.1 | https://cdphpfhir.healthsparq.com/api/provider-fhir-service/v1/fhir/ |
+| carin_bluebutton_endpoint | https://api.cdphpfhir.com/r4 |
+| davinci_pdex_provider_directory_endpoint | https://api.cdphpfhir.com/r4/public/Practitioner |
 | davinci_pdex_provider_directory_endpoint_all_at_once#1.1 | https://cms.healthsparq.com/mpf/v1/H3388/2027/H3388-2027-index.json |
 
 **Plans (7):**

@@ -68,13 +68,6 @@
         },
         {
           "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
-          "value": "H3672-024",
-          "parent_fpi": "35f70f0d-fff1-5683-8329-288cee159b9b",
-          "f_plan_id": "9c1096fb-c747-40e7-a70e-f5adc95ded41",
-          "plan_name": "The Health Plan SecureCare Integrity Plan 2 (HMO)"
-        },
-        {
-          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
           "value": "H3672-805",
           "parent_fpi": "35f70f0d-fff1-5683-8329-288cee159b9b",
           "f_plan_id": "db8592c1-020b-4126-9588-3d1c27e00b92",
@@ -83,9 +76,25 @@
       ],
       "plan_endpoints": {
         "davinci_pdex_provider_directory_endpoint#1.1": "https://api.thehealthplanfhir.com/r4/public/Practitioner",
+        "davinci_pdex_provider_directory_endpoint_all_at_once#1.1": "https://gateway.1up.health/v1/thp/r4/public/mpf/H3672-CY2027/index.json",
+        "carin_bluebutton_endpoint": "https://api.thehealthplanfhir.com/r4"
+      }
+    },
+    {
+      "plan_identifiers": [
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
+          "value": "H3672-024",
+          "parent_fpi": "35f70f0d-fff1-5683-8329-288cee159b9b",
+          "f_plan_id": "9c1096fb-c747-40e7-a70e-f5adc95ded41",
+          "plan_name": "The Health Plan SecureCare Integrity Plan 2 (HMO)"
+        }
+      ],
+      "plan_endpoints": {
+        "davinci_pdex_provider_directory_endpoint#1.1": "https://api.thehealthplanfhir.com/r4/public/Practitioner",
         "davinci_pdex_provider_directory_endpoint_all_at_once#1.1": "https://gateway.1up.health/v1/thp/r4/public/mpf/H3672-CY2027/index.json"
       }
     }
   ],
-  "is_seeded": true
+  "is_seeded": false
 }

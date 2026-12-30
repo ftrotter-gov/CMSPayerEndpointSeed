@@ -1,6 +1,6 @@
 # Same Payer, Different Plans — Report
 
-_Generated: 2026-12-05 12:16:41_
+_Generated: 2026-12-30 02:24:26_
 
 **Identity rule:** A payer is uniquely identified by its **Federated Payer Identifier (FPI)**. Directory names are for human convenience only. The intended design is **one file per payer**: plans with different endpoint sets are placed in separate `plan_groups` within that single file, and plans sharing the same endpoint set belong in the same `plan_group`. The same FPI appearing in multiple files is an anomaly worth review.
 
@@ -38,12 +38,12 @@ These **788 payers** each have exactly one file. Payers with more than one endpo
 | `d476c29e-5c66-559b-99de-b11454be84bc` | HUMANA INSURANCE COMPANY | 8 | [330](per_fpi/humana_insurance_company.md) | medicare_advantage |
 | `3810db9f-6f86-5ffa-aae8-dcac4ad54100` | ANTHEM INSURANCE COMPANIES, INC. | 8 | [72](per_fpi/anthem_insurance_companies_inc.md) | medicare_advantage |
 | `4a1989ae-68b4-543d-8fd5-f1c450c570ee` | HEALTHSPRING LIFE & HEALTH INSURANCE COMPANY, INC. | 6 | [147](per_fpi/healthspring_life_health_insurance_company_inc.md) | medicare_advantage |
+| `e4230a2d-0bcd-50cc-945a-01bda86afcea` | MASS GENERAL BRIGHAM HEALTH PLAN, INC | 5 | [13](per_fpi/mass_general_brigham_health_plan_inc.md) | medicare_advantage |
 | `d7da1a2a-9065-52b7-81ed-784d34a852a0` | KAISER FOUNDATION HP, INC. | 4 | [65](per_fpi/kaiser_foundation_hp_inc.md) | medicare_advantage |
 | `3aa3a6db-78cd-50ce-a2a1-7607ecd6850c` | BRAVO HEALTH PENNSYLVANIA, INC. | 4 | [32](per_fpi/bravo_health_pennsylvania_inc.md) | medicare_advantage |
 | `635d88a7-4343-5d10-b6f9-19557bb2c090` | CALIFORNIA PHYSICIANS' SERVICE | 4 | [30](per_fpi/california_physicians_service.md) | medicare_advantage |
 | `802add3a-5485-5113-8382-9f99ed799975` | ATRIO HEALTH PLANS | 4 | [20](per_fpi/atrio_health_plans.md) | medicare_advantage |
 | `62d427ba-0a19-51c0-a850-929a7a13b7fa` | BLUE CROSS AND BLUE SHIELD OF NORTH CAROLINA | 4 | [19](per_fpi/blue_cross_and_blue_shield_of_north_carolina.md) | medicare_advantage |
-| `e4230a2d-0bcd-50cc-945a-01bda86afcea` | MASS GENERAL BRIGHAM HEALTH PLAN, INC | 4 | [13](per_fpi/mass_general_brigham_health_plan_inc.md) | medicare_advantage |
 | `4d80cbfa-cc05-5e98-85f8-4d9f86ace59f` | AETNA HEALTH INC. (PA) | 3 | [64](per_fpi/aetna_health_inc_pa.md) | medicare_advantage |
 | `7bfc9422-b9e8-5393-a738-be518372b4af` | MMM HEALTHCARE, LLC | 3 | [58](per_fpi/mmm_healthcare_llc.md) | medicare_advantage |
 | `de0b5352-4910-5038-947b-84f2386a7774` | SCAN HEALTH PLAN | 3 | [58](per_fpi/scan_health_plan.md) | medicare_advantage |
@@ -106,6 +106,7 @@ These **788 payers** each have exactly one file. Payers with more than one endpo
 | `65ff12e6-070c-55f9-9e7c-57b153bd67b5` | REGENCE BLUECROSS BLUESHIELD OF OREGON | 2 | [9](per_fpi/regence_bluecross_blueshield_of_oregon.md) | medicare_advantage |
 | `b0d77de3-506c-5cef-85d0-db6796d8d927` | WELLCARE HEALTH INSURANCE COMPANY OF KENTUCKY, INC | 2 | [9](per_fpi/wellcare_health_insurance_company_of_kentucky_inc.md) | medicare_advantage |
 | `bf53b386-343f-5483-a4c1-e83f9027bc80` | SAPPHIRE EDGE, INC. | 2 | [8](per_fpi/sapphire_edge_inc.md) | medicare_advantage |
+| `35f70f0d-fff1-5683-8329-288cee159b9b` | THE HEALTH PLAN OF WEST VIRGINIA, INC. | 2 | [8](per_fpi/the_health_plan_of_west_virginia_inc.md) | medicare_advantage |
 | `616f8458-a32e-5437-8153-d6044228372e` | ALIGNMENT HEALTH ADVANTAGE PLAN INC. | 2 | [7](per_fpi/alignment_health_advantage_plan_inc.md) | medicare_advantage |
 | `c162b24a-164f-58ec-a7bf-145ad631677d` | BUCKEYE COMMUNITY HEALTH PLAN, INC. | 2 | [7](per_fpi/buckeye_community_health_plan_inc.md) | medicare_advantage |
 | `adb8767f-3f31-51e6-bd37-3889dba67e84` | CARE N' CARE INSURANCE COMPANY OF NORTH CAROLINA | 2 | [7](per_fpi/care_n_care_insurance_company_of_north_carolina.md) | medicare_advantage |
@@ -120,6 +121,7 @@ These **788 payers** each have exactly one file. Payers with more than one endpo
 | `cf638a3a-9adc-5467-9f1b-774ae5d0a3a9` | WELLCARE OF SOUTH CAROLINA, INC. | 2 | [6](per_fpi/wellcare_of_south_carolina_inc.md) | medicare_advantage |
 | `bb51ea7b-fd3f-5ff5-beea-b98af7e62fde` | AETNA BETTER HEALTH OF MICHIGAN INC. | 2 | [5](per_fpi/aetna_better_health_of_michigan_inc.md) | medicare_advantage |
 | `352578a1-e8c8-5bf5-88c8-c9baf321c0a7` | SOUTHEASTERN INDIANA HEALTH ORGANIZATION, INC. | 2 | [4](per_fpi/southeastern_indiana_health_organization_inc.md) | medicare_advantage |
+| `33bad3a0-fade-51ee-9114-36e3f7325260` | THP INSURANCE COMPANY | 2 | [4](per_fpi/thp_insurance_company.md) | medicare_advantage |
 | `1049ade9-b07a-5a3c-a8f2-3790bbc7d471` | ETERNALHEALTH, INC. | 2 | [3](per_fpi/eternalhealth_inc.md) | medicare_advantage |
 | `d66a597b-1d42-57fd-8cc3-2a84f66e8135` | MOLINA HEALTHCARE OF CALIFORNIA | 2 | [3](per_fpi/molina_healthcare_of_california.md) | medicare_advantage |
 | `f11c7850-e8b9-5fd2-aea9-9834ea5aa36d` | ORANGE COUNTY HEALTH AUTHORITY | 2 | [3](per_fpi/orange_county_health_authority.md) | medicare_advantage |
@@ -282,7 +284,6 @@ These **788 payers** each have exactly one file. Payers with more than one endpo
 | `8c80369d-f1f8-52ae-9b2c-e0bc6c4eb938` | SCAN HEALTH PLAN (NM) | 1 | [8](per_fpi/scan_health_plan_nm.md) | medicare_advantage |
 | `699ff1d7-c8bf-54db-acbd-fe608acc0604` | SCAN HEALTH PLAN NEVADA, INC. | 1 | [8](per_fpi/scan_health_plan_nevada_inc.md) | medicare_advantage |
 | `1b744087-dc26-50bf-b593-cd4cbf7914c4` | SCAN HEALTH PLAN TEXAS, INC. | 1 | [8](per_fpi/scan_health_plan_texas_inc.md) | medicare_advantage |
-| `35f70f0d-fff1-5683-8329-288cee159b9b` | THE HEALTH PLAN OF WEST VIRGINIA, INC. | 1 | [8](per_fpi/the_health_plan_of_west_virginia_inc.md) | medicare_advantage |
 | `0058dbf5-f641-55e8-ac2a-c77fb015d64f` | UNITEDHEALTHCARE COMMUNITY PLAN, INC. | 1 | [8](per_fpi/unitedhealthcare_community_plan_inc.md) | medicare_advantage |
 | `c550eccb-da19-57f7-b87a-17c36e8ce11c` | UNITEDHEALTHCARE OF THE MID-ATLANTIC, INC. | 1 | [8](per_fpi/unitedhealthcare_of_the_mid_atlantic_inc.md) | medicare_advantage |
 | `0c757d3c-3f79-5038-80b6-179409756b1d` | AETNA HEALTH INC. (ME) | 1 | [7](per_fpi/aetna_health_inc_me.md) | medicare_advantage |
@@ -376,7 +377,6 @@ These **788 payers** each have exactly one file. Payers with more than one endpo
 | `2065cdad-c2b1-5859-9440-50fee4894021` | MOLINA HEALTHCARE OF ARIZONA, INC. | 1 | [4](per_fpi/molina_healthcare_of_arizona_inc.md) | medicare_advantage |
 | `c4ed9731-b5b6-5165-9374-bb09f3a7541e` | MOLINA HEALTHCARE OF UTAH, INC. | 1 | [4](per_fpi/molina_healthcare_of_utah_inc.md) | medicare_advantage |
 | `48be33f4-f41a-5f18-baf6-d0f51967e420` | SENIORLIFE WASHINGTON, INC. | 1 | [4](per_fpi/seniorlife_washington_inc.md) | medicare_advantage |
-| `33bad3a0-fade-51ee-9114-36e3f7325260` | THP INSURANCE COMPANY | 1 | [4](per_fpi/thp_insurance_company.md) | medicare_advantage |
 | `a8579dcb-f845-5659-95c6-ba232d8c2a21` | TOTAL LONGTERM CARE, INC. | 1 | [4](per_fpi/total_longterm_care_inc.md) | medicare_advantage |
 | `be9af402-5e21-5c11-a01d-47e3039dd6de` | VERDA HEALTH PLAN OF TEXAS INC | 1 | [4](per_fpi/verda_health_plan_of_texas_inc.md) | medicare_advantage |
 | `af6583ee-72b2-517f-a389-cf6de5e12e01` | WELLCARE HEALTH INSURANCE COMPANY OF WASHINGTON | 1 | [4](per_fpi/wellcare_health_insurance_company_of_washington.md) | medicare_advantage |

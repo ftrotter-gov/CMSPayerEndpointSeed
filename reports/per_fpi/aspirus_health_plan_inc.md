@@ -12,7 +12,12 @@
 
 ### Plan Group 1 of 1
 
-**Endpoints:** _(none specified)_
+**Endpoints:**
+
+| Key | Value |
+|-----|-------|
+| carin_bluebutton_endpoint | https://api.ucarefhir.com/r4 |
+| davinci_pdex_provider_directory_endpoint | https://api.ucarefhir.com/r4/publicAspirus/Practitioner |
 
 **Plans (2):**
 

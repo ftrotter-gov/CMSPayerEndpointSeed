@@ -16,6 +16,10 @@
 
 | Key | Value |
 |-----|-------|
+| carin_bluebutton_endpoint | https://api.mcsfhir.com/r4 |
+| davinci_crd_hook_endpoint | https://gateway.1up.health/v1/1uphealth-core-prod/crd-prod/mcs/default/cds-services |
+| davinci_dtr_qpackage_endpoint | https://gateway.1up.health/v1/1uphealth-core-prod/dtr-prod/mcs/default/fhir |
+| davinci_pas_submission_endpoint | https://gateway.1up.health/v1/1uphealth-core-prod/pas-prod/mcs/default/fhir |
 | davinci_pdex_provider_directory_endpoint#1.1 | https://api.mcsfhir.com/r4/public/Practitioner |
 | davinci_pdex_provider_directory_endpoint_all_at_once#1.1 | https://gateway.1up.health/v1/mcs/r4/public/mpf/H5577-CY2027/index.json |
 

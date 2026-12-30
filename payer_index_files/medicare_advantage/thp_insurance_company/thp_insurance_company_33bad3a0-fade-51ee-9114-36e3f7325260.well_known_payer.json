@@ -38,7 +38,16 @@
           "parent_fpi": "33bad3a0-fade-51ee-9114-36e3f7325260",
           "f_plan_id": "6b9c0eda-ff83-40af-8263-787257c3acc5",
           "plan_name": "The Health Plan SecureChoice Optimum (PPO)"
-        },
+        }
+      ],
+      "plan_endpoints": {
+        "davinci_pdex_provider_directory_endpoint#1.1": "https://api.thehealthplanfhir.com/r4/public/Practitioner",
+        "davinci_pdex_provider_directory_endpoint_all_at_once#1.1": "https://gateway.1up.health/v1/thp/r4/public/mpf/H8604-CY2027/index.json",
+        "carin_bluebutton_endpoint": "https://api.thehealthplanfhir.com/r4"
+      }
+    },
+    {
+      "plan_identifiers": [
         {
           "system": "https://directory.cms.gov/payer_identification_system/cms_contract_id/plan/plan_id",
           "value": "H8604-015",
@@ -60,5 +69,5 @@
       }
     }
   ],
-  "is_seeded": true
+  "is_seeded": false
 }
