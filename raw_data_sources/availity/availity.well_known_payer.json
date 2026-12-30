@@ -1,0 +1,1293 @@
+{
+  "copied_from_url": null,
+  "resourceType": "http://hl7.org/fhir/us/fast-ndh/StructureDefinition/NDHPayerWellknownDefinition",
+  "is_seeded": false,
+  "line_of_business": "other",
+  "identifier": [
+    {
+      "system": "https://directory.cms.gov/payer_identification_system/fpi",
+      "value": "8308a1d8-2b26-5c2b-8946-ea10d1cf23d3",
+      "is_fpi": true,
+      "payerLegalName": "Blue Cross of Idaho Health Service, Inc.",
+      "payerContactWebsite": "https://bcidaho.com/contact-us",
+      "payer_level_string_search_matches": [
+        "BCBS Idaho"
+      ],
+      "fpi_source_system": "https://directory.cms.gov/payer_identification_system/x12_payer_id_availity",
+      "fpi_source_value": "BLUEC"
+    },
+    {
+      "system": "https://directory.cms.gov/payer_identification_system/x12_payer_id_availity",
+      "value": "BLUEC",
+      "is_fpi": false,
+      "parent_fpi": "8308a1d8-2b26-5c2b-8946-ea10d1cf23d3",
+      "expiration": "current"
+    },
+    {
+      "system": "https://directory.cms.gov/payer_identification_system/fpi",
+      "value": "aa8cac01-b74c-5a81-91a6-d41d914640d8",
+      "is_fpi": true,
+      "payerLegalName": "Blue Cross Blue Shield of Michigan",
+      "payerContactWebsite": "https://www.bcbsm.com/contact/",
+      "payer_level_string_search_matches": [
+        "BCBS Michigan"
+      ],
+      "fpi_source_system": "https://directory.cms.gov/payer_identification_system/x12_payer_id_availity",
+      "fpi_source_value": "00710"
+    },
+    {
+      "system": "https://directory.cms.gov/payer_identification_system/x12_payer_id_availity",
+      "value": "00710",
+      "is_fpi": false,
+      "parent_fpi": "aa8cac01-b74c-5a81-91a6-d41d914640d8",
+      "expiration": "current"
+    },
+    {
+      "system": "https://directory.cms.gov/payer_identification_system/fpi",
+      "value": "662f4f72-3a48-52e5-9ba1-ea1ca0a785f1",
+      "is_fpi": true,
+      "payerLegalName": "BCBSM, Inc.",
+      "payerContactWebsite": "https://www.bluecrossmn.com/contact-blue-cross-minnesota",
+      "payer_level_string_search_matches": [
+        "BCBS Minnesota"
+      ],
+      "fpi_source_system": "https://directory.cms.gov/payer_identification_system/x12_payer_id_availity",
+      "fpi_source_value": "BCBSMN"
+    },
+    {
+      "system": "https://directory.cms.gov/payer_identification_system/x12_payer_id_availity",
+      "value": "BCBSMN",
+      "is_fpi": false,
+      "parent_fpi": "662f4f72-3a48-52e5-9ba1-ea1ca0a785f1",
+      "expiration": "current"
+    },
+    {
+      "system": "https://directory.cms.gov/payer_identification_system/x12_payer_id_availity",
+      "value": "00726",
+      "is_fpi": false,
+      "parent_fpi": "662f4f72-3a48-52e5-9ba1-ea1ca0a785f1",
+      "expiration": "current"
+    },
+    {
+      "system": "https://directory.cms.gov/payer_identification_system/fpi",
+      "value": "8ffc8a95-899b-57de-a840-61a2e49366cd",
+      "is_fpi": true,
+      "payerLegalName": "Blue Cross and Blue Shield of Nebraska, Inc.",
+      "payerContactWebsite": "https://www.nebraskablue.com/Member-Services/Contact-Us",
+      "payer_level_string_search_matches": [
+        "BCBS Nebraska"
+      ],
+      "fpi_source_system": "https://directory.cms.gov/payer_identification_system/x12_payer_id_availity",
+      "fpi_source_value": "77780"
+    },
+    {
+      "system": "https://directory.cms.gov/payer_identification_system/x12_payer_id_availity",
+      "value": "77780",
+      "is_fpi": false,
+      "parent_fpi": "8ffc8a95-899b-57de-a840-61a2e49366cd",
+      "expiration": "current"
+    },
+    {
+      "system": "https://directory.cms.gov/payer_identification_system/x12_payer_id_availity",
+      "value": "A6492",
+      "is_fpi": false,
+      "parent_fpi": "8ffc8a95-899b-57de-a840-61a2e49366cd",
+      "expiration": "current"
+    },
+    {
+      "system": "https://directory.cms.gov/payer_identification_system/fpi",
+      "value": "16ac4b32-1e3c-58fd-8605-02d2f57328d4",
+      "is_fpi": true,
+      "payerLegalName": "Blue Cross Blue Shield of Wyoming",
+      "payerContactWebsite": "https://www.bcbswy.com/company_info/contact-us/",
+      "payer_level_string_search_matches": [
+        "BCBS Wyoming"
+      ],
+      "fpi_source_system": "https://directory.cms.gov/payer_identification_system/x12_payer_id_availity",
+      "fpi_source_value": "53767"
+    },
+    {
+      "system": "https://directory.cms.gov/payer_identification_system/x12_payer_id_availity",
+      "value": "53767",
+      "is_fpi": false,
+      "parent_fpi": "16ac4b32-1e3c-58fd-8605-02d2f57328d4",
+      "expiration": "current"
+    },
+    {
+      "system": "https://directory.cms.gov/payer_identification_system/fpi",
+      "value": "7cac8f5f-31ef-53fc-8a4f-0c90033f6f54",
+      "is_fpi": true,
+      "payerLegalName": "Emergient, Inc.",
+      "payerContactWebsite": "https://www.emergient.com/",
+      "payer_level_string_search_matches": [
+        "Wyoming Blue Medicare Advantage",
+        "BCBS Wyoming Medicare Advantage"
+      ],
+      "fpi_source_system": "https://directory.cms.gov/payer_identification_system/x12_payer_id_availity",
+      "fpi_source_value": "WYBA"
+    },
+    {
+      "system": "https://directory.cms.gov/payer_identification_system/x12_payer_id_availity",
+      "value": "WYBA",
+      "is_fpi": false,
+      "parent_fpi": "7cac8f5f-31ef-53fc-8a4f-0c90033f6f54",
+      "expiration": "current"
+    },
+    {
+      "system": "https://directory.cms.gov/payer_identification_system/fpi",
+      "value": "4dd4b2b6-84d9-5088-96ef-c234abd4c7fd",
+      "is_fpi": true,
+      "payerLegalName": "Horizon Healthcare Services, Inc., d/b/a Horizon Blue Cross Blue Shield of New Jersey",
+      "payerContactWebsite": "https://www.horizonblue.com/contact-us/member-contacts",
+      "payer_level_string_search_matches": [
+        "BCBS New Jersey / Horizon"
+      ],
+      "fpi_source_system": "https://directory.cms.gov/payer_identification_system/x12_payer_id_availity",
+      "fpi_source_value": "22099"
+    },
+    {
+      "system": "https://directory.cms.gov/payer_identification_system/x12_payer_id_availity",
+      "value": "22099",
+      "is_fpi": false,
+      "parent_fpi": "4dd4b2b6-84d9-5088-96ef-c234abd4c7fd",
+      "expiration": "current"
+    },
+    {
+      "system": "https://directory.cms.gov/payer_identification_system/fpi",
+      "value": "8b0bd0cf-4fdd-5e1f-8239-99a5cc43aa7b",
+      "is_fpi": true,
+      "payerLegalName": "Blue Cross Blue Shield of North Dakota",
+      "payerContactWebsite": "https://www.bcbsnd.com/contact-us",
+      "payer_level_string_search_matches": [
+        "BCBS North Dakota"
+      ],
+      "fpi_source_system": "https://directory.cms.gov/payer_identification_system/x12_payer_id_availity",
+      "fpi_source_value": "55891"
+    },
+    {
+      "system": "https://directory.cms.gov/payer_identification_system/x12_payer_id_availity",
+      "value": "55891",
+      "is_fpi": false,
+      "parent_fpi": "8b0bd0cf-4fdd-5e1f-8239-99a5cc43aa7b",
+      "expiration": "current"
+    },
+    {
+      "system": "https://directory.cms.gov/payer_identification_system/fpi",
+      "value": "e80346cf-008a-5bae-a16d-8a19e4b44655",
+      "is_fpi": true,
+      "payerLegalName": "Blue Cross and Blue Shield of Vermont",
+      "payerContactWebsite": "https://www.bluecrossvt.org/contact-blue-cross-vt",
+      "payer_level_string_search_matches": [
+        "BCBS Vermont"
+      ],
+      "fpi_source_system": "https://directory.cms.gov/payer_identification_system/x12_payer_id_availity",
+      "fpi_source_value": "BCBSVT"
+    },
+    {
+      "system": "https://directory.cms.gov/payer_identification_system/x12_payer_id_availity",
+      "value": "BCBSVT",
+      "is_fpi": false,
+      "parent_fpi": "e80346cf-008a-5bae-a16d-8a19e4b44655",
+      "expiration": "current"
+    },
+    {
+      "system": "https://directory.cms.gov/payer_identification_system/fpi",
+      "value": "d6814129-4255-5c97-837d-bd3dd1e41ad4",
+      "is_fpi": true,
+      "payerLegalName": "Asuris Northwest Health",
+      "payerContactWebsite": "https://www.asuris.com/contact-us",
+      "payer_level_string_search_matches": [
+        "Asuris Northwest Health"
+      ],
+      "fpi_source_system": "https://directory.cms.gov/payer_identification_system/x12_payer_id_availity",
+      "fpi_source_value": "93221"
+    },
+    {
+      "system": "https://directory.cms.gov/payer_identification_system/x12_payer_id_availity",
+      "value": "93221",
+      "is_fpi": false,
+      "parent_fpi": "d6814129-4255-5c97-837d-bd3dd1e41ad4",
+      "expiration": "current"
+    },
+    {
+      "system": "https://directory.cms.gov/payer_identification_system/fpi",
+      "value": "cbf91dce-7f61-5169-826b-f4d4cfc2f7b5",
+      "is_fpi": true,
+      "payerLegalName": "BridgeSpan Health Company",
+      "payerContactWebsite": "https://www.bridgespanhealth.com/contact-us",
+      "payer_level_string_search_matches": [
+        "BridgeSpan Health"
+      ],
+      "fpi_source_system": "https://directory.cms.gov/payer_identification_system/x12_payer_id_availity",
+      "fpi_source_value": "BRIDG"
+    },
+    {
+      "system": "https://directory.cms.gov/payer_identification_system/x12_payer_id_availity",
+      "value": "BRIDG",
+      "is_fpi": false,
+      "parent_fpi": "cbf91dce-7f61-5169-826b-f4d4cfc2f7b5",
+      "expiration": "current"
+    },
+    {
+      "system": "https://directory.cms.gov/payer_identification_system/fpi",
+      "value": "0c82f103-bc33-5b8f-97cf-1c9b29d4baf3",
+      "is_fpi": true,
+      "payerLegalName": "Regence BlueCross BlueShield of Oregon",
+      "payerContactWebsite": "https://www.regence.com/contact-us",
+      "payer_level_string_search_matches": [
+        "Regence BCBS Oregon"
+      ],
+      "fpi_source_system": "https://directory.cms.gov/payer_identification_system/x12_payer_id_availity",
+      "fpi_source_value": "00851"
+    },
+    {
+      "system": "https://directory.cms.gov/payer_identification_system/x12_payer_id_availity",
+      "value": "00851",
+      "is_fpi": false,
+      "parent_fpi": "0c82f103-bc33-5b8f-97cf-1c9b29d4baf3",
+      "expiration": "current"
+    },
+    {
+      "system": "https://directory.cms.gov/payer_identification_system/fpi",
+      "value": "b9929f57-2071-5dd9-9c22-58809a2b375c",
+      "is_fpi": true,
+      "payerLegalName": "Regence BlueCross BlueShield of Utah",
+      "payerContactWebsite": "https://www.regence.com/contact-us",
+      "payer_level_string_search_matches": [
+        "Regence BCBS Utah"
+      ],
+      "fpi_source_system": "https://directory.cms.gov/payer_identification_system/x12_payer_id_availity",
+      "fpi_source_value": "00910"
+    },
+    {
+      "system": "https://directory.cms.gov/payer_identification_system/x12_payer_id_availity",
+      "value": "00910",
+      "is_fpi": false,
+      "parent_fpi": "b9929f57-2071-5dd9-9c22-58809a2b375c",
+      "expiration": "current"
+    },
+    {
+      "system": "https://directory.cms.gov/payer_identification_system/fpi",
+      "value": "6168a783-3aa6-5453-a85e-d28bf740f83f",
+      "is_fpi": true,
+      "payerLegalName": "Regence BlueShield",
+      "payerContactWebsite": "https://www.regence.com/contact-us",
+      "payer_level_string_search_matches": [
+        "Regence BlueShield Washington"
+      ],
+      "fpi_source_system": "https://directory.cms.gov/payer_identification_system/x12_payer_id_availity",
+      "fpi_source_value": "00932"
+    },
+    {
+      "system": "https://directory.cms.gov/payer_identification_system/x12_payer_id_availity",
+      "value": "00932",
+      "is_fpi": false,
+      "parent_fpi": "6168a783-3aa6-5453-a85e-d28bf740f83f",
+      "expiration": "current"
+    },
+    {
+      "system": "https://directory.cms.gov/payer_identification_system/fpi",
+      "value": "0f2a4413-af48-5373-9968-c5cafa668c72",
+      "is_fpi": true,
+      "payerLegalName": "Regence BlueShield of Idaho, Inc.",
+      "payerContactWebsite": "https://www.regence.com/contact-us",
+      "payer_level_string_search_matches": [
+        "Regence BlueShield Idaho"
+      ],
+      "fpi_source_system": "https://directory.cms.gov/payer_identification_system/x12_payer_id_availity",
+      "fpi_source_value": "00611"
+    },
+    {
+      "system": "https://directory.cms.gov/payer_identification_system/x12_payer_id_availity",
+      "value": "00611",
+      "is_fpi": false,
+      "parent_fpi": "0f2a4413-af48-5373-9968-c5cafa668c72",
+      "expiration": "current"
+    },
+    {
+      "system": "https://directory.cms.gov/payer_identification_system/fpi",
+      "value": "8456e687-b7db-59f2-9468-91dc2e61ca55",
+      "is_fpi": true,
+      "payerLegalName": "Centene Corporation",
+      "payerContactWebsite": "https://www.centene.com/contact.html",
+      "payer_level_string_search_matches": [
+        "Centene"
+      ],
+      "fpi_source_system": "https://directory.cms.gov/payer_identification_system/x12_payer_id_availity",
+      "fpi_source_value": "68069"
+    },
+    {
+      "system": "https://directory.cms.gov/payer_identification_system/x12_payer_id_availity",
+      "value": "68069",
+      "is_fpi": false,
+      "parent_fpi": "8456e687-b7db-59f2-9468-91dc2e61ca55",
+      "expiration": "current"
+    },
+    {
+      "system": "https://directory.cms.gov/payer_identification_system/fpi",
+      "value": "df715d24-ae30-5483-ac70-314b6b263e82",
+      "is_fpi": true,
+      "payerLegalName": "Cobalt Benefits Group, L.L.C.",
+      "payerContactWebsite": "https://www.cbabluevt.com/contact-us-for-members/",
+      "payer_level_string_search_matches": [
+        "CBA Blue",
+        "Cobalt Benefits Group"
+      ],
+      "fpi_source_system": "https://directory.cms.gov/payer_identification_system/x12_payer_id_availity",
+      "fpi_source_value": "03036"
+    },
+    {
+      "system": "https://directory.cms.gov/payer_identification_system/x12_payer_id_availity",
+      "value": "03036",
+      "is_fpi": false,
+      "parent_fpi": "df715d24-ae30-5483-ac70-314b6b263e82",
+      "expiration": "current"
+    },
+    {
+      "system": "https://directory.cms.gov/payer_identification_system/fpi",
+      "value": "6ce6fbd9-baf8-5777-8508-7634ea329f67",
+      "is_fpi": true,
+      "payerLegalName": "Community First Health Plans, Inc.",
+      "payerContactWebsite": "https://communityfirsthealthplans.com/contact/",
+      "payer_level_string_search_matches": [
+        "Community First Health Plans"
+      ],
+      "fpi_source_system": "https://directory.cms.gov/payer_identification_system/x12_payer_id_availity",
+      "fpi_source_value": "COMMF"
+    },
+    {
+      "system": "https://directory.cms.gov/payer_identification_system/x12_payer_id_availity",
+      "value": "COMMF",
+      "is_fpi": false,
+      "parent_fpi": "6ce6fbd9-baf8-5777-8508-7634ea329f67",
+      "expiration": "current"
+    },
+    {
+      "system": "https://directory.cms.gov/payer_identification_system/fpi",
+      "value": "4035d301-8829-5f1f-bde8-389a80bd53b5",
+      "is_fpi": true,
+      "payerLegalName": "GuideWell Group, Inc.",
+      "payerContactWebsite": "https://www.floridablue.com/",
+      "payer_level_string_search_matches": [
+        "Florida Blue"
+      ],
+      "fpi_source_system": "https://directory.cms.gov/payer_identification_system/x12_payer_id_availity",
+      "fpi_source_value": "BCBSF"
+    },
+    {
+      "system": "https://directory.cms.gov/payer_identification_system/x12_payer_id_availity",
+      "value": "BCBSF",
+      "is_fpi": false,
+      "parent_fpi": "4035d301-8829-5f1f-bde8-389a80bd53b5",
+      "expiration": "current"
+    },
+    {
+      "system": "https://directory.cms.gov/payer_identification_system/fpi",
+      "value": "ec692053-0c46-59c9-8876-4bd2b699a876",
+      "is_fpi": true,
+      "payerLegalName": "Florida Health Care Plan Inc.",
+      "payerContactWebsite": "https://www.fhcp.com/contact-us/",
+      "payer_level_string_search_matches": [
+        "Florida Health Care Plans"
+      ],
+      "fpi_source_system": "https://directory.cms.gov/payer_identification_system/x12_payer_id_availity",
+      "fpi_source_value": "59322"
+    },
+    {
+      "system": "https://directory.cms.gov/payer_identification_system/x12_payer_id_availity",
+      "value": "59322",
+      "is_fpi": false,
+      "parent_fpi": "ec692053-0c46-59c9-8876-4bd2b699a876",
+      "expiration": "current"
+    },
+    {
+      "system": "https://directory.cms.gov/payer_identification_system/fpi",
+      "value": "c7c57cd2-d26f-53b6-827e-f9ab6005f2f4",
+      "is_fpi": true,
+      "payerLegalName": "Healthcare Management Administrators, Inc.",
+      "payerContactWebsite": "https://www.accesshma.com/contact-us",
+      "payer_level_string_search_matches": [
+        "Health Management Administrators",
+        "Healthcare Management Administrators"
+      ],
+      "fpi_source_system": "https://directory.cms.gov/payer_identification_system/x12_payer_id_availity",
+      "fpi_source_value": "HMA01"
+    },
+    {
+      "system": "https://directory.cms.gov/payer_identification_system/x12_payer_id_availity",
+      "value": "HMA01",
+      "is_fpi": false,
+      "parent_fpi": "c7c57cd2-d26f-53b6-827e-f9ab6005f2f4",
+      "expiration": "current"
+    },
+    {
+      "system": "https://directory.cms.gov/payer_identification_system/x12_payer_id_availity",
+      "value": "RGA01",
+      "is_fpi": false,
+      "parent_fpi": "c7c57cd2-d26f-53b6-827e-f9ab6005f2f4",
+      "expiration": "current"
+    },
+    {
+      "system": "https://directory.cms.gov/payer_identification_system/fpi",
+      "value": "66c54740-f31c-5897-a170-0c1c41aaf86d",
+      "is_fpi": true,
+      "payerLegalName": "Health Care Service Corporation, a Mutual Legal Reserve Company",
+      "payerContactWebsite": "https://www.bcbsil.com/",
+      "payer_level_string_search_matches": [
+        "BCBS Illinois"
+      ],
+      "fpi_source_system": "https://directory.cms.gov/payer_identification_system/x12_payer_id_availity",
+      "fpi_source_value": "BCBSIL"
+    },
+    {
+      "system": "https://directory.cms.gov/payer_identification_system/x12_payer_id_availity",
+      "value": "BCBSIL",
+      "is_fpi": false,
+      "parent_fpi": "66c54740-f31c-5897-a170-0c1c41aaf86d",
+      "expiration": "current"
+    },
+    {
+      "system": "https://directory.cms.gov/payer_identification_system/fpi",
+      "value": "2a18416c-8ba8-5d81-8f2e-9407b21cbf59",
+      "is_fpi": true,
+      "payerLegalName": "Health Care Service Corporation, a Mutual Legal Reserve Company",
+      "payerContactWebsite": "https://www.bcbsmt.com/contact-us",
+      "payer_level_string_search_matches": [
+        "BCBS Montana"
+      ],
+      "fpi_source_system": "https://directory.cms.gov/payer_identification_system/x12_payer_id_availity",
+      "fpi_source_value": "BCBSMT"
+    },
+    {
+      "system": "https://directory.cms.gov/payer_identification_system/x12_payer_id_availity",
+      "value": "BCBSMT",
+      "is_fpi": false,
+      "parent_fpi": "2a18416c-8ba8-5d81-8f2e-9407b21cbf59",
+      "expiration": "current"
+    },
+    {
+      "system": "https://directory.cms.gov/payer_identification_system/fpi",
+      "value": "0cda0f06-d317-5e55-92f9-87bb31f2b119",
+      "is_fpi": true,
+      "payerLegalName": "Health Care Service Corporation, a Mutual Legal Reserve Company",
+      "payerContactWebsite": "https://www.bcbsnm.com/contact-us",
+      "payer_level_string_search_matches": [
+        "BCBS New Mexico"
+      ],
+      "fpi_source_system": "https://directory.cms.gov/payer_identification_system/x12_payer_id_availity",
+      "fpi_source_value": "BCBSNM"
+    },
+    {
+      "system": "https://directory.cms.gov/payer_identification_system/x12_payer_id_availity",
+      "value": "BCBSNM",
+      "is_fpi": false,
+      "parent_fpi": "0cda0f06-d317-5e55-92f9-87bb31f2b119",
+      "expiration": "current"
+    },
+    {
+      "system": "https://directory.cms.gov/payer_identification_system/fpi",
+      "value": "e0158874-c32d-5bec-9ac3-3506a9de10cb",
+      "is_fpi": true,
+      "payerLegalName": "Health Care Service Corporation, a Mutual Legal Reserve Company",
+      "payerContactWebsite": "https://www.bcbsok.com/contact-us",
+      "payer_level_string_search_matches": [
+        "BCBS Oklahoma"
+      ],
+      "fpi_source_system": "https://directory.cms.gov/payer_identification_system/x12_payer_id_availity",
+      "fpi_source_value": "BCBSOK"
+    },
+    {
+      "system": "https://directory.cms.gov/payer_identification_system/x12_payer_id_availity",
+      "value": "BCBSOK",
+      "is_fpi": false,
+      "parent_fpi": "e0158874-c32d-5bec-9ac3-3506a9de10cb",
+      "expiration": "current"
+    },
+    {
+      "system": "https://directory.cms.gov/payer_identification_system/fpi",
+      "value": "892503df-9d02-5d54-b716-fb2da4f1069d",
+      "is_fpi": true,
+      "payerLegalName": "Health Care Service Corporation, a Mutual Legal Reserve Company",
+      "payerContactWebsite": "https://www.bcbstx.com/contact-us",
+      "payer_level_string_search_matches": [
+        "BCBS Texas"
+      ],
+      "fpi_source_system": "https://directory.cms.gov/payer_identification_system/x12_payer_id_availity",
+      "fpi_source_value": "BCBSTX"
+    },
+    {
+      "system": "https://directory.cms.gov/payer_identification_system/x12_payer_id_availity",
+      "value": "BCBSTX",
+      "is_fpi": false,
+      "parent_fpi": "892503df-9d02-5d54-b716-fb2da4f1069d",
+      "expiration": "current"
+    },
+    {
+      "system": "https://directory.cms.gov/payer_identification_system/fpi",
+      "value": "9e3c9b10-9c8f-5509-a8b8-1dd810d085b4",
+      "is_fpi": true,
+      "payerLegalName": "Health Care Service Corporation, a Mutual Legal Reserve Company",
+      "payerContactWebsite": "https://www.bcbsnm.com/contact-us",
+      "payer_level_string_search_matches": [
+        "Blue Cross Community Centennial"
+      ],
+      "fpi_source_system": "https://directory.cms.gov/payer_identification_system/x12_payer_id_availity",
+      "fpi_source_value": "GNMMD1"
+    },
+    {
+      "system": "https://directory.cms.gov/payer_identification_system/x12_payer_id_availity",
+      "value": "GNMMD1",
+      "is_fpi": false,
+      "parent_fpi": "9e3c9b10-9c8f-5509-a8b8-1dd810d085b4",
+      "expiration": "current"
+    },
+    {
+      "system": "https://directory.cms.gov/payer_identification_system/fpi",
+      "value": "43672418-a35b-5a42-88c1-589367f78a7d",
+      "is_fpi": true,
+      "payerLegalName": "Health Care Service Corporation, a Mutual Legal Reserve Company",
+      "payerContactWebsite": "https://www.bcbsil.com/medicare/contact-us",
+      "payer_level_string_search_matches": [
+        "BC Illinois Medicare Advantage"
+      ],
+      "fpi_source_system": "https://directory.cms.gov/payer_identification_system/x12_payer_id_availity",
+      "fpi_source_value": "HMAPD"
+    },
+    {
+      "system": "https://directory.cms.gov/payer_identification_system/x12_payer_id_availity",
+      "value": "HMAPD",
+      "is_fpi": false,
+      "parent_fpi": "43672418-a35b-5a42-88c1-589367f78a7d",
+      "expiration": "current"
+    },
+    {
+      "system": "https://directory.cms.gov/payer_identification_system/fpi",
+      "value": "5ea3fa82-3435-5c16-a91e-decab3742a05",
+      "is_fpi": true,
+      "payerLegalName": "Health Care Service Corporation, a Mutual Legal Reserve Company",
+      "payerContactWebsite": "https://www.bcchpil.com/",
+      "payer_level_string_search_matches": [
+        "BCBSIL Community Health Plans"
+      ],
+      "fpi_source_system": "https://directory.cms.gov/payer_identification_system/x12_payer_id_availity",
+      "fpi_source_value": "MCIL2"
+    },
+    {
+      "system": "https://directory.cms.gov/payer_identification_system/x12_payer_id_availity",
+      "value": "MCIL2",
+      "is_fpi": false,
+      "parent_fpi": "5ea3fa82-3435-5c16-a91e-decab3742a05",
+      "expiration": "current"
+    },
+    {
+      "system": "https://directory.cms.gov/payer_identification_system/fpi",
+      "value": "0f3af616-5612-544d-af33-85cf10a4f1b0",
+      "is_fpi": true,
+      "payerLegalName": "Health Care Service Corporation, a Mutual Legal Reserve Company",
+      "payerContactWebsite": "https://www.bcbstx.com/contact-us",
+      "payer_level_string_search_matches": [
+        "BCBS Texas Medicaid"
+      ],
+      "fpi_source_system": "https://directory.cms.gov/payer_identification_system/x12_payer_id_availity",
+      "fpi_source_value": "WLPTXCAID"
+    },
+    {
+      "system": "https://directory.cms.gov/payer_identification_system/x12_payer_id_availity",
+      "value": "WLPTXCAID",
+      "is_fpi": false,
+      "parent_fpi": "0f3af616-5612-544d-af33-85cf10a4f1b0",
+      "expiration": "current"
+    },
+    {
+      "system": "https://directory.cms.gov/payer_identification_system/fpi",
+      "value": "8a0ad3d2-2fa0-5988-893d-51ee2d059152",
+      "is_fpi": true,
+      "payerLegalName": "Humana Inc.",
+      "payerContactWebsite": "https://www.humana.com/contact-us",
+      "payer_level_string_search_matches": [
+        "Humana"
+      ],
+      "fpi_source_system": "https://directory.cms.gov/payer_identification_system/x12_payer_id_availity",
+      "fpi_source_value": "HUMANA"
+    },
+    {
+      "system": "https://directory.cms.gov/payer_identification_system/x12_payer_id_availity",
+      "value": "HUMANA",
+      "is_fpi": false,
+      "parent_fpi": "8a0ad3d2-2fa0-5988-893d-51ee2d059152",
+      "expiration": "current"
+    },
+    {
+      "system": "https://directory.cms.gov/payer_identification_system/fpi",
+      "value": "6ebf5432-5223-56ce-b6ca-9333fbbc3590",
+      "is_fpi": true,
+      "payerLegalName": "Medica Services Company, LLC",
+      "payerContactWebsite": "https://www.medica.com/",
+      "payer_level_string_search_matches": [
+        "Medica Health Plans"
+      ],
+      "fpi_source_system": "https://directory.cms.gov/payer_identification_system/x12_payer_id_availity",
+      "fpi_source_value": "71890"
+    },
+    {
+      "system": "https://directory.cms.gov/payer_identification_system/x12_payer_id_availity",
+      "value": "71890",
+      "is_fpi": false,
+      "parent_fpi": "6ebf5432-5223-56ce-b6ca-9333fbbc3590",
+      "expiration": "current"
+    },
+    {
+      "system": "https://directory.cms.gov/payer_identification_system/fpi",
+      "value": "8b277b1d-f67c-5c5e-80dc-3e0492b5cb59",
+      "is_fpi": true,
+      "payerLegalName": "Dell Children's Health Plan",
+      "payerContactWebsite": "https://dellchildrenshealthplan.com/contact-us-2/",
+      "payer_level_string_search_matches": [
+        "DCHPM"
+      ],
+      "fpi_source_system": "https://directory.cms.gov/payer_identification_system/x12_payer_id_availity",
+      "fpi_source_value": "DCHPM"
+    },
+    {
+      "system": "https://directory.cms.gov/payer_identification_system/x12_payer_id_availity",
+      "value": "DCHPM",
+      "is_fpi": false,
+      "parent_fpi": "8b277b1d-f67c-5c5e-80dc-3e0492b5cb59",
+      "expiration": "current"
+    },
+    {
+      "system": "https://directory.cms.gov/payer_identification_system/fpi",
+      "value": "dcd8e74c-b5b4-5a4f-9d96-7d8da9c3a878",
+      "is_fpi": true,
+      "payerLegalName": "Oscar Management Corporation",
+      "payerContactWebsite": "https://www.hioscar.com/for-providers/resources",
+      "payer_level_string_search_matches": [
+        "Oscar"
+      ],
+      "fpi_source_system": "https://directory.cms.gov/payer_identification_system/x12_payer_id_availity",
+      "fpi_source_value": "OSCAR"
+    },
+    {
+      "system": "https://directory.cms.gov/payer_identification_system/x12_payer_id_availity",
+      "value": "OSCAR",
+      "is_fpi": false,
+      "parent_fpi": "dcd8e74c-b5b4-5a4f-9d96-7d8da9c3a878",
+      "expiration": "current"
+    },
+    {
+      "system": "https://directory.cms.gov/payer_identification_system/fpi",
+      "value": "48b693cf-39c3-5e52-b5f8-aeff5d7e3b90",
+      "is_fpi": true,
+      "payerLegalName": "Premera Blue Cross",
+      "payerContactWebsite": "https://www.premera.com/visitor/contact-us",
+      "payer_level_string_search_matches": [
+        "Premera"
+      ],
+      "fpi_source_system": "https://directory.cms.gov/payer_identification_system/x12_payer_id_availity",
+      "fpi_source_value": "00430"
+    },
+    {
+      "system": "https://directory.cms.gov/payer_identification_system/x12_payer_id_availity",
+      "value": "00430",
+      "is_fpi": false,
+      "parent_fpi": "48b693cf-39c3-5e52-b5f8-aeff5d7e3b90",
+      "expiration": "current"
+    }
+  ],
+  "index_endpoints": {
+    "ndh_meta_fhir_signup_url": "https://developer.availity.com",
+    "ndh_meta_documentation_url": "https://developer.availity.com"
+  },
+  "index_endpoints_sandbox": {
+    "ndh_meta_fhir_signup_url": "https://developer.availity.com"
+  },
+  "plan_groups": [
+    {
+      "plan_identifiers": [
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/x12_payer_id_availity",
+          "value": "WYBA",
+          "parent_fpi": "7cac8f5f-31ef-53fc-8a4f-0c90033f6f54",
+          "f_plan_id": "16045a0c-c94e-4995-b117-97510b64f76d",
+          "plan_name": "Wyoming Blue Medicare Advantage",
+          "plan_website": "https://wyoblueadvantage.com/contact-us/ ",
+          "plan_level_string_search_matches": [
+            "Wyoming Blue Medicare Advantage",
+            "BCBS Wyoming Medicare Advantage"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/x12_payer_id_availity",
+          "value": "55891",
+          "parent_fpi": "8b0bd0cf-4fdd-5e1f-8239-99a5cc43aa7b",
+          "f_plan_id": "c8d79083-4d0a-4f22-b335-e33c5bb1d90f",
+          "plan_name": "BCBS North Dakota",
+          "plan_website": "https://www.bcbsnd.com",
+          "plan_level_string_search_matches": [
+            "BCBS North Dakota"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/x12_payer_id_availity",
+          "value": "68069",
+          "parent_fpi": "8456e687-b7db-59f2-9468-91dc2e61ca55",
+          "f_plan_id": "032d1021-9a4c-4cf2-bd68-0ccadff11755",
+          "plan_name": "Centene",
+          "plan_website": "https://www.centene.com",
+          "plan_level_string_search_matches": [
+            "Centene"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/x12_payer_id_availity",
+          "value": "03036",
+          "parent_fpi": "df715d24-ae30-5483-ac70-314b6b263e82",
+          "f_plan_id": "3842b736-7d0a-44f5-a94e-2ef10bd2e84a",
+          "plan_name": "CBA Blue",
+          "plan_website": "https://www.cbabluevt.com",
+          "plan_level_string_search_matches": [
+            "CBA Blue",
+            "Cobalt Benefits Group"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/x12_payer_id_availity",
+          "value": "BCBSF",
+          "parent_fpi": "4035d301-8829-5f1f-bde8-389a80bd53b5",
+          "f_plan_id": "1dc9ed1f-7782-4738-beee-70b1f7bd39cc",
+          "plan_name": "Florida Blue",
+          "plan_website": "https://www.floridablue.com",
+          "plan_level_string_search_matches": [
+            "Florida Blue"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/x12_payer_id_availity",
+          "value": "HUMANA",
+          "parent_fpi": "8a0ad3d2-2fa0-5988-893d-51ee2d059152",
+          "f_plan_id": "a26e2fa7-052a-4f38-a950-df73fc54a30c",
+          "plan_name": "Humana",
+          "plan_website": "https://www.humana.com",
+          "plan_level_string_search_matches": [
+            "Humana"
+          ]
+        }
+      ],
+      "plan_group_string_search_match": [
+        "<REQUIRED_NOT_KNOWN>"
+      ],
+      "plan_endpoints": {
+        "davinci_pdex_payer_endpoint#2.2": "https://api.availity.com/fhir/r4"
+      },
+      "plan_endpoints_sandbox": {
+        "davinci_pdex_payer_endpoint#2.2": "https://qua.api.availity.com/fhir/r4"
+      }
+    },
+    {
+      "plan_identifiers": [
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/x12_payer_id_availity",
+          "value": "BCBSVT",
+          "parent_fpi": "e80346cf-008a-5bae-a16d-8a19e4b44655",
+          "f_plan_id": "a05d1c50-942a-4a49-8950-7041dd8a9e2c",
+          "plan_name": "BCBS Vermont",
+          "plan_website": "https://www.bluecrossvt.org",
+          "plan_level_string_search_matches": [
+            "BCBS Vermont"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/x12_payer_id_availity",
+          "value": "93221",
+          "parent_fpi": "d6814129-4255-5c97-837d-bd3dd1e41ad4",
+          "f_plan_id": "7fda3f4f-5150-439b-a93d-9f196491b894",
+          "plan_name": "Asuris Northwest Health",
+          "plan_website": "https://www.asuris.com",
+          "plan_level_string_search_matches": [
+            "Asuris Northwest Health"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/x12_payer_id_availity",
+          "value": "BRIDG",
+          "parent_fpi": "cbf91dce-7f61-5169-826b-f4d4cfc2f7b5",
+          "f_plan_id": "2b03c6cd-b849-41df-a1c4-b64eea57af05",
+          "plan_name": "BridgeSpan Health",
+          "plan_website": "https://www.bridgespanhealth.com",
+          "plan_level_string_search_matches": [
+            "BridgeSpan Health"
+          ]
+        }
+      ],
+      "plan_group_string_search_match": [
+        "<REQUIRED_NOT_KNOWN>"
+      ],
+      "plan_endpoints": {
+        "davinci_pdex_payer_endpoint#2.2": "https://api.availity.com/fhir/r4",
+        "davinci_pdex_provider_endpoint#2.2": "https://api.availity.com/fhir/r4"
+      },
+      "plan_endpoints_sandbox": {
+        "davinci_pdex_payer_endpoint#2.2": "https://qua.api.availity.com/fhir/r4",
+        "davinci_pdex_provider_endpoint#2.2": "https://qua.api.availity.com/fhir/r4"
+      }
+    },
+    {
+      "plan_identifiers": [
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/x12_payer_id_availity",
+          "value": "BCBSIL",
+          "parent_fpi": "66c54740-f31c-5897-a170-0c1c41aaf86d",
+          "f_plan_id": "82d497d0-fc30-4cde-9a9f-1dbb5ac720d7",
+          "plan_name": "BCBS Illinois",
+          "plan_website": "https://www.bcbsil.com",
+          "plan_level_string_search_matches": [
+            "BCBS Illinois"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/x12_payer_id_availity",
+          "value": "BCBSMT",
+          "parent_fpi": "2a18416c-8ba8-5d81-8f2e-9407b21cbf59",
+          "f_plan_id": "c4467757-7bea-43c6-a693-cd32e9bb6b50",
+          "plan_name": "BCBS Montana",
+          "plan_website": "https://www.bcbsmt.com",
+          "plan_level_string_search_matches": [
+            "BCBS Montana"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/x12_payer_id_availity",
+          "value": "BCBSNM",
+          "parent_fpi": "0cda0f06-d317-5e55-92f9-87bb31f2b119",
+          "f_plan_id": "ae1ddea9-da2d-4c89-92f2-104113b81b42",
+          "plan_name": "BCBS New Mexico",
+          "plan_website": "https://www.bcbsnm.com",
+          "plan_level_string_search_matches": [
+            "BCBS New Mexico"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/x12_payer_id_availity",
+          "value": "BCBSOK",
+          "parent_fpi": "e0158874-c32d-5bec-9ac3-3506a9de10cb",
+          "f_plan_id": "46ab0d90-8ad3-4190-98fd-3474b876c49f",
+          "plan_name": "BCBS Oklahoma",
+          "plan_website": "https://www.bcbsok.com",
+          "plan_level_string_search_matches": [
+            "BCBS Oklahoma"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/x12_payer_id_availity",
+          "value": "BCBSTX",
+          "parent_fpi": "892503df-9d02-5d54-b716-fb2da4f1069d",
+          "f_plan_id": "0a538303-b00c-4262-bd21-3b3d47f6a7e7",
+          "plan_name": "BCBS Texas",
+          "plan_website": "https://www.bcbstx.com",
+          "plan_level_string_search_matches": [
+            "BCBS Texas"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/x12_payer_id_availity",
+          "value": "GNMMD1",
+          "parent_fpi": "9e3c9b10-9c8f-5509-a8b8-1dd810d085b4",
+          "f_plan_id": "4bde5fc3-136f-4e6d-8170-7caca75be131",
+          "plan_name": "Blue Cross Community Centennial",
+          "plan_website": "https://www.bcbsnm.com",
+          "plan_level_string_search_matches": [
+            "Blue Cross Community Centennial"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/x12_payer_id_availity",
+          "value": "HMAPD",
+          "parent_fpi": "43672418-a35b-5a42-88c1-589367f78a7d",
+          "f_plan_id": "82d0d981-2e33-46c7-9189-33b01ab3dcca",
+          "plan_name": "BC Illinois Medicare Advantage",
+          "plan_website": "https://www.bcbsil.com",
+          "plan_level_string_search_matches": [
+            "BC Illinois Medicare Advantage"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/x12_payer_id_availity",
+          "value": "MCIL2",
+          "parent_fpi": "5ea3fa82-3435-5c16-a91e-decab3742a05",
+          "f_plan_id": "09e0dc75-d948-4a15-b053-c09cf94bcf9b",
+          "plan_name": "BCBSIL Community Health Plans",
+          "plan_website": "https://www.bcchpil.com",
+          "plan_level_string_search_matches": [
+            "BCBSIL Community Health Plans"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/x12_payer_id_availity",
+          "value": "WLPTXCAID",
+          "parent_fpi": "0f3af616-5612-544d-af33-85cf10a4f1b0",
+          "f_plan_id": "8b7e8d7a-cb9f-4a4f-8b51-fe4e9476cacf",
+          "plan_name": "BCBS Texas Medicaid",
+          "plan_website": "https://www.bcbstx.com",
+          "plan_level_string_search_matches": [
+            "BCBS Texas Medicaid"
+          ]
+        }
+      ],
+      "plan_group_string_search_match": [
+        "<REQUIRED_NOT_KNOWN>"
+      ],
+      "plan_endpoints": {
+        "davinci_pdex_payer_endpoint#2.2": "https://api.availity.com/fhir/r4",
+        "davinci_pdex_provider_endpoint#2.2": "https://api.availity.com/fhir/r4",
+        "davinci_crd_hook_endpoint#2.1.0": "https://build.api.availity.com/api/v1/prior-auth/fhir/r4",
+        "davinci_dtr_qpackage_endpoint#2.1.0": "https://build.api.availity.com/api/v1/prior-auth/fhir/r4",
+        "davinci_pas_submission_endpoint#2.1.0": "https://build.api.availity.com/api/v1/prior-auth/fhir/r4"
+      },
+      "plan_endpoints_sandbox": {
+        "davinci_pdex_payer_endpoint#2.2": "https://qua.api.availity.com/fhir/r4",
+        "davinci_pdex_provider_endpoint#2.2": "https://qua.api.availity.com/fhir/r4",
+        "davinci_crd_hook_endpoint#2.1.0": "https://qa-build.api.availity.com/api/v1/prior-auth/fhir/r4",
+        "davinci_dtr_qpackage_endpoint#2.1.0": "https://qa-build.api.availity.com/api/v1/prior-auth/fhir/r4",
+        "davinci_pas_submission_endpoint#2.1.0": "https://qa-build.api.availity.com/api/v1/prior-auth/fhir/r4"
+      }
+    },
+    {
+      "plan_identifiers": [
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/x12_payer_id_availity",
+          "value": "BLUEC",
+          "parent_fpi": "8308a1d8-2b26-5c2b-8946-ea10d1cf23d3",
+          "f_plan_id": "bdba439f-415b-46c1-9145-2dde1d7c9ba9",
+          "plan_name": "BCBS Idaho",
+          "plan_website": "https://bcidaho.com",
+          "plan_level_string_search_matches": [
+            "BCBS Idaho"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/x12_payer_id_availity",
+          "value": "00710",
+          "parent_fpi": "aa8cac01-b74c-5a81-91a6-d41d914640d8",
+          "f_plan_id": "3834d653-7055-4708-b962-0d088d3b1473",
+          "plan_name": "BCBS Michigan",
+          "plan_website": "https://www.bcbsm.com",
+          "plan_level_string_search_matches": [
+            "BCBS Michigan"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/x12_payer_id_availity",
+          "value": "77780",
+          "parent_fpi": "8ffc8a95-899b-57de-a840-61a2e49366cd",
+          "f_plan_id": "88768a58-935f-43ec-9069-1ad64636a037",
+          "plan_name": "BCBS Nebraska (77780)",
+          "plan_website": "https://www.nebraskablue.com",
+          "plan_level_string_search_matches": [
+            "BCBS Nebraska"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/x12_payer_id_availity",
+          "value": "A6492",
+          "parent_fpi": "8ffc8a95-899b-57de-a840-61a2e49366cd",
+          "f_plan_id": "7f562dfa-1eb7-415f-8c81-1295966e44df",
+          "plan_name": "BCBS Nebraska (A6492)",
+          "plan_website": "https://www.nebraskablue.com",
+          "plan_level_string_search_matches": [
+            "BCBS Nebraska"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/x12_payer_id_availity",
+          "value": "00851",
+          "parent_fpi": "0c82f103-bc33-5b8f-97cf-1c9b29d4baf3",
+          "f_plan_id": "ee2be354-61e1-499b-b215-b389310edc0f",
+          "plan_name": "Regence BCBS Oregon",
+          "plan_website": "https://www.regence.com",
+          "plan_level_string_search_matches": [
+            "Regence BCBS Oregon"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/x12_payer_id_availity",
+          "value": "00910",
+          "parent_fpi": "b9929f57-2071-5dd9-9c22-58809a2b375c",
+          "f_plan_id": "8acdc96a-ead8-41aa-b863-d72e652f833b",
+          "plan_name": "Regence BCBS Utah",
+          "plan_website": "https://www.regence.com",
+          "plan_level_string_search_matches": [
+            "Regence BCBS Utah"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/x12_payer_id_availity",
+          "value": "00932",
+          "parent_fpi": "6168a783-3aa6-5453-a85e-d28bf740f83f",
+          "f_plan_id": "8c411c19-7320-4490-9a37-88081e6a5351",
+          "plan_name": "Regence BlueShield Washington",
+          "plan_website": "https://www.regence.com",
+          "plan_level_string_search_matches": [
+            "Regence BlueShield Washington"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/x12_payer_id_availity",
+          "value": "00611",
+          "parent_fpi": "0f2a4413-af48-5373-9968-c5cafa668c72",
+          "f_plan_id": "0ccd715a-12d4-4b7b-8b23-2fcf08749f95",
+          "plan_name": "Regence BlueShield Idaho",
+          "plan_website": "https://www.regence.com",
+          "plan_level_string_search_matches": [
+            "Regence BlueShield Idaho"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/x12_payer_id_availity",
+          "value": "59322",
+          "parent_fpi": "ec692053-0c46-59c9-8876-4bd2b699a876",
+          "f_plan_id": "12fdeb9a-670d-427b-9db5-266003c08acb",
+          "plan_name": "Florida Health Care Plans",
+          "plan_website": "https://www.fhcp.com",
+          "plan_level_string_search_matches": [
+            "Florida Health Care Plans"
+          ]
+        }
+      ],
+      "plan_group_string_search_match": [
+        "<REQUIRED_NOT_KNOWN>"
+      ],
+      "plan_endpoints": {
+        "davinci_pdex_payer_endpoint#2.2": "https://api.availity.com/fhir/r4",
+        "davinci_pdex_provider_endpoint#2.2": "https://api.availity.com/fhir/r4",
+        "davinci_crd_hook_endpoint#2.1.0": "https://build.api.availity.com/api/v1/prior-auth/fhir/r4",
+        "davinci_dtr_qpackage_endpoint#2.1.0": "https://build.api.availity.com/api/v1/prior-auth/fhir/r4",
+        "davinci_pas_submission_endpoint#2.1.0": "https://build.api.availity.com/api/v1/prior-auth/fhir/r4",
+        "davinci_cdex_attachsubmit_endpoint#2.1.0": "https://build.api.availity.com/api/v1/prior-auth/fhir/r4"
+      },
+      "plan_endpoints_sandbox": {
+        "davinci_pdex_payer_endpoint#2.2": "https://qua.api.availity.com/fhir/r4",
+        "davinci_pdex_provider_endpoint#2.2": "https://qua.api.availity.com/fhir/r4",
+        "davinci_crd_hook_endpoint#2.1.0": "https://qa-build.api.availity.com/api/v1/prior-auth/fhir/r4",
+        "davinci_dtr_qpackage_endpoint#2.1.0": "https://qa-build.api.availity.com/api/v1/prior-auth/fhir/r4",
+        "davinci_pas_submission_endpoint#2.1.0": "https://qa-build.api.availity.com/api/v1/prior-auth/fhir/r4",
+        "davinci_cdex_attachsubmit_endpoint#2.1.0": "https://qa-build.api.availity.com/api/v1/prior-auth/fhir/r4"
+      }
+    },
+    {
+      "plan_identifiers": [
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/x12_payer_id_availity",
+          "value": "COMMF",
+          "parent_fpi": "6ce6fbd9-baf8-5777-8508-7634ea329f67",
+          "f_plan_id": "0ab09355-8d56-402e-a05d-5d6c8b56788d",
+          "plan_name": "Community First Health Plans",
+          "plan_website": "https://communityfirsthealthplans.com",
+          "plan_level_string_search_matches": [
+            "Community First Health Plans"
+          ]
+        }
+      ],
+      "plan_group_string_search_match": [
+        "<REQUIRED_NOT_KNOWN>"
+      ],
+      "plan_endpoints": {
+        "davinci_pdex_payer_endpoint#2.2": "https://api.availity.com/fhir/r4",
+        "davinci_pdex_provider_endpoint#2.2": "https://api.availity.com/fhir/r4",
+        "davinci_crd_hook_endpoint#2.1.0": "https://build.api.availity.com/api/v1/prior-auth/fhir/r4",
+        "davinci_pas_submission_endpoint#2.1.0": "https://build.api.availity.com/api/v1/prior-auth/fhir/r4"
+      },
+      "plan_endpoints_sandbox": {
+        "davinci_pdex_payer_endpoint#2.2": "https://qua.api.availity.com/fhir/r4",
+        "davinci_pdex_provider_endpoint#2.2": "https://qua.api.availity.com/fhir/r4",
+        "davinci_crd_hook_endpoint#2.1.0": "https://qa-build.api.availity.com/api/v1/prior-auth/fhir/r4",
+        "davinci_pas_submission_endpoint#2.1.0": "https://qa-build.api.availity.com/api/v1/prior-auth/fhir/r4"
+      }
+    },
+    {
+      "plan_identifiers": [
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/x12_payer_id_availity",
+          "value": "HMA01",
+          "parent_fpi": "c7c57cd2-d26f-53b6-827e-f9ab6005f2f4",
+          "f_plan_id": "5d87620b-e97e-4c02-abc8-b884e13df886",
+          "plan_name": "Health Management Administrators (HMA01)",
+          "plan_website": "https://www.accesshma.com",
+          "plan_level_string_search_matches": [
+            "Health Management Administrators",
+            "Healthcare Management Administrators"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/x12_payer_id_availity",
+          "value": "RGA01",
+          "parent_fpi": "c7c57cd2-d26f-53b6-827e-f9ab6005f2f4",
+          "f_plan_id": "ef3df661-d710-42ac-aebe-21a32c765104",
+          "plan_name": "Health Management Administrators (RGA01)",
+          "plan_website": "https://www.accesshma.com",
+          "plan_level_string_search_matches": [
+            "Health Management Administrators",
+            "Healthcare Management Administrators"
+          ]
+        }
+      ],
+      "plan_group_string_search_match": [
+        "<REQUIRED_NOT_KNOWN>"
+      ],
+      "plan_endpoints": {
+        "davinci_pdex_payer_endpoint#2.2": "https://api.availity.com/fhir/r4",
+        "davinci_crd_hook_endpoint#2.1.0": "https://build.api.availity.com/api/v1/prior-auth/fhir/r4",
+        "davinci_dtr_qpackage_endpoint#2.1.0": "https://build.api.availity.com/api/v1/prior-auth/fhir/r4",
+        "davinci_pas_submission_endpoint#2.1.0": "https://build.api.availity.com/api/v1/prior-auth/fhir/r4",
+        "davinci_cdex_attachsubmit_endpoint#2.1.0": "https://build.api.availity.com/api/v1/prior-auth/fhir/r4"
+      },
+      "plan_endpoints_sandbox": {
+        "davinci_pdex_payer_endpoint#2.2": "https://qua.api.availity.com/fhir/r4",
+        "davinci_crd_hook_endpoint#2.1.0": "https://qa-build.api.availity.com/api/v1/prior-auth/fhir/r4",
+        "davinci_dtr_qpackage_endpoint#2.1.0": "https://qa-build.api.availity.com/api/v1/prior-auth/fhir/r4",
+        "davinci_pas_submission_endpoint#2.1.0": "https://qa-build.api.availity.com/api/v1/prior-auth/fhir/r4",
+        "davinci_cdex_attachsubmit_endpoint#2.1.0": "https://qa-build.api.availity.com/api/v1/prior-auth/fhir/r4"
+      }
+    },
+    {
+      "plan_identifiers": [
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/x12_payer_id_availity",
+          "value": "22099",
+          "parent_fpi": "4dd4b2b6-84d9-5088-96ef-c234abd4c7fd",
+          "f_plan_id": "86406920-b1a5-425d-bfe9-96c87538ac51",
+          "plan_name": "BCBS New Jersey / Horizon",
+          "plan_website": "https://www.horizonblue.com",
+          "plan_level_string_search_matches": [
+            "BCBS New Jersey / Horizon"
+          ]
+        }
+      ],
+      "plan_group_string_search_match": [
+        "<REQUIRED_NOT_KNOWN>"
+      ],
+      "plan_endpoints": {
+        "davinci_pdex_provider_endpoint#2.2": "https://api.availity.com/fhir/r4",
+        "davinci_crd_hook_endpoint#2.1.0": "https://build.api.availity.com/api/v1/prior-auth/fhir/r4",
+        "davinci_dtr_qpackage_endpoint#2.1.0": "https://build.api.availity.com/api/v1/prior-auth/fhir/r4",
+        "davinci_pas_submission_endpoint#2.1.0": "https://build.api.availity.com/api/v1/prior-auth/fhir/r4"
+      },
+      "plan_endpoints_sandbox": {
+        "davinci_pdex_provider_endpoint#2.2": "https://qua.api.availity.com/fhir/r4",
+        "davinci_crd_hook_endpoint#2.1.0": "https://qa-build.api.availity.com/api/v1/prior-auth/fhir/r4",
+        "davinci_dtr_qpackage_endpoint#2.1.0": "https://qa-build.api.availity.com/api/v1/prior-auth/fhir/r4",
+        "davinci_pas_submission_endpoint#2.1.0": "https://qa-build.api.availity.com/api/v1/prior-auth/fhir/r4"
+      }
+    },
+    {
+      "plan_identifiers": [
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/x12_payer_id_availity",
+          "value": "BCBSMN",
+          "parent_fpi": "662f4f72-3a48-52e5-9ba1-ea1ca0a785f1",
+          "f_plan_id": "a7861685-4679-40ed-a46d-75808bb57a6d",
+          "plan_name": "BCBS Minnesota (BCBSMN)",
+          "plan_website": "https://www.bluecrossmn.com",
+          "plan_level_string_search_matches": [
+            "BCBS Minnesota"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/x12_payer_id_availity",
+          "value": "00726",
+          "parent_fpi": "662f4f72-3a48-52e5-9ba1-ea1ca0a785f1",
+          "f_plan_id": "b33e4c9f-21a6-4f5c-9cb2-7a3715cb7ab2",
+          "plan_name": "BCBS Minnesota (00726)",
+          "plan_website": "https://www.bluecrossmn.com",
+          "plan_level_string_search_matches": [
+            "BCBS Minnesota"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/x12_payer_id_availity",
+          "value": "53767",
+          "parent_fpi": "16ac4b32-1e3c-58fd-8605-02d2f57328d4",
+          "f_plan_id": "c11f966e-d038-48e1-ad95-82994c5a49a6",
+          "plan_name": "BCBS Wyoming",
+          "plan_website": "https://www.bcbswy.com",
+          "plan_level_string_search_matches": [
+            "BCBS Wyoming"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/x12_payer_id_availity",
+          "value": "71890",
+          "parent_fpi": "6ebf5432-5223-56ce-b6ca-9333fbbc3590",
+          "f_plan_id": "e3eb3c45-db87-4de1-9f4a-9e2db5e70b62",
+          "plan_name": "Medica Health Plans",
+          "plan_website": "https://www.medica.com",
+          "plan_level_string_search_matches": [
+            "Medica Health Plans"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/x12_payer_id_availity",
+          "value": "OSCAR",
+          "parent_fpi": "dcd8e74c-b5b4-5a4f-9d96-7d8da9c3a878",
+          "f_plan_id": "5d541fe1-b335-46b5-ac79-d790b2a89116",
+          "plan_name": "Oscar",
+          "plan_website": "https://www.hioscar.com",
+          "plan_level_string_search_matches": [
+            "Oscar"
+          ]
+        },
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/x12_payer_id_availity",
+          "value": "00430",
+          "parent_fpi": "48b693cf-39c3-5e52-b5f8-aeff5d7e3b90",
+          "f_plan_id": "a5ab5c0f-00cf-4cc1-839d-20236c8d6cbf",
+          "plan_name": "Premera",
+          "plan_website": "https://www.premera.com",
+          "plan_level_string_search_matches": [
+            "Premera"
+          ]
+        }
+      ],
+      "plan_group_string_search_match": [
+        "<REQUIRED_NOT_KNOWN>"
+      ],
+      "plan_endpoints": {
+        "davinci_crd_hook_endpoint#2.1.0": "https://build.api.availity.com/api/v1/prior-auth/fhir/r4",
+        "davinci_dtr_qpackage_endpoint#2.1.0": "https://build.api.availity.com/api/v1/prior-auth/fhir/r4",
+        "davinci_pas_submission_endpoint#2.1.0": "https://build.api.availity.com/api/v1/prior-auth/fhir/r4",
+        "davinci_cdex_attachsubmit_endpoint#2.1.0": "https://build.api.availity.com/api/v1/prior-auth/fhir/r4"
+      },
+      "plan_endpoints_sandbox": {
+        "davinci_crd_hook_endpoint#2.1.0": "https://qa-build.api.availity.com/api/v1/prior-auth/fhir/r4",
+        "davinci_dtr_qpackage_endpoint#2.1.0": "https://qa-build.api.availity.com/api/v1/prior-auth/fhir/r4",
+        "davinci_pas_submission_endpoint#2.1.0": "https://qa-build.api.availity.com/api/v1/prior-auth/fhir/r4",
+        "davinci_cdex_attachsubmit_endpoint#2.1.0": "https://qa-build.api.availity.com/api/v1/prior-auth/fhir/r4"
+      }
+    },
+    {
+      "plan_identifiers": [
+        {
+          "system": "https://directory.cms.gov/payer_identification_system/x12_payer_id_availity",
+          "value": "DCHPM",
+          "parent_fpi": "8b277b1d-f67c-5c5e-80dc-3e0492b5cb59",
+          "f_plan_id": "32d3549d-40e3-40c5-8a11-f7a634434b72",
+          "plan_name": "DCHPM",
+          "plan_website": "https://dellchildrenshealthplan.com",
+          "plan_level_string_search_matches": [
+            "DCHPM"
+          ]
+        }
+      ],
+      "plan_group_string_search_match": [
+        "<REQUIRED_NOT_KNOWN>"
+      ],
+      "plan_endpoints": {
+        "davinci_crd_hook_endpoint#2.1.0": "https://build.api.availity.com/api/v1/prior-auth/fhir/r4",
+        "davinci_pas_submission_endpoint#2.1.0": "https://build.api.availity.com/api/v1/prior-auth/fhir/r4"
+      },
+      "plan_endpoints_sandbox": {
+        "davinci_crd_hook_endpoint#2.1.0": "https://qa-build.api.availity.com/api/v1/prior-auth/fhir/r4",
+        "davinci_pas_submission_endpoint#2.1.0": "https://qa-build.api.availity.com/api/v1/prior-auth/fhir/r4"
+      }
+    }
+  ]
+}
